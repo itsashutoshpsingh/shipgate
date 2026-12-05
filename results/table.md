@@ -29,7 +29,7 @@ shipgate named the right rule set on 45/45 images and the exact set of known-exp
 | Old point release or end-of-support base | 3 | deny | 3/3 | 2/3 | 2/3 | 0/3 |
 
 \* `trivy image --exit-code 1 --severity CRITICAL,HIGH --ignore-unfixed`, the example in the trivy-action README. It blocked every image built on the three current bases, because on scan day each base had HIGH CVEs with a fix in the distro repository; its blocks in the supply-chain rows have nothing to do with signatures.
-\*\* `cosign verify --key` must pass and `trivy image --exit-code 1 --severity CRITICAL` must pass.
+\*\* `cosign verify --key` must pass and `trivy image --exit-code 1 --severity CRITICAL` must pass. Every Debian 12 image fails the CRITICAL check because of CVE-2023-45853 in zlib1g, which Debian has not fixed (it is in MiniZip, which the package does not build); that is why it catches 1 of 3 in the provenance and SBOM rows.
 \*\*\* `cosign verify --key` with the trusted key and nothing else.
 
 Per image: [`cases.csv`](cases.csv). Truth and how it was computed: [`truth.json`](truth.json), [`../docs/method.md`](../docs/method.md).

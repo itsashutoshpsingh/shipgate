@@ -33,6 +33,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T04:07:25Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -73,6 +74,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T04:09:13Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -111,6 +113,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T04:11:01Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -151,6 +154,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T04:12:49Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -191,6 +195,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T04:14:37Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -231,6 +236,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T04:16:25Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -269,6 +275,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T04:18:12Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -317,6 +324,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T04:20:01Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -365,6 +373,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T04:21:49Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -405,6 +414,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T04:23:37Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -445,6 +455,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T04:25:25Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -485,6 +496,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T04:27:13Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -525,6 +537,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T04:29:01Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -563,6 +576,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T04:30:49Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -603,6 +617,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T04:32:37Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -641,6 +656,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T04:34:25Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -681,6 +697,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T04:36:13Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -729,6 +746,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T04:38:01Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -775,6 +793,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T04:39:49Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -815,6 +834,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T04:41:36Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -864,6 +884,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T04:43:25Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -905,6 +926,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T05:05:17Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -946,6 +968,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T05:07:05Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -987,6 +1010,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T05:08:53Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -1037,6 +1061,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T05:10:41Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -1078,6 +1103,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T05:12:29Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -1126,6 +1152,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T05:14:17Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -1167,6 +1194,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T05:16:05Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -1208,6 +1236,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T05:17:53Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -1249,6 +1278,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T05:19:41Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -1290,6 +1320,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T05:21:29Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -1331,6 +1362,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T05:23:17Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -1372,6 +1404,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T05:25:05Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -1413,6 +1446,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T05:26:53Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -1461,6 +1495,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T05:28:41Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -1502,6 +1537,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T05:30:29Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -1543,6 +1579,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T05:32:17Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -1584,6 +1621,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T05:34:05Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -1625,6 +1663,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T05:35:53Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -1666,6 +1705,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T05:37:41Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -1707,6 +1747,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T05:39:29Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -1748,6 +1789,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T05:41:17Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -1789,6 +1831,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T05:43:05Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -1830,6 +1873,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T05:47:18Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -1869,6 +1913,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T05:49:06Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -1918,6 +1963,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T05:51:49Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -1959,6 +2005,7 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T06:04:16Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -2008,6 +2055,156 @@
         "scanned": true
       },
       "signature": {
+        "checked_at": "2026-12-05T06:06:04Z",
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-02T20:25:26.004291Z",
+      "name": "elasticsearch",
+      "pull_count": 993913204,
+      "rank": 31,
+      "skipped": "no latest tag on Docker Hub",
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:caab4e854bd75040d07802bf1862bfef1d2b4db0acbc9c4aaf5c21c698fdd393",
+      "created": "2021-09-15T18:58:12.979609668Z",
+      "deprecated": false,
+      "index_digest": "sha256:8e77cd4bdbed624550ca5bc504b873ac06eb6de88f1b20f7b78b15114aecac67",
+      "last_updated": "2026-12-02T22:11:06.340658Z",
+      "name": "percona",
+      "provenance": {
+        "present": false,
+        "signed": false,
+        "types": []
+      },
+      "pull_count": 243674392,
+      "rank": 54,
+      "sbom": {
+        "present": false,
+        "types": []
+      },
+      "scan": {
+        "critical": 1,
+        "findings": 1751,
+        "kev": [
+          {
+            "fixed": "8.5.0-23.el8_10",
+            "id": "CVE-2020-11023",
+            "path": "mirror.gcr.io/library/percona@sha256:caab4e854bd75040d07802bf1862bfef1d2b4db0acbc9c4aaf5c21c698fdd393 (centos 8.4.2105)",
+            "pkg": "libgcc",
+            "version": "8.4.1-1.el8"
+          },
+          {
+            "fixed": "8.5.0-23.el8_10",
+            "id": "CVE-2020-11023",
+            "path": "mirror.gcr.io/library/percona@sha256:caab4e854bd75040d07802bf1862bfef1d2b4db0acbc9c4aaf5c21c698fdd393 (centos 8.4.2105)",
+            "pkg": "libstdc++",
+            "version": "8.4.1-1.el8"
+          },
+          {
+            "fixed": "1.33.0-5.el8_8",
+            "id": "CVE-2023-44487",
+            "path": "mirror.gcr.io/library/percona@sha256:caab4e854bd75040d07802bf1862bfef1d2b4db0acbc9c4aaf5c21c698fdd393 (centos 8.4.2105)",
+            "pkg": "libnghttp2",
+            "version": "1.33.0-3.el8_2.1"
+          },
+          {
+            "fixed": "2.28-225.el8_8.6",
+            "id": "CVE-2023-4911",
+            "path": "mirror.gcr.io/library/percona@sha256:caab4e854bd75040d07802bf1862bfef1d2b4db0acbc9c4aaf5c21c698fdd393 (centos 8.4.2105)",
+            "pkg": "glibc",
+            "version": "2.28-151.el8"
+          },
+          {
+            "fixed": "2.28-225.el8_8.6",
+            "id": "CVE-2023-4911",
+            "path": "mirror.gcr.io/library/percona@sha256:caab4e854bd75040d07802bf1862bfef1d2b4db0acbc9c4aaf5c21c698fdd393 (centos 8.4.2105)",
+            "pkg": "glibc-common",
+            "version": "2.28-151.el8"
+          },
+          {
+            "fixed": "2.28-225.el8_8.6",
+            "id": "CVE-2023-4911",
+            "path": "mirror.gcr.io/library/percona@sha256:caab4e854bd75040d07802bf1862bfef1d2b4db0acbc9c4aaf5c21c698fdd393 (centos 8.4.2105)",
+            "pkg": "glibc-minimal-langpack",
+            "version": "2.28-151.el8"
+          }
+        ],
+        "os": {
+          "eosl": true,
+          "family": "centos",
+          "name": "8.4.2105"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "checked_at": "2026-12-05T04:02:37Z",
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-02T22:11:32.096465Z",
+      "name": "kibana",
+      "pull_count": 225508469,
+      "rank": 55,
+      "skipped": "no latest tag on Docker Hub",
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:aae416d69b62a134ce53b1ad9c75ad2d1315d642909dd86b0619bb3328e9a8ae",
+      "created": "2026-11-26T02:07:24.096582252Z",
+      "deprecated": false,
+      "index_digest": "sha256:56d9a87a6a92f119b82aa1022749fda2bc3178d2dc41092d8fad5cacc7681538",
+      "last_updated": "2026-12-05T01:04:07.495048Z",
+      "name": "drupal",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 212357671,
+      "rank": 56,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 5,
+        "findings": 2510,
+        "kev": [
+          {
+            "fixed": "10.4.10, 10.5.10, 10.6.9, 11.1.10, 11.2.12, 11.3.10",
+            "id": "CVE-2026-9082",
+            "path": "opt/drupal/web/core/modules/package_manager/tests/fixtures/fake_site/vendor/composer/installed.json",
+            "pkg": "drupal/core",
+            "version": "9.8.0"
+          }
+        ],
+        "os": {
+          "eosl": false,
+          "family": "debian",
+          "name": "13.8"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "checked_at": "2026-12-05T04:05:37Z",
         "cosign_sig_tags": [],
         "present": false,
         "referrers_total": 0,
@@ -2017,6 +2214,7 @@
     }
   ],
   "kev_catalog": "2026.12.04",
+  "run_finished": "2026-12-05T06:06:04Z",
   "run_started": "2026-12-05T03:23:21Z",
   "top": [
     {

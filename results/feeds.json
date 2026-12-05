@@ -8,7 +8,7 @@
     "cosign": "v2.6.6",
     "crane": "v0.22.1",
     "opa": "Version: 1.23.0",
-    "syft": "[not provided]",
+    "syft": "v1.57.2",
     "trivy": "Version: 0.77.0"
   },
   "trivy_db": {

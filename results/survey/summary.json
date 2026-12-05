@@ -1,29 +1,48 @@
 {
-  "deprecated": [],
-  "eosl": [],
-  "images": 41,
+  "deprecated": [
+    "mongo-express"
+  ],
+  "eosl": [
+    "mongo-express",
+    "percona"
+  ],
+  "images": 50,
   "kev_catalog": "2026.12.04",
   "kev_cves": {
+    "CVE-2020-11023 (libgcc, libstdc++)": [
+      "percona"
+    ],
+    "CVE-2023-44487 (libnghttp2)": [
+      "percona"
+    ],
+    "CVE-2023-4911 (glibc, glibc-common, glibc-minimal-langpack)": [
+      "percona"
+    ],
     "CVE-2026-123158 (openssh-client)": [
+      "buildpack-deps",
       "golang",
       "node",
+      "perl",
       "python",
       "ruby"
+    ],
+    "CVE-2026-9082 (drupal/core)": [
+      "drupal"
     ]
   },
-  "median_age_days": 2,
-  "older_than_90_days": 3,
+  "median_age_days": 2.0,
+  "older_than_90_days": 5,
   "pass_default_policy": 0,
-  "provenance_present": 38,
+  "provenance_present": 46,
   "provenance_signed": 0,
   "run_started": "2026-12-05T03:23:21Z",
-  "sbom_present": 37,
-  "scanned": 41,
+  "sbom_present": 44,
+  "scanned": 50,
   "signature_present": 0,
   "skipped": [
     {
       "name": "openjdk",
-      "rank": null,
+      "rank": 19,
       "why": "no latest tag on Docker Hub"
     },
     {
@@ -37,15 +56,20 @@
       "why": "no latest tag on Docker Hub"
     },
     {
+      "name": "vault",
+      "rank": 39,
+      "why": "no latest tag on Docker Hub"
+    },
+    {
       "name": "elasticsearch",
       "rank": 31,
       "why": "no latest tag on Docker Hub"
     },
     {
-      "name": "vault",
-      "rank": 39,
+      "name": "kibana",
+      "rank": 55,
       "why": "no latest tag on Docker Hub"
     }
   ],
-  "with_kev": 4
+  "with_kev": 8
 }

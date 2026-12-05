@@ -4,7 +4,7 @@
 [![demo](https://github.com/itsashutoshpsingh/shipgate/actions/workflows/demo.yml/badge.svg)](https://github.com/itsashutoshpsingh/shipgate/actions/workflows/demo.yml)
 ![licence](https://img.shields.io/badge/licence-MIT-00e5a0)
 
-**On {cases} container images where the right answer was known in advance, a signature check alone let {cosign_fa} of {deny} unsafe images through and the severity gate from the trivy-action README blocked all {trivy_fb} safe ones; shipgate made all {sg_correct} decisions correctly. Run on the {s_n} most-pulled Docker Official Images, {s_sig} had a Sigstore signature, {s_prov} of {s_n} carried a build provenance record but {s_prov_signed} were signed, and {s_kev} shipped a known-exploited vulnerability.**
+**On {cases} container images where the right answer was known in advance, a signature check alone let {cosign_fa} of {deny} unsafe images through and the severity gate from the trivy-action README blocked all {trivy_fb} safe ones; shipgate made all {sg_correct} decisions correctly. Run on the {s_n} most-pulled Docker Official Images, {s_sig} had a Sigstore signature, {s_prov} of {s_n} carried a build provenance record but {s_prov_signed} were signed, and {s_kev} had a known-exploited vulnerability finding, one of them from a test fixture.**
 
 shipgate is a release gate for container images. In CI it checks that an image is signed by your release identity, has a signed SLSA provenance record from an allowed builder and a signed SBOM, contains nothing on the CISA Known Exploited Vulnerabilities list, and is not built on an end-of-support OS. If it passes, shipgate signs a verdict, and a Kyverno policy refuses any pod whose image lacks that verdict, so an image that skipped the gate, or a tag moved after it, cannot run.
 
@@ -47,7 +47,12 @@ The truth does not come from shipgate or Trivy. Supply-chain facts come from how
 
 **4. Official images carry provenance, but nobody signs it.** {s_prov} of the {s_n} most-pulled official images attach a BuildKit provenance record and {s_sbom} an SBOM, and {s_prov_signed_lc} of those records are signed; {s_sig_count} of {s_n} images have a cosign signature or Sigstore bundle. Anyone who can write to a registry, or a mirror in between, can replace an unsigned attestation. Under a policy that requires signed evidence, {s_pass} of {s_n} would be deployable as they are, which is why shipgate is meant for images you build, and base images are better rebuilt or mirrored and signed by your own pipeline.
 
-**5. The KEV finding in the official images needs reading.** {s_kev} images ({s_kev_names}) ship CVE-2026-123158 in `openssh-client`, added to KEV on 2026-11-09 as an OpenSSH authentication bypass. These images contain the client, not the server, so the exploited path is likely not reachable. A package-level gate blocks them anyway; that is the right default, and the place to record a checked exception is `vulnerabilities.accepted` in the policy, which leaves an audit trail.
+**5. The known-exploited hits in official images need reading, one by one.** {s_kev} of {s_n} images had a KEV finding ([`results/survey/images.json`](results/survey/images.json)):
+- Six ({s_ssh_names}) ship CVE-2026-123158 in `openssh-client`, added to KEV on 2026-11-09 as an OpenSSH authentication bypass. These images carry the client, not the server, so the exploited path is likely not reachable.
+- In `drupal`, the hit (CVE-2026-9082, Drupal core SQL injection) comes from `core/modules/package_manager/tests/fixtures/fake_site/vendor/composer/installed.json`: a test fixture that claims Drupal 9.8.0, not the installed core. It is a false positive.
+- `percona:latest` is a 2021 image on CentOS 8, past end of support, with glibc before the Looney Tunables fix (CVE-2023-4911) and an HTTP/2 Rapid Reset nghttp2 (CVE-2023-44487). Those are real. Its CVE-2020-11023 hit (a jQuery XSS) is mapped onto `libgcc` and `libstdc++` through a Red Hat advisory, which is a scanner mapping artefact.
+
+A package-level gate blocks all eight, which is the right default, and the place to record a checked exception is `vulnerabilities.accepted`, which leaves an audit trail. It also shows the limit of every scanner-based gate, this one included: the decision is only as good as the package inventory.
 
 Survey table: [`results/survey/table.md`](results/survey/table.md), per image with digests: [`results/survey/images.json`](results/survey/images.json).
 

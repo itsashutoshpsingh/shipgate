@@ -15,15 +15,21 @@ def main() -> int:
     data = read_json(OUT / "images.json")
     imgs = [i for i in data["images"] if "skipped" not in i]
     skipped = [i for i in data["images"] if "skipped" in i]
+    rank = {t["name"]: t["rank"] for t in data.get("top", [])}
+    for i in data["images"]:
+        i.setdefault("rank", rank.get(i["name"]))
     n = len(imgs)
     scanned = [i for i in imgs if i["scan"]["scanned"]]
     run = datetime.fromisoformat(data["run_started"].replace("Z", "+00:00"))
     ages = [(run - datetime.fromisoformat(i["created"].replace("Z", "+00:00"))).days for i in imgs if i.get("created")]
     kev_imgs = [i for i in scanned if i["scan"]["kev"]]
-    kev_cves: dict[str, list[str]] = {}
+    kev_pkgs: dict[str, set[str]] = {}
+    kev_where: dict[str, set[str]] = {}
     for i in kev_imgs:
         for f in i["scan"]["kev"]:
-            kev_cves.setdefault(f"{f['id']} ({f['pkg']})", []).append(i["name"])
+            kev_pkgs.setdefault(f["id"], set()).add(f["pkg"])
+            kev_where.setdefault(f["id"], set()).add(i["name"])
+    kev_cves = {f"{c} ({', '.join(sorted(kev_pkgs[c]))})": sorted(kev_where[c]) for c in kev_pkgs}
     s = {
         "images": n,
         "skipped": [{"name": i["name"], "rank": i.get("rank"), "why": i["skipped"]} for i in skipped],
@@ -55,7 +61,8 @@ def main() -> int:
         f"| SBOM attached | {s['sbom_present']}/{n} | {100 * s['sbom_present'] / n:.0f}% |",
         f"| At least one known-exploited (KEV) vulnerability | {s['with_kev']}/{s['scanned']} | {100 * s['with_kev'] / max(1, s['scanned']):.0f}% |",
         f"| Base OS past end of support | {len(s['eosl'])}/{s['scanned']} | {100 * len(s['eosl']) / max(1, s['scanned']):.0f}% |",
-        f"| Built more than 90 days before the run | {s['older_than_90_days']}/{len(ages)} | {100 * s['older_than_90_days'] / max(1, len(ages)):.0f}% |",
+        f"| Built more than 90 days before the run | {s['older_than_90_days']}/{len(ages)} | "
+        f"{100 * s['older_than_90_days'] / max(1, len(ages)):.0f}% |",
         f"| Would pass shipgate's default policy | {s['pass_default_policy']}/{s['scanned']} | |",
         "", "Known-exploited CVEs found, and where:", "",
     ]

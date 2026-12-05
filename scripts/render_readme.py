@@ -22,6 +22,7 @@ def main() -> None:
     case_rows = "\n".join(f"| {LABELS[r['kind']]} | {r['n']} | {r['expect']} | " + " | ".join(f"{r[k]}/{r['n']}" for k, _ in labels) + " |"
                           for r in t["rows"])
     kev_names = sorted({n for v in s["kev_cves"].values() for n in v})
+    ssh = next(v for k, v in s["kev_cves"].items() if k.startswith("CVE-2026-123158"))
     vals = {
         "cases": t["cases"], "deny": t["deny_cases"], "allow": t["allow_cases"],
         "cosign_fa": g["cosign-only"]["false_allow"], "trivy_fb": g["trivy-gate"]["false_block"],
@@ -31,9 +32,11 @@ def main() -> None:
         "s_n": s["images"], "s_sig": "none" if s["signature_present"] == 0 else s["signature_present"],
         "s_prov": s["provenance_present"], "s_prov_signed": "none" if s["provenance_signed"] == 0 else s["provenance_signed"],
         "s_sbom": s["sbom_present"], "s_sig_count": s["signature_present"],
-        "s_prov_signed_lc": "none" if s["provenance_signed"] == 0 else s["provenance_signed"], "s_kev": s["with_kev"], "s_kev_names": ", ".join(kev_names), "s_pass": s["pass_default_policy"],
+        "s_prov_signed_lc": "none" if s["provenance_signed"] == 0 else s["provenance_signed"], "s_kev": s["with_kev"],
+        "s_kev_names": ", ".join(kev_names), "s_ssh_names": ", ".join(ssh), "s_pass": s["pass_default_policy"],
         "kev_version": f["kev"]["catalogVersion"], "trivy_version": f["tools"]["trivy"].replace("Version: ", ""),
-        "trivy_db": f["trivy_db"]["UpdatedAt"][:19] + "Z", "cosign_version": f["tools"]["cosign"], "opa_version": f["tools"]["opa"].replace("Version: ", ""),
+        "trivy_db": f["trivy_db"]["UpdatedAt"][:19] + "Z", "cosign_version": f["tools"]["cosign"],
+        "opa_version": f["tools"]["opa"].replace("Version: ", ""),
     }
     text = (ROOT / "README.tmpl.md").read_text().format(**vals)
     (ROOT / "README.md").write_text(text)

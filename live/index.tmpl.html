@@ -178,6 +178,7 @@ footer { padding: 28px 0 48px; border-top: 1px solid var(--line); color: var(--i
       <p><code>corpus/debian-tampered-tag:1</code> resolves to <span class="digest" id="dig"></span></p>
       <div class="btnrow"><button id="ship" type="button">Ship it</button><button class="danger" id="swap" type="button">Push a different image to :1</button><button class="ghost" id="reset" type="button">Reset</button></div>
       <pre id="tlog" aria-live="polite"></pre>
+      <p style="font-size:15px;color:var(--ink-3);margin:8px 0 0">The digests and gate results are the lab run's. The admission step is what the repository's demo workflow checks on every push: the gated image is admitted, and the same tag pointed at another image is refused.</p>
     </div>
   </div>
 </section>
@@ -226,7 +227,7 @@ vulnerabilities:
     <ul class="sub">
       <li>The lab signs with a key and no transparency log, because it runs offline; keyless signing is exercised by the demo workflow.</li>
       <li>The Kubernetes admission replay of all 45 images runs on a GitHub runner; the lab sandbox could not start a kind cluster.</li>
-      <li>KEV says what has been exploited somewhere, not what is reachable in your image. The official-image hits are in <code>openssh-client</code>; the exploited bug is an authentication bypass, and those images ship no SSH server. A checked exception goes in the policy.</li>
+      <li>KEV says what has been exploited somewhere, not what is reachable in your image. Six of the official-image hits are in <code>openssh-client</code>, and those images ship no SSH server. The Drupal hit comes from a test fixture that claims an old Drupal version: a scanner false positive the gate inherits. Checked exceptions go in the policy.</li>
       <li>Trivy is the only scanner; Grype's database and the EPSS API were not reachable from the lab.</li>
     </ul>
   </div>
@@ -328,7 +329,7 @@ vulnerabilities:
   document.getElementById("ship").addEventListener("click", function () {
     var swapped = state === "swapped";
     var lines = swapped ?
-      ["$ shipgate check corpus/debian-tampered-tag:1", "resolved :1 -> " + short(tp.now), "XX signature   no signatures found for " + short(tp.now), "XX provenance  none", "XX sbom        none", "DENY", "$ kubectl run app --image=…/debian-tampered-tag:1", "admission webhook denied the request: failed to verify image: no signatures found"] :
+      ["$ shipgate check corpus/debian-tampered-tag:1", "resolved :1 -> " + short(tp.now), "XX signature   no signatures found for " + short(tp.now), "XX provenance  none", "XX sbom        none", "DENY", "$ kubectl run app --image=…/debian-tampered-tag:1", "Error from server: admission webhook denied the request (shipgate policy: image verification failed)"] :
       ["$ docker push corpus/debian-tampered-tag:1   -> " + short(tp.signed), "$ cosign sign …@" + short(tp.signed), "$ cosign attest --type slsaprovenance1 …   $ cosign attest --type cyclonedx …", "$ shipgate check corpus/debian-tampered-tag:1", "ok signature, provenance, sbom; 0 known exploited   ALLOW   (verdict signed)", "$ kubectl run app --image=…/debian-tampered-tag:1", "pod/app created  (image pinned to " + short(tp.signed) + ")"];
     log.textContent = "";
     steps.forEach(function (s) { s.className = "step"; });
@@ -352,7 +353,7 @@ vulnerabilities:
   var n = S.images;
   document.getElementById("offsub").textContent = "The " + n + " most-pulled Docker Official Images with a latest tag, linux/amd64, pinned by digest on " + S.run_started.slice(0, 10) + ". " +
     S.provenance_present + " attach a build provenance record and " + S.sbom_present + " an SBOM, but " + (S.provenance_signed === 0 ? "none" : S.provenance_signed) + " of those records are signed and " +
-    (S.signature_present === 0 ? "none" : S.signature_present) + " images carry a Sigstore signature. " + S.with_kev + " ship a known-exploited vulnerability.";
+    (S.signature_present === 0 ? "none" : S.signature_present) + " images carry a Sigstore signature. " + S.with_kev + " have a known-exploited vulnerability finding (one is a scanner false positive from a Drupal test fixture; see Limits).";
   var tiles = document.getElementById("tiles");
   D.survey_images.forEach(function (i) {
     var t = el("div", { "class": "tile" + (i.kev.length ? " kev" : "") });
