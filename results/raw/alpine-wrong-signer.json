@@ -1,0 +1,336 @@
+{
+ "decision": {
+  "allow": false,
+  "deny": [
+   {
+    "msg": "no verified build provenance attestation",
+    "rule": "provenance"
+   },
+   {
+    "msg": "no verified SBOM attestation",
+    "rule": "sbom"
+   },
+   {
+    "msg": "no valid signature from the trusted signer for sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4 (error during command execution: no matching signatures: invalid signature when validating ASN.1 encoded signature)",
+    "rule": "signature"
+   }
+  ],
+  "warn": []
+ },
+ "evidence": {
+  "age_days": 29,
+  "digest": "sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4",
+  "feeds": {
+   "epss_date": "",
+   "kev_catalog": "2026.12.04"
+  },
+  "pinned": "localhost:5000/corpus/alpine-wrong-signer@sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4",
+  "provenance": {
+   "builder_id": "",
+   "predicate_type": "",
+   "source_repo": "",
+   "verified": false
+  },
+  "ref": "localhost:5000/corpus/alpine-wrong-signer:1",
+  "sbom": {
+   "components": 0,
+   "format": "",
+   "verified": false
+  },
+  "signature": {
+   "error": "error during command execution: no matching signatures: invalid signature when validating ASN.1 encoded signature",
+   "verified": false
+  },
+  "vulns": {
+   "error": "",
+   "findings": [
+    {
+     "epss": null,
+     "fixed": "3.5.9-r2",
+     "id": "CVE-2026-107493",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-wrong-signer@sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r2",
+     "id": "CVE-2026-107493",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-wrong-signer@sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-107494",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-wrong-signer@sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "HIGH",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-107494",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-wrong-signer@sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "HIGH",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-107496",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-wrong-signer@sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-107496",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-wrong-signer@sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-120666",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-wrong-signer@sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-120666",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-wrong-signer@sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-121482",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-wrong-signer@sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-121482",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-wrong-signer@sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r2",
+     "id": "CVE-2026-124709",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-wrong-signer@sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "HIGH",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r2",
+     "id": "CVE-2026-124709",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-wrong-signer@sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "HIGH",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "1.37.0-r21",
+     "id": "CVE-2026-140044",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-wrong-signer@sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4 (alpine 3.22.8)",
+     "pkg": "busybox",
+     "severity": "HIGH",
+     "version": "1.37.0-r20"
+    },
+    {
+     "epss": null,
+     "fixed": "1.37.0-r21",
+     "id": "CVE-2026-140044",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-wrong-signer@sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4 (alpine 3.22.8)",
+     "pkg": "busybox-binsh",
+     "severity": "HIGH",
+     "version": "1.37.0-r20"
+    },
+    {
+     "epss": null,
+     "fixed": "1.37.0-r21",
+     "id": "CVE-2026-140044",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-wrong-signer@sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4 (alpine 3.22.8)",
+     "pkg": "ssl_client",
+     "severity": "HIGH",
+     "version": "1.37.0-r20"
+    },
+    {
+     "epss": null,
+     "fixed": "1.4-r0",
+     "id": "CVE-2026-4738",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-wrong-signer@sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4 (alpine 3.22.8)",
+     "pkg": "zlib",
+     "severity": "MEDIUM",
+     "version": "1.3.2-r1"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-84785",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-wrong-signer@sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-84785",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-wrong-signer@sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-84786",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-wrong-signer@sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-84786",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-wrong-signer@sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-88822",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-wrong-signer@sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-88822",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-wrong-signer@sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-88823",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-wrong-signer@sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-88823",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-wrong-signer@sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-95691",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-wrong-signer@sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-95691",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-wrong-signer@sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-95692",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-wrong-signer@sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-95692",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-wrong-signer@sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    }
+   ],
+   "os": {
+    "eosl": false,
+    "family": "alpine",
+    "name": "3.22.8"
+   },
+   "scanned": true
+  }
+ }
+}

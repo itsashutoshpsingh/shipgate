@@ -1,0 +1,786 @@
+{
+ "decision": {
+  "allow": true,
+  "deny": [],
+  "warn": [
+   {
+    "msg": "CRITICAL CVE-2020-9546 in com.fasterxml.jackson.core:jackson-databind 2.9.10.3 (not known exploited)",
+    "rule": "severity"
+   },
+   {
+    "msg": "CRITICAL CVE-2020-9547 in com.fasterxml.jackson.core:jackson-databind 2.9.10.3 (not known exploited)",
+    "rule": "severity"
+   },
+   {
+    "msg": "CRITICAL CVE-2020-9548 in com.fasterxml.jackson.core:jackson-databind 2.9.10.3 (not known exploited)",
+    "rule": "severity"
+   }
+  ]
+ },
+ "evidence": {
+  "age_days": 0,
+  "digest": "sha256:623d21821fe90e3eb6f343b102b03378851269e9cd2e73af647752d1ce5743c3",
+  "feeds": {
+   "epss_date": "",
+   "kev_catalog": "2026.12.04"
+  },
+  "pinned": "localhost:5000/corpus/alpine-jackson-2.9.10.3@sha256:623d21821fe90e3eb6f343b102b03378851269e9cd2e73af647752d1ce5743c3",
+  "provenance": {
+   "builder_id": "https://github.com/itsashutoshpsingh/shipgate/.github/workflows/demo.yml@refs/heads/main",
+   "predicate_type": "https://slsa.dev/provenance/v1",
+   "source_repo": "https://github.com/itsashutoshpsingh/shipgate",
+   "verified": true
+  },
+  "ref": "localhost:5000/corpus/alpine-jackson-2.9.10.3:1",
+  "sbom": {
+   "components": 100,
+   "format": "https://cyclonedx.org/bom",
+   "verified": true
+  },
+  "signature": {
+   "error": "",
+   "verified": true
+  },
+  "vulns": {
+   "error": "",
+   "findings": [
+    {
+     "epss": null,
+     "fixed": "2.9.10.4",
+     "id": "CVE-2020-10650",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.4",
+     "id": "CVE-2020-10672",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.4, 2.6.7.4",
+     "id": "CVE-2020-10673",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.4",
+     "id": "CVE-2020-10968",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.4",
+     "id": "CVE-2020-10969",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.4",
+     "id": "CVE-2020-11111",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.4",
+     "id": "CVE-2020-11112",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.4",
+     "id": "CVE-2020-11113",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.4",
+     "id": "CVE-2020-11619",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.4",
+     "id": "CVE-2020-11620",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.5",
+     "id": "CVE-2020-14060",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.5",
+     "id": "CVE-2020-14061",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.5",
+     "id": "CVE-2020-14062",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.5",
+     "id": "CVE-2020-14195",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.6",
+     "id": "CVE-2020-24616",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.6.7.5, 2.9.10.6",
+     "id": "CVE-2020-24750",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.6.7.4, 2.9.10.7, 2.10.5.1",
+     "id": "CVE-2020-25649",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.8",
+     "id": "CVE-2020-35490",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.8",
+     "id": "CVE-2020-35491",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.8",
+     "id": "CVE-2020-35728",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.8, 2.6.7.5",
+     "id": "CVE-2020-36179",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.8, 2.6.7.5",
+     "id": "CVE-2020-36180",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.8, 2.6.7.5",
+     "id": "CVE-2020-36181",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.8, 2.6.7.5",
+     "id": "CVE-2020-36182",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.8, 2.6.7.5",
+     "id": "CVE-2020-36183",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.8",
+     "id": "CVE-2020-36184",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.8",
+     "id": "CVE-2020-36185",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.8",
+     "id": "CVE-2020-36186",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.8",
+     "id": "CVE-2020-36187",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.8, 2.6.7.5",
+     "id": "CVE-2020-36188",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.8, 2.6.7.5",
+     "id": "CVE-2020-36189",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.13.2.1, 2.12.6.1",
+     "id": "CVE-2020-36518",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.4",
+     "id": "CVE-2020-9546",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "CRITICAL",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.4, 2.8.11.6, 2.7.9.7",
+     "id": "CVE-2020-9547",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "CRITICAL",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.4, 2.8.11.6, 2.7.9.7",
+     "id": "CVE-2020-9548",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "CRITICAL",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.9.10.7, 2.6.7.5",
+     "id": "CVE-2021-20190",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.12.7.1, 2.13.4.2",
+     "id": "CVE-2022-42003",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.12.7.1, 2.13.4",
+     "id": "CVE-2022-42004",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r2",
+     "id": "CVE-2026-107493",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-jackson-2.9.10.3@sha256:623d21821fe90e3eb6f343b102b03378851269e9cd2e73af647752d1ce5743c3 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r2",
+     "id": "CVE-2026-107493",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-jackson-2.9.10.3@sha256:623d21821fe90e3eb6f343b102b03378851269e9cd2e73af647752d1ce5743c3 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-107494",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-jackson-2.9.10.3@sha256:623d21821fe90e3eb6f343b102b03378851269e9cd2e73af647752d1ce5743c3 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "HIGH",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-107494",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-jackson-2.9.10.3@sha256:623d21821fe90e3eb6f343b102b03378851269e9cd2e73af647752d1ce5743c3 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "HIGH",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-107496",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-jackson-2.9.10.3@sha256:623d21821fe90e3eb6f343b102b03378851269e9cd2e73af647752d1ce5743c3 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-107496",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-jackson-2.9.10.3@sha256:623d21821fe90e3eb6f343b102b03378851269e9cd2e73af647752d1ce5743c3 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-120666",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-jackson-2.9.10.3@sha256:623d21821fe90e3eb6f343b102b03378851269e9cd2e73af647752d1ce5743c3 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-120666",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-jackson-2.9.10.3@sha256:623d21821fe90e3eb6f343b102b03378851269e9cd2e73af647752d1ce5743c3 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-121482",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-jackson-2.9.10.3@sha256:623d21821fe90e3eb6f343b102b03378851269e9cd2e73af647752d1ce5743c3 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-121482",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-jackson-2.9.10.3@sha256:623d21821fe90e3eb6f343b102b03378851269e9cd2e73af647752d1ce5743c3 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r2",
+     "id": "CVE-2026-124709",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-jackson-2.9.10.3@sha256:623d21821fe90e3eb6f343b102b03378851269e9cd2e73af647752d1ce5743c3 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "HIGH",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r2",
+     "id": "CVE-2026-124709",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-jackson-2.9.10.3@sha256:623d21821fe90e3eb6f343b102b03378851269e9cd2e73af647752d1ce5743c3 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "HIGH",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "1.37.0-r21",
+     "id": "CVE-2026-140044",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-jackson-2.9.10.3@sha256:623d21821fe90e3eb6f343b102b03378851269e9cd2e73af647752d1ce5743c3 (alpine 3.22.8)",
+     "pkg": "busybox",
+     "severity": "HIGH",
+     "version": "1.37.0-r20"
+    },
+    {
+     "epss": null,
+     "fixed": "1.37.0-r21",
+     "id": "CVE-2026-140044",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-jackson-2.9.10.3@sha256:623d21821fe90e3eb6f343b102b03378851269e9cd2e73af647752d1ce5743c3 (alpine 3.22.8)",
+     "pkg": "busybox-binsh",
+     "severity": "HIGH",
+     "version": "1.37.0-r20"
+    },
+    {
+     "epss": null,
+     "fixed": "1.37.0-r21",
+     "id": "CVE-2026-140044",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-jackson-2.9.10.3@sha256:623d21821fe90e3eb6f343b102b03378851269e9cd2e73af647752d1ce5743c3 (alpine 3.22.8)",
+     "pkg": "ssl_client",
+     "severity": "HIGH",
+     "version": "1.37.0-r20"
+    },
+    {
+     "epss": null,
+     "fixed": "2.18.10, 2.21.6, 2.22.2",
+     "id": "CVE-2026-19032",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "MEDIUM",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "1.4-r0",
+     "id": "CVE-2026-4738",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-jackson-2.9.10.3@sha256:623d21821fe90e3eb6f343b102b03378851269e9cd2e73af647752d1ce5743c3 (alpine 3.22.8)",
+     "pkg": "zlib",
+     "severity": "MEDIUM",
+     "version": "1.3.2-r1"
+    },
+    {
+     "epss": null,
+     "fixed": "2.18.8, 2.21.4",
+     "id": "CVE-2026-54514",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "MEDIUM",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "3.1.4, 2.18.9, 2.21.5, 2.22.1",
+     "id": "CVE-2026-54515",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "MEDIUM",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.21.5, 2.18.9, 2.22.1",
+     "id": "CVE-2026-59889",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "MEDIUM",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.18.9, 2.21.5, 2.22.1",
+     "id": "CVE-2026-77310",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "MEDIUM",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-84785",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-jackson-2.9.10.3@sha256:623d21821fe90e3eb6f343b102b03378851269e9cd2e73af647752d1ce5743c3 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-84785",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-jackson-2.9.10.3@sha256:623d21821fe90e3eb6f343b102b03378851269e9cd2e73af647752d1ce5743c3 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-84786",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-jackson-2.9.10.3@sha256:623d21821fe90e3eb6f343b102b03378851269e9cd2e73af647752d1ce5743c3 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-84786",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-jackson-2.9.10.3@sha256:623d21821fe90e3eb6f343b102b03378851269e9cd2e73af647752d1ce5743c3 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-88822",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-jackson-2.9.10.3@sha256:623d21821fe90e3eb6f343b102b03378851269e9cd2e73af647752d1ce5743c3 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-88822",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-jackson-2.9.10.3@sha256:623d21821fe90e3eb6f343b102b03378851269e9cd2e73af647752d1ce5743c3 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-88823",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-jackson-2.9.10.3@sha256:623d21821fe90e3eb6f343b102b03378851269e9cd2e73af647752d1ce5743c3 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-88823",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-jackson-2.9.10.3@sha256:623d21821fe90e3eb6f343b102b03378851269e9cd2e73af647752d1ce5743c3 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "2.18.11, 2.21.7, 2.22.3",
+     "id": "CVE-2026-91776",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.21.7, 2.18.11, 2.22.3",
+     "id": "CVE-2026-91777",
+     "kev": false,
+     "path": "app/lib/jackson-databind-2.9.10.3.jar",
+     "pkg": "com.fasterxml.jackson.core:jackson-databind",
+     "severity": "HIGH",
+     "version": "2.9.10.3"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-95691",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-jackson-2.9.10.3@sha256:623d21821fe90e3eb6f343b102b03378851269e9cd2e73af647752d1ce5743c3 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-95691",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-jackson-2.9.10.3@sha256:623d21821fe90e3eb6f343b102b03378851269e9cd2e73af647752d1ce5743c3 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-95692",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-jackson-2.9.10.3@sha256:623d21821fe90e3eb6f343b102b03378851269e9cd2e73af647752d1ce5743c3 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-95692",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-jackson-2.9.10.3@sha256:623d21821fe90e3eb6f343b102b03378851269e9cd2e73af647752d1ce5743c3 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    }
+   ],
+   "os": {
+    "eosl": false,
+    "family": "alpine",
+    "name": "3.22.8"
+   },
+   "scanned": true
+  }
+ }
+}

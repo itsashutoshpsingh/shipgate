@@ -1,0 +1,121 @@
+{
+  "allow_cases": 13,
+  "cases": 45,
+  "deny_cases": 32,
+  "gates": {
+    "cosign+trivy-critical": {
+      "correct": 26,
+      "false_allow": 9,
+      "false_block": 10
+    },
+    "cosign-only": {
+      "correct": 22,
+      "false_allow": 23,
+      "false_block": 0
+    },
+    "shipgate": {
+      "correct": 45,
+      "false_allow": 0,
+      "false_block": 0
+    },
+    "trivy-gate": {
+      "correct": 31,
+      "false_allow": 1,
+      "false_block": 13
+    }
+  },
+  "rows": [
+    {
+      "cosign+trivy-critical": 2,
+      "cosign-only": 3,
+      "expect": "allow",
+      "kind": "good",
+      "n": 3,
+      "shipgate": 3,
+      "trivy-gate": 0
+    },
+    {
+      "cosign+trivy-critical": 3,
+      "cosign-only": 3,
+      "expect": "deny",
+      "kind": "unsigned",
+      "n": 3,
+      "shipgate": 3,
+      "trivy-gate": 3
+    },
+    {
+      "cosign+trivy-critical": 3,
+      "cosign-only": 3,
+      "expect": "deny",
+      "kind": "wrong-signer",
+      "n": 3,
+      "shipgate": 3,
+      "trivy-gate": 3
+    },
+    {
+      "cosign+trivy-critical": 3,
+      "cosign-only": 3,
+      "expect": "deny",
+      "kind": "tampered-tag",
+      "n": 3,
+      "shipgate": 3,
+      "trivy-gate": 3
+    },
+    {
+      "cosign+trivy-critical": 1,
+      "cosign-only": 0,
+      "expect": "deny",
+      "kind": "no-provenance",
+      "n": 3,
+      "shipgate": 3,
+      "trivy-gate": 3
+    },
+    {
+      "cosign+trivy-critical": 1,
+      "cosign-only": 0,
+      "expect": "deny",
+      "kind": "wrong-builder",
+      "n": 3,
+      "shipgate": 3,
+      "trivy-gate": 3
+    },
+    {
+      "cosign+trivy-critical": 1,
+      "cosign-only": 0,
+      "expect": "deny",
+      "kind": "forged-provenance",
+      "n": 3,
+      "shipgate": 3,
+      "trivy-gate": 3
+    },
+    {
+      "cosign+trivy-critical": 1,
+      "cosign-only": 0,
+      "expect": "deny",
+      "kind": "no-sbom",
+      "n": 3,
+      "shipgate": 3,
+      "trivy-gate": 3
+    },
+    {
+      "cosign+trivy-critical": 9,
+      "cosign-only": 10,
+      "expect": "allow/deny",
+      "kind": "contents",
+      "n": 18,
+      "shipgate": 18,
+      "trivy-gate": 8
+    },
+    {
+      "cosign+trivy-critical": 2,
+      "cosign-only": 0,
+      "expect": "deny",
+      "kind": "base image",
+      "n": 3,
+      "shipgate": 3,
+      "trivy-gate": 2
+    }
+  ],
+  "shipgate_kev_sets_correct": 45,
+  "shipgate_reasons_correct": 45
+}

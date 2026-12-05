@@ -1,0 +1,51 @@
+{
+  "deprecated": [],
+  "eosl": [],
+  "images": 41,
+  "kev_catalog": "2026.12.04",
+  "kev_cves": {
+    "CVE-2026-123158 (openssh-client)": [
+      "golang",
+      "node",
+      "python",
+      "ruby"
+    ]
+  },
+  "median_age_days": 2,
+  "older_than_90_days": 3,
+  "pass_default_policy": 0,
+  "provenance_present": 38,
+  "provenance_signed": 0,
+  "run_started": "2026-12-05T03:23:21Z",
+  "sbom_present": 37,
+  "scanned": 41,
+  "signature_present": 0,
+  "skipped": [
+    {
+      "name": "openjdk",
+      "rank": null,
+      "why": "no latest tag on Docker Hub"
+    },
+    {
+      "name": "centos",
+      "rank": 26,
+      "why": "no latest tag on Docker Hub"
+    },
+    {
+      "name": "consul",
+      "rank": 29,
+      "why": "no latest tag on Docker Hub"
+    },
+    {
+      "name": "elasticsearch",
+      "rank": 31,
+      "why": "no latest tag on Docker Hub"
+    },
+    {
+      "name": "vault",
+      "rank": 39,
+      "why": "no latest tag on Docker Hub"
+    }
+  ],
+  "with_kev": 4
+}

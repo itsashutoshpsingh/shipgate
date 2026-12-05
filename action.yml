@@ -1,0 +1,73 @@
+name: shipgate
+description: Release gate for container images. Blocks unsigned images, missing provenance or SBOM, known-exploited vulnerabilities and end-of-support bases.
+author: Ashutosh Pal Singh
+branding:
+  icon: shield
+  color: green
+inputs:
+  images:
+    description: Image references to gate, one per line (tags are resolved to digests first).
+    required: true
+  config:
+    description: Path to shipgate.yaml.
+    default: shipgate.yaml
+  attest:
+    description: Sign a verdict attestation (keyless) for every allowed image, for admission control to require.
+    default: "false"
+  insecure-registry:
+    description: Allow plain-HTTP registries (labs only).
+    default: "false"
+  kev-url:
+    description: Where to fetch the CISA KEV catalogue if feeds.kev in the config does not exist yet.
+    default: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json
+outputs:
+  result:
+    description: allow, deny or error
+    value: ${{ steps.gate.outputs.result }}
+runs:
+  using: composite
+  steps:
+    - uses: sigstore/cosign-installer@v3
+    - uses: aquasecurity/setup-trivy@v0.2.3
+      with:
+        version: v0.77.0
+        cache: true
+    - uses: open-policy-agent/setup-opa@v2
+      with:
+        version: 1.23.0
+    - uses: imjasonh/setup-crane@v0.4
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.13"
+    - name: Install shipgate
+      shell: bash
+      run: pip install --quiet "${{ github.action_path }}"
+    - name: Feeds
+      shell: bash
+      env:
+        CONFIG: ${{ inputs.config }}
+        KEV_URL: ${{ inputs.kev-url }}
+      run: |
+        kev=$(python -c "import yaml,sys; c=yaml.safe_load(open('$CONFIG')) or {}; print((c.get('feeds') or {}).get('kev') or 'feeds/kev.json')")
+        if [ ! -f "$kev" ]; then mkdir -p "$(dirname "$kev")"; curl -fsSL "$KEV_URL" -o "$kev"; fi
+        trivy image --download-db-only --quiet
+        trivy image --download-java-db-only --quiet
+    - name: Gate
+      id: gate
+      shell: bash
+      env:
+        IMAGES: ${{ inputs.images }}
+        CONFIG: ${{ inputs.config }}
+        ATTEST: ${{ inputs.attest }}
+        INSECURE: ${{ inputs.insecure-registry }}
+      run: |
+        set +e
+        flags=()
+        [ "$ATTEST" = "true" ] && flags+=(--attest)
+        [ "$INSECURE" = "true" ] && flags+=(--insecure)
+        mapfile -t imgs < <(printf '%s\n' "$IMAGES" | sed '/^\s*$/d')
+        shipgate check -c "$CONFIG" --json shipgate-result.json "${flags[@]}" "${imgs[@]}"
+        code=$?
+        case $code in 0) r=allow;; 1) r=deny;; *) r=error;; esac
+        echo "result=$r" >> "$GITHUB_OUTPUT"
+        exit $code

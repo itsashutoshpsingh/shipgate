@@ -1,0 +1,6 @@
+work/
+.tools/
+.venv/
+__pycache__/
+*.egg-info/
+shipgate-result.json

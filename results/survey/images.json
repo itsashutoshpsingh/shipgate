@@ -1,0 +1,2723 @@
+{
+  "images": [
+    {
+      "amd64_digest": "sha256:9aa9949a8f50829ed3e3f5e14c95afd99caa00b0b5a5444ded23aca599458add",
+      "created": "2026-11-24T04:17:59.891849178Z",
+      "deprecated": false,
+      "index_digest": "sha256:6a3df739b6312289e87d70947d900669c1b3087474ece5814b9c01bbf2e6dde3",
+      "last_updated": "2026-11-26T01:52:28.413351Z",
+      "name": "nginx",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 13682240103,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 1,
+        "findings": 474,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "debian",
+          "name": "13.8"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:9685b0b082a391511f5a23fce944c97f1441a4d2d361b4766f7f7f2e1cdfe657",
+      "created": "2026-12-04T22:59:11.738817769Z",
+      "deprecated": false,
+      "index_digest": "sha256:b18278b4d0cd4316627808ca5cef85060c13a3122fd8acb1db7a0e5888cc182b",
+      "last_updated": "2026-12-05T02:35:27.303951Z",
+      "name": "memcached",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 13465360763,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 0,
+        "findings": 198,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "debian",
+          "name": "13.8"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:f97baa533a26513c453a362be331a43eb60214302f449c16571b23cea141dce4",
+      "created": "2026-05-13T02:21:49Z",
+      "deprecated": false,
+      "index_digest": "sha256:a46257e06c82ad85242d0d38077d0a52d9896389ca60a1a59d3463db586e5fa4",
+      "last_updated": "2026-10-30T10:58:14.081369Z",
+      "name": "busybox",
+      "provenance": {
+        "present": false,
+        "signed": false,
+        "types": []
+      },
+      "pull_count": 13089777506,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 0,
+        "findings": 0,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "",
+          "name": ""
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:3fb624f672a1cb628d0bdc0f533cffad31345421eedf16ab1f85ed1ea0d07d2e",
+      "created": "2026-11-24T04:29:15.13909244Z",
+      "deprecated": false,
+      "index_digest": "sha256:4ea94de574c17f0372722806c949757050fbb1cd7648410fe45d6bba275cc00e",
+      "last_updated": "2026-11-29T01:07:38.786446Z",
+      "name": "postgres",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 12974870196,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 2,
+        "findings": 456,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "debian",
+          "name": "13.8"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:9a02d613f3a6d99870f9a9dd74a8cd2fe7cd1e61ff8d0b44381464e26b8b8d0d",
+      "created": "2026-12-04T01:25:37.117036296Z",
+      "deprecated": false,
+      "index_digest": "sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc",
+      "last_updated": "2026-12-04T05:24:36.751Z",
+      "name": "alpine",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 12650046027,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 0,
+        "findings": 0,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "alpine",
+          "name": "3.25.0"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:fb203e9d513a16f6ac069fe15b907afefd760ce513aaf7371171d148be0ebc82",
+      "created": "2026-12-04T20:34:38.395127329Z",
+      "deprecated": false,
+      "index_digest": "sha256:b80ef1faddf9f0770ea4ee3da03b9d826dc3e566d541a5ae6c833acf80307212",
+      "last_updated": "2026-12-05T00:12:27.717648Z",
+      "name": "redis",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 11859567508,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 0,
+        "findings": 191,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "debian",
+          "name": "13.8"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:59ece4bf6b7ecc5850550e13c2703fd252715fa4b0108bddb402651f68274c4c",
+      "created": "1970-01-01T00:00:00Z",
+      "deprecated": false,
+      "index_digest": "sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd",
+      "last_updated": "2026-12-03T07:04:50.360258Z",
+      "name": "ubuntu",
+      "provenance": {
+        "present": false,
+        "signed": false,
+        "types": []
+      },
+      "pull_count": 10231599118,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 0,
+        "findings": 95,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "ubuntu",
+          "name": "26.04"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:e5023b583e6b01a5f4b65bda124eea005e41217fe262699a27a8a05ede521708",
+      "created": "2026-12-04T22:30:01.836899466Z",
+      "deprecated": false,
+      "index_digest": "sha256:05b4c03bc012030c217aa4bcdb7bcb67f24e99701bb3ec73b365d0dd0e1f4d2d",
+      "last_updated": "2026-12-05T02:12:41.384943Z",
+      "name": "python",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 9822296392,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 6,
+        "findings": 3999,
+        "kev": [
+          {
+            "fixed": "",
+            "id": "CVE-2026-123158",
+            "path": "mirror.gcr.io/library/python@sha256:e5023b583e6b01a5f4b65bda124eea005e41217fe262699a27a8a05ede521708 (debian 13.8)",
+            "pkg": "openssh-client",
+            "version": "1:10.0p1-7+deb13u4"
+          }
+        ],
+        "os": {
+          "eosl": false,
+          "family": "debian",
+          "name": "13.8"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:f5effcf17a0012bce2f6cd1f2d751f194d950c01d32d6969a292e3989dd0d08d",
+      "created": "2026-12-04T22:11:53.486131545Z",
+      "deprecated": false,
+      "index_digest": "sha256:7cac8c49096be811e6fd4b965ace0998580f863837b09ad882cc236c461ac48a",
+      "last_updated": "2026-12-04T23:42:24.318056Z",
+      "name": "node",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 7615923297,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 6,
+        "findings": 3968,
+        "kev": [
+          {
+            "fixed": "",
+            "id": "CVE-2026-123158",
+            "path": "mirror.gcr.io/library/node@sha256:f5effcf17a0012bce2f6cd1f2d751f194d950c01d32d6969a292e3989dd0d08d (debian 13.8)",
+            "pkg": "openssh-client",
+            "version": "1:10.0p1-7+deb13u4"
+          }
+        ],
+        "os": {
+          "eosl": false,
+          "family": "debian",
+          "name": "13.8"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:1c05b4c4d4aed5540e7c26101361325bf8c949f98ddc5cb9253d95bb2f407147",
+      "created": "2026-12-02T20:12:56.003497809Z",
+      "deprecated": false,
+      "index_digest": "sha256:144d9b5b956be348519c6f034d80eb62757c737a5b8991fb4e49bb941b28939d",
+      "last_updated": "2026-12-02T23:03:56.571821Z",
+      "name": "mysql",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 5328000842,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 1,
+        "findings": 81,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "oracle",
+          "name": "9.9"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:0c0ec178e3a3af9a3ba1d4364102eb8473e5498d9b1e54c2b458a3d1585834df",
+      "created": "2026-12-02T05:17:47.928188106Z",
+      "deprecated": false,
+      "index_digest": "sha256:f3ab7aaf2a3e69494655e418eb450569a0bb6a1a913c3dc624245a0000bfaf4b",
+      "last_updated": "2026-12-02T09:09:03.320908Z",
+      "name": "mongo",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 4959817730,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 1,
+        "findings": 194,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "ubuntu",
+          "name": "26.04"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:98fa7a33501c7d2e51be022bacb570b45fbe6c808d4caeaf9cfb6197cc105d4f",
+      "created": "2026-11-24T04:16:39.508646967Z",
+      "deprecated": false,
+      "index_digest": "sha256:eef26a140e2817b6d9fa9b9eba883eb79b5a40032ca988503c8f7e40f90d0959",
+      "last_updated": "2026-11-25T04:52:45.955789Z",
+      "name": "httpd",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 4765867517,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 1,
+        "findings": 348,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "debian",
+          "name": "13.8"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:66581a8409904edfa18ef229a6af21672f425235790b50059a2924e7463776a6",
+      "created": "2026-12-02T05:22:12.850958382Z",
+      "deprecated": false,
+      "index_digest": "sha256:081a2fa04e33290157429b45fd6ec58ac4ed4007d7851fdc33d9d18f626699d7",
+      "last_updated": "2026-12-04T23:53:17.820848Z",
+      "name": "rabbitmq",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 3939993753,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 0,
+        "findings": 106,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "ubuntu",
+          "name": "26.04"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:d367ae4192b30dd0559d1d21cfe7a9465c5b03344960eb51cdfcb5479e765d79",
+      "created": "2026-11-25T00:08:17.446896756Z",
+      "deprecated": false,
+      "index_digest": "sha256:788c403e819858c41171119a6fa32ac79431d3ea5b50596a9712a5a7db5a1679",
+      "last_updated": "2026-11-29T07:07:49.692583Z",
+      "name": "docker",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 3700652429,
+      "sbom": {
+        "present": false,
+        "types": []
+      },
+      "scan": {
+        "critical": 0,
+        "findings": 59,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "alpine",
+          "name": "3.24.4"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:2e288bd466b23d4c62a76c89ddddb2965798b7a3f925aaa4400982b5028e7f92",
+      "created": "2026-11-23T19:37:01.321953516Z",
+      "deprecated": false,
+      "index_digest": "sha256:00c9734983e74ae35a1fc18eaee9e9da13f3dde95c4e45b3b8c3b60e0dbd2d17",
+      "last_updated": "2026-11-24T11:10:36.481633Z",
+      "name": "traefik",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 3625448820,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 0,
+        "findings": 28,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "alpine",
+          "name": "3.24.4"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:d1a8d0a4eeb63aff09f5f34d4d80505e0ba81905f36158cc3970d8e07179e59e",
+      "created": "2026-03-23T21:33:59.562202219Z",
+      "deprecated": false,
+      "index_digest": "sha256:1e4c05b897a751332ce85c7e9449da2d93514ea2dea6dbb0e2753c9e949b2bfa",
+      "last_updated": "2026-11-16T21:41:23.344222Z",
+      "name": "hello-world",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 3404969880,
+      "sbom": {
+        "present": false,
+        "types": []
+      },
+      "scan": {
+        "critical": 0,
+        "findings": 0,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "",
+          "name": ""
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:430ac7555f97779cb7aed55773932ef4abda8c42463e650c8086b4f8b6947806",
+      "created": "2026-12-02T05:17:03.158223278Z",
+      "deprecated": false,
+      "index_digest": "sha256:396c449ce655b679f6abca2ecbcf7c2dfe1df233b3f22d83f2db17d5fcd1006c",
+      "last_updated": "2026-12-02T23:37:17.290572Z",
+      "name": "mariadb",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 3294968781,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 1,
+        "findings": 186,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "ubuntu",
+          "name": "26.04"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:e65b9442d27a8cbb2fde9128832d75154664528d8ab6b5b6e951800d613cc12a",
+      "created": "2026-11-24T06:15:21.879895269Z",
+      "deprecated": false,
+      "index_digest": "sha256:6c84d962396dfb090cedb41e7ec9e9f979888641bb159a317a2bcb11c4f99bd5",
+      "last_updated": "2026-12-03T10:23:47.758827Z",
+      "name": "golang",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 2825976840,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 4,
+        "findings": 2663,
+        "kev": [
+          {
+            "fixed": "",
+            "id": "CVE-2026-123158",
+            "path": "mirror.gcr.io/library/golang@sha256:e65b9442d27a8cbb2fde9128832d75154664528d8ab6b5b6e951800d613cc12a (debian 13.8)",
+            "pkg": "openssh-client",
+            "version": "1:10.0p1-7+deb13u4"
+          }
+        ],
+        "os": {
+          "eosl": false,
+          "family": "debian",
+          "name": "13.8"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-05T02:25:22.036028Z",
+      "name": "openjdk",
+      "pull_count": 2618815311,
+      "skipped": "no latest tag on Docker Hub",
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:1c2fd3096624441883bc13fd646c376664b3ee8a990fde0f6246e567349512e9",
+      "created": "2026-11-23T00:00:00Z",
+      "deprecated": false,
+      "index_digest": "sha256:3cda3ca472ce45507a5109c6a3907093e24d9ae67d55954c9a07a45665dafba2",
+      "last_updated": "2026-11-25T20:24:21.196594Z",
+      "name": "debian",
+      "provenance": {
+        "present": false,
+        "signed": false,
+        "types": []
+      },
+      "pull_count": 1845500314,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 0,
+        "findings": 218,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "debian",
+          "name": "13.8"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:0048f150f897f13caeb4874e7a9c581792c6a7a101f60b024ddec7d81835cf89",
+      "created": "2026-12-04T00:08:35.029196704Z",
+      "deprecated": false,
+      "index_digest": "sha256:29172d09b5bc18e830ee72cb587f969766f6305b479daacab52575e1bbc27469",
+      "last_updated": "2026-12-04T05:38:26.913603Z",
+      "name": "registry",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 1803707808,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 0,
+        "findings": 36,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "alpine",
+          "name": "3.24.4"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:6bd28cde10af820706f11ae72cd0c7ff4574c4ff8fbe99984cd90820a5221487",
+      "created": "2026-12-04T22:36:21.253618434Z",
+      "deprecated": false,
+      "index_digest": "sha256:1801dd3a6c10e96e0e3e7be9d49013fdc76954d11588e4136f272a523a46418a",
+      "last_updated": "2026-12-05T02:02:11.198443Z",
+      "name": "ruby",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 1603217877,
+      "rank": 22,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 6,
+        "findings": 3945,
+        "kev": [
+          {
+            "fixed": "",
+            "id": "CVE-2026-123158",
+            "path": "mirror.gcr.io/library/ruby@sha256:6bd28cde10af820706f11ae72cd0c7ff4574c4ff8fbe99984cd90820a5221487 (debian 13.8)",
+            "pkg": "openssh-client",
+            "version": "1:10.0p1-7+deb13u4"
+          }
+        ],
+        "os": {
+          "eosl": false,
+          "family": "debian",
+          "name": "13.8"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:c0e9307f299de9b16f1054f7b7b85a5e7d11aacde727252d2a0eb41f7210a3c3",
+      "created": "2026-11-24T05:18:16.649267326Z",
+      "deprecated": false,
+      "index_digest": "sha256:5514072bf6fadd563e98959724880fbc0afb99455a8644e878d373aabf7706d5",
+      "last_updated": "2026-12-05T03:16:05.654383Z",
+      "name": "wordpress",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 1519125556,
+      "rank": 23,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 4,
+        "findings": 2880,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "debian",
+          "name": "13.8"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:262f3083f4ccfb92d40438212d2a0348a68be14f9f753af5e50e0a8da3397d8e",
+      "created": "2026-11-24T04:20:43.936788239Z",
+      "deprecated": false,
+      "index_digest": "sha256:9bc69093cdff73d2dcf12bc34f4c308b8496a27dc3e6a4d0c332877289c6bf13",
+      "last_updated": "2026-12-01T07:02:11.306599Z",
+      "name": "php",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 1424959995,
+      "rank": 24,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 4,
+        "findings": 2437,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "debian",
+          "name": "13.8"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:3716d75ab09e213b7147a5cf672e6a47e754aa9d10bcd4f30c6a6af24c1687ac",
+      "created": "2026-12-03T23:39:40.387776061Z",
+      "deprecated": false,
+      "index_digest": "sha256:94ee8e7807f7eabc591eb00000a71d6d4e13327e631a3af0cd9b8abe2d3d6be6",
+      "last_updated": "2026-12-04T01:51:36.658853Z",
+      "name": "sonarqube",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 1232651190,
+      "rank": 25,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 0,
+        "findings": 170,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "ubuntu",
+          "name": "24.04"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "deprecated": true,
+      "last_updated": "2022-12-09T19:13:54.287062Z",
+      "name": "centos",
+      "pull_count": 1187628694,
+      "rank": 26,
+      "skipped": "no latest tag on Docker Hub",
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:ccededf1eac7e02b8e8ef606e9ef36f16f6ff813c579ef7ce07621a8ce612061",
+      "created": "2026-12-03T00:55:59.932661462Z",
+      "deprecated": false,
+      "index_digest": "sha256:963e56e93ee970ee2d1c88fe32664d274259e3b21ade20c3a87f98a30f410290",
+      "last_updated": "2026-12-03T05:57:14.767855Z",
+      "name": "haproxy",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 1142631200,
+      "rank": 27,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 0,
+        "findings": 233,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "debian",
+          "name": "13.8"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:b6bc9e4fbf97118cc513c35d50532e4a72da99c30e0ab3a19fd590f884d8439d",
+      "created": "2026-11-24T04:40:23.735641057Z",
+      "deprecated": false,
+      "index_digest": "sha256:94e98bf5a07587c91bac4f6059aa2ddc172cd246bbd296852a30654192a38a03",
+      "last_updated": "2026-12-02T07:21:15.718212Z",
+      "name": "influxdb",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 1124102906,
+      "rank": 28,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 2,
+        "findings": 574,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "debian",
+          "name": "12.15"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2024-03-16T08:17:23.033366Z",
+      "name": "consul",
+      "pull_count": 1060102806,
+      "rank": 29,
+      "skipped": "no latest tag on Docker Hub",
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:a46ea519c0e1f9ea7d45b9584b012055c0ff8ca5756cd18cebb3d417ee660db7",
+      "created": "2026-11-24T05:35:41.321698014Z",
+      "deprecated": false,
+      "index_digest": "sha256:8b59ac6b521409e84ae084429f1cc9e4b381aa39d836ac38f7a03e9fb913fd9f",
+      "last_updated": "2026-11-30T10:51:35.306014Z",
+      "name": "nextcloud",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 1050735861,
+      "rank": 30,
+      "sbom": {
+        "present": false,
+        "types": []
+      },
+      "scan": {
+        "critical": 4,
+        "findings": 3075,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "debian",
+          "name": "13.8"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:d72aeffe13d48b25be35854895dfacf33b42b5d308e92f626b356199be96f951",
+      "created": "2026-12-04T02:08:38.180811728Z",
+      "deprecated": false,
+      "index_digest": "sha256:3d8551cc614021b91b8079a8924cc32b8e95c556da686740db2ac38dec438987",
+      "last_updated": "2026-12-04T04:30:36.772607Z",
+      "name": "amazonlinux",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 993756521,
+      "rank": 32,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 0,
+        "findings": 0,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "amazon",
+          "name": "2023.12.20261127 (Amazon Linux)"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:61fa25a6c60dc4352f5f2048e46375746cabd8a649ff30e30475c6d5ce048775",
+      "created": "2026-12-02T06:25:54.44172426Z",
+      "deprecated": false,
+      "index_digest": "sha256:a557ebf641d4b4cd52bcbe2eab0428e4fbb32906f1e9141a94e6d5ee93ffbdab",
+      "last_updated": "2026-12-05T01:35:02.732709Z",
+      "name": "tomcat",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 836095051,
+      "rank": 33,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 0,
+        "findings": 199,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "ubuntu",
+          "name": "26.04"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:2173548f79f3a0d9e0a9228d972f4a24d1d86294e2849c1ea1cf83caa68ffc71",
+      "created": "2026-12-02T08:36:19.084185235Z",
+      "deprecated": false,
+      "index_digest": "sha256:6cf6dbf7adbc1b36134edad7a1f0f0b3c1b2426f0ad9d1816e8aced6cee814c8",
+      "last_updated": "2026-12-05T01:29:40.113408Z",
+      "name": "maven",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 797922996,
+      "rank": 34,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 0,
+        "findings": 220,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "ubuntu",
+          "name": "26.04"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:fc9cbc100585871d18d4e451cca7021785c90a7006087427ae5ceb3e4efe6424",
+      "created": "2026-11-05T19:37:08.620385055Z",
+      "deprecated": false,
+      "index_digest": "sha256:4851e54a46b206517c574821bb5cc67f170d2156041e9fbc4c9193b45e84a75b",
+      "last_updated": "2026-11-23T05:52:50.271173Z",
+      "name": "caddy",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 792406874,
+      "rank": 35,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 0,
+        "findings": 38,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "alpine",
+          "name": "3.24.4"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:339bc867f81aff6a22c106563858b2b52612b38e4aa783d8a8e018202168d984",
+      "created": "2026-11-17T18:03:02.294247137Z",
+      "deprecated": false,
+      "index_digest": "sha256:fa12172a051310efe5bcb7a6a11b77bd5faacb82cbacd7742aa758bf024fd8e4",
+      "last_updated": "2026-11-17T19:02:12.575554Z",
+      "name": "eclipse-mosquitto",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 702391944,
+      "rank": 36,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 0,
+        "findings": 30,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "alpine",
+          "name": "3.24.4"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:deb468edbd62e73eff3953115d5896d4edaa80df12b0ca5637b0c776886ebac1",
+      "created": "2026-11-26T01:17:22.167376342Z",
+      "deprecated": false,
+      "index_digest": "sha256:ed12bf60e0d634c48d403ed02ae8b67fb3f885cbd939c4d4ba7ea05c05a4741a",
+      "last_updated": "2026-11-26T02:10:51.972949Z",
+      "name": "telegraf",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 651043938,
+      "rank": 37,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 2,
+        "findings": 553,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "debian",
+          "name": "12.15"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:043b0a6d74d898e87d0d71b385d509d118efd291df5b549e392fb57fec94672a",
+      "created": "2026-12-04T22:56:15.738824408Z",
+      "deprecated": false,
+      "index_digest": "sha256:32af9f1af22a6a8575d2934eb6c62ea8a8ab62c8026bd33aa554b2510c466f2c",
+      "last_updated": "2026-12-05T02:03:28.846066Z",
+      "name": "bash",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 595742758,
+      "rank": 38,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 0,
+        "findings": 0,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "alpine",
+          "name": "3.25.0"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2024-03-16T09:21:40.587196Z",
+      "name": "vault",
+      "pull_count": 556169788,
+      "rank": 39,
+      "skipped": "no latest tag on Docker Hub",
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:49bdfed3c2586fc47ee18b14eae6ec21c7b035947e16377228ddd744082c4e6a",
+      "created": "2026-11-23T18:13:48.422794465Z",
+      "deprecated": false,
+      "index_digest": "sha256:cb8e97bff72b58e911743a0609075446bc0881fb7eca79137d8bc73736840a2b",
+      "last_updated": "2026-11-28T17:48:35.479142Z",
+      "name": "adminer",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 413894181,
+      "rank": 40,
+      "sbom": {
+        "present": false,
+        "types": []
+      },
+      "scan": {
+        "critical": 0,
+        "findings": 37,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "alpine",
+          "name": "3.24.4"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:9732b1c9dff273bc6957727651d8ec17d8d9fd961d774539c54f5f67b0a54db6",
+      "created": "2026-12-02T05:10:27.847362946Z",
+      "deprecated": false,
+      "index_digest": "sha256:eb239215d8ac266fa3bee3a79b24274dcfb53ce7e762d24d2147685435b1aaec",
+      "last_updated": "2026-12-04T05:15:47.18254Z",
+      "name": "eclipse-temurin",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 404316526,
+      "rank": 41,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 0,
+        "findings": 199,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "ubuntu",
+          "name": "26.04"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:81aec973713a260a77d27de5f2790704ab73f0d682936525f36fd0039f8c2e44",
+      "created": "2026-12-05T01:33:02.069267574Z",
+      "deprecated": false,
+      "index_digest": "sha256:887997f410d2faed15c941ce4d6bea3c44567aedd705b3b71bd8d39f9070c4ae",
+      "last_updated": "2026-12-05T02:46:40.588112Z",
+      "name": "ghost",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 383861902,
+      "rank": 42,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 4,
+        "findings": 403,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "debian",
+          "name": "12.15"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:5866385081be63f6a8b7fd88ccf4105254183e8223e4ff51eff769bda6e0ddae",
+      "created": "2026-12-02T05:16:23.716582975Z",
+      "deprecated": false,
+      "index_digest": "sha256:68befe568d7fa6b97106cce18c619659529a065c6ae9d7717b77e906bf216e9e",
+      "last_updated": "2026-12-02T07:51:29.836374Z",
+      "name": "kong",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 365850684,
+      "rank": 43,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 0,
+        "findings": 68,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "ubuntu",
+          "name": "24.04"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:ebb2153bc7c3da4df372b8ec1e75f5bcf88d7fd61c471eb2076d403bc90889cb",
+      "created": "2026-12-01T18:15:37.41610426Z",
+      "deprecated": false,
+      "index_digest": "sha256:43d5d54d5298aa5a3cc045395c0018cfe7f889492f7483db6f350f3297ff11b7",
+      "last_updated": "2026-12-01T19:59:36.16744Z",
+      "name": "zookeeper",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 362902373,
+      "rank": 44,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 0,
+        "findings": 165,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "ubuntu",
+          "name": "22.04"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:a187b49893744f9c4b408657b3c6362c851859c93f2d021d6c3ea076be09035d",
+      "created": "2026-12-02T06:22:10.589506616Z",
+      "deprecated": false,
+      "index_digest": "sha256:191a50019c34ed1893ff2d49d962ff6959f270107434e443139a249e911ddb8c",
+      "last_updated": "2026-12-05T00:58:58.814041Z",
+      "name": "solr",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 359630135,
+      "rank": 45,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 0,
+        "findings": 100,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "ubuntu",
+          "name": "24.04"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:2bc859927b91dd0e4d8648684efdf111811c5b1a3f1ee9c7e2eae6d45afbd28a",
+      "created": "2026-12-02T06:18:10.670739739Z",
+      "deprecated": false,
+      "index_digest": "sha256:b7e43b361ed07269cd64dc00bfc8127f61606062dcf42fbbf12527071419bcd7",
+      "last_updated": "2026-12-02T22:44:31.610589Z",
+      "name": "neo4j",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 335755970,
+      "rank": 46,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 3,
+        "findings": 1610,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "debian",
+          "name": "13.8"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:259f1b1bb8f65fcbf946a07641bedf54bcc7ca79c952db86fb7318c1cdcb6fb1",
+      "created": "2026-12-02T06:14:07.806762377Z",
+      "deprecated": false,
+      "index_digest": "sha256:eac075c62b05b8129307dace8bdfd5da4e7c9c87ef0fc896324ef1608bab8742",
+      "last_updated": "2026-12-04T22:23:42.48729Z",
+      "name": "gradle",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 311692362,
+      "rank": 47,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 0,
+        "findings": 252,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "ubuntu",
+          "name": "26.04"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:382facc92234327c9b0396372e068a82e57af3ecc6bc791175abb9f21df70ac9",
+      "created": "2026-12-02T05:28:52.707357861Z",
+      "deprecated": false,
+      "index_digest": "sha256:2f273c245a9252da83fae68a926036c4ed7988c69a847c7b6e73e8f802eada31",
+      "last_updated": "2026-12-02T08:40:44.629374Z",
+      "name": "cassandra",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 279200734,
+      "rank": 48,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 2,
+        "findings": 477,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "debian",
+          "name": "13.8"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:16ec1773958dcc4baa97c9256ef36cb537f6fa86343f4d8b2eb65e174bdd13c3",
+      "created": "2024-03-08T19:22:05Z",
+      "deprecated": true,
+      "index_digest": "sha256:1b23d7976f0210dbec74045c209e52fbb26d29b2e873d6c6fa3d3f0ae32c2a64",
+      "last_updated": "2024-11-21T01:29:49.929897Z",
+      "name": "mongo-express",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 278989892,
+      "rank": 49,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 5,
+        "findings": 145,
+        "kev": [],
+        "os": {
+          "eosl": true,
+          "family": "alpine",
+          "name": "3.18.6"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:be646c8caa022c84124c304a75f82607e993d85db764537e7d3ba0f6e8e91120",
+      "created": "2026-11-11T20:54:27.071083595Z",
+      "deprecated": false,
+      "index_digest": "sha256:4b83414183aa5fb87cd164962c47eaffd214e84668dc4fa4f1d4c44a3e765ee8",
+      "last_updated": "2026-11-16T22:57:42.946204Z",
+      "name": "nats",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 271370042,
+      "rank": 50,
+      "sbom": {
+        "present": false,
+        "types": []
+      },
+      "scan": {
+        "critical": 0,
+        "findings": 1,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "",
+          "name": ""
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:418d00adcc0e5ec7b817bf01ce5f1395e38699d13276b22a09f1f704c17ba7bb",
+      "created": "2026-12-04T21:35:46.041306933Z",
+      "deprecated": false,
+      "index_digest": "sha256:996337f4fb6a1b6df7b1b35fcae315ea70ad1b349e5c401217e0d2a3c8e6ba8d",
+      "last_updated": "2026-12-05T00:23:09.650338Z",
+      "name": "buildpack-deps",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 266682750,
+      "rank": 51,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 6,
+        "findings": 3944,
+        "kev": [
+          {
+            "fixed": "",
+            "id": "CVE-2026-123158",
+            "path": "mirror.gcr.io/library/buildpack-deps@sha256:418d00adcc0e5ec7b817bf01ce5f1395e38699d13276b22a09f1f704c17ba7bb (debian 13.8)",
+            "pkg": "openssh-client",
+            "version": "1:10.0p1-7+deb13u4"
+          }
+        ],
+        "os": {
+          "eosl": false,
+          "family": "debian",
+          "name": "13.8"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:00c34bf107ea859ce808b598ac1edad6ad3879136fc4425c8c8ab3cfb45b1b83",
+      "created": "2026-11-24T20:08:45.549421331Z",
+      "deprecated": false,
+      "index_digest": "sha256:5b2137f112f939a92788ceb5e55f54859d9dbf467a44037cf7760bdda949f365",
+      "last_updated": "2026-11-27T03:13:41.194Z",
+      "name": "composer",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 260033645,
+      "rank": 52,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 0,
+        "findings": 40,
+        "kev": [],
+        "os": {
+          "eosl": false,
+          "family": "alpine",
+          "name": "3.24.4"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    },
+    {
+      "amd64_digest": "sha256:df6a5c0befeb27e09f61db1291869c65ca65dfa3950abdc0db1f0ee3a0158a3f",
+      "created": "2026-12-04T22:17:12.596873927Z",
+      "deprecated": false,
+      "index_digest": "sha256:000d2db3557f7c94d3d5b077313b53623fcb03e3e03f1f5ac3f7a17dea09adf2",
+      "last_updated": "2026-12-05T00:47:13.637553Z",
+      "name": "perl",
+      "provenance": {
+        "present": true,
+        "signed": false,
+        "types": [
+          "https://slsa.dev/provenance/v0.2"
+        ]
+      },
+      "pull_count": 257048805,
+      "rank": 53,
+      "sbom": {
+        "present": true,
+        "types": [
+          "https://spdx.dev/Document"
+        ]
+      },
+      "scan": {
+        "critical": 6,
+        "findings": 3944,
+        "kev": [
+          {
+            "fixed": "",
+            "id": "CVE-2026-123158",
+            "path": "mirror.gcr.io/library/perl@sha256:df6a5c0befeb27e09f61db1291869c65ca65dfa3950abdc0db1f0ee3a0158a3f (debian 13.8)",
+            "pkg": "openssh-client",
+            "version": "1:10.0p1-7+deb13u4"
+          }
+        ],
+        "os": {
+          "eosl": false,
+          "family": "debian",
+          "name": "13.8"
+        },
+        "scanned": true
+      },
+      "signature": {
+        "cosign_sig_tags": [],
+        "present": false,
+        "referrers_total": 0,
+        "sigstore_referrers": 0
+      },
+      "tag": "latest"
+    }
+  ],
+  "kev_catalog": "2026.12.04",
+  "run_started": "2026-12-05T03:23:21Z",
+  "top": [
+    {
+      "deprecated": false,
+      "last_updated": "2026-11-26T01:52:28.413351Z",
+      "name": "nginx",
+      "pull_count": 13682244740,
+      "rank": 1
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-05T02:35:27.303951Z",
+      "name": "memcached",
+      "pull_count": 13465361692,
+      "rank": 2
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-10-30T10:58:14.081369Z",
+      "name": "busybox",
+      "pull_count": 13089782054,
+      "rank": 3
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-11-29T01:07:38.786446Z",
+      "name": "postgres",
+      "pull_count": 12974896107,
+      "rank": 4
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-04T05:24:36.751Z",
+      "name": "alpine",
+      "pull_count": 12650052587,
+      "rank": 5
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-05T00:12:27.717648Z",
+      "name": "redis",
+      "pull_count": 11859574983,
+      "rank": 6
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-03T07:04:50.360258Z",
+      "name": "ubuntu",
+      "pull_count": 10231602228,
+      "rank": 7
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-05T02:12:41.384943Z",
+      "name": "python",
+      "pull_count": 9822306894,
+      "rank": 8
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-04T23:42:24.318056Z",
+      "name": "node",
+      "pull_count": 7615933579,
+      "rank": 9
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-02T23:03:56.571821Z",
+      "name": "mysql",
+      "pull_count": 5328002935,
+      "rank": 10
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-02T09:09:03.320908Z",
+      "name": "mongo",
+      "pull_count": 4959818913,
+      "rank": 11
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-11-25T04:52:45.955789Z",
+      "name": "httpd",
+      "pull_count": 4765867757,
+      "rank": 12
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-04T23:53:17.820848Z",
+      "name": "rabbitmq",
+      "pull_count": 3939995419,
+      "rank": 13
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-11-29T07:07:49.692583Z",
+      "name": "docker",
+      "pull_count": 3700653542,
+      "rank": 14
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-11-24T11:10:36.481633Z",
+      "name": "traefik",
+      "pull_count": 3625449840,
+      "rank": 15
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-11-16T21:41:23.344222Z",
+      "name": "hello-world",
+      "pull_count": 3404970538,
+      "rank": 16
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-02T23:37:17.290572Z",
+      "name": "mariadb",
+      "pull_count": 3294970341,
+      "rank": 17
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-03T10:23:47.758827Z",
+      "name": "golang",
+      "pull_count": 2825979527,
+      "rank": 18
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-05T02:25:22.036028Z",
+      "name": "openjdk",
+      "pull_count": 2618815381,
+      "rank": 19
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-11-25T20:24:21.196594Z",
+      "name": "debian",
+      "pull_count": 1845503021,
+      "rank": 20
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-04T05:38:26.913603Z",
+      "name": "registry",
+      "pull_count": 1803708393,
+      "rank": 21
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-05T02:02:11.198443Z",
+      "name": "ruby",
+      "pull_count": 1603217877,
+      "rank": 22
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-05T03:16:05.654383Z",
+      "name": "wordpress",
+      "pull_count": 1519125556,
+      "rank": 23
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-01T07:02:11.306599Z",
+      "name": "php",
+      "pull_count": 1424959995,
+      "rank": 24
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-04T01:51:36.658853Z",
+      "name": "sonarqube",
+      "pull_count": 1232651190,
+      "rank": 25
+    },
+    {
+      "deprecated": true,
+      "last_updated": "2022-12-09T19:13:54.287062Z",
+      "name": "centos",
+      "pull_count": 1187628694,
+      "rank": 26
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-03T05:57:14.767855Z",
+      "name": "haproxy",
+      "pull_count": 1142631200,
+      "rank": 27
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-02T07:21:15.718212Z",
+      "name": "influxdb",
+      "pull_count": 1124102906,
+      "rank": 28
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2024-03-16T08:17:23.033366Z",
+      "name": "consul",
+      "pull_count": 1060102806,
+      "rank": 29
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-11-30T10:51:35.306014Z",
+      "name": "nextcloud",
+      "pull_count": 1050735861,
+      "rank": 30
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-02T20:25:26.004291Z",
+      "name": "elasticsearch",
+      "pull_count": 993913204,
+      "rank": 31
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-04T04:30:36.772607Z",
+      "name": "amazonlinux",
+      "pull_count": 993756521,
+      "rank": 32
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-05T01:35:02.732709Z",
+      "name": "tomcat",
+      "pull_count": 836095051,
+      "rank": 33
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-05T01:29:40.113408Z",
+      "name": "maven",
+      "pull_count": 797922996,
+      "rank": 34
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-11-23T05:52:50.271173Z",
+      "name": "caddy",
+      "pull_count": 792406874,
+      "rank": 35
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-11-17T19:02:12.575554Z",
+      "name": "eclipse-mosquitto",
+      "pull_count": 702391944,
+      "rank": 36
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-11-26T02:10:51.972949Z",
+      "name": "telegraf",
+      "pull_count": 651043938,
+      "rank": 37
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-05T02:03:28.846066Z",
+      "name": "bash",
+      "pull_count": 595742758,
+      "rank": 38
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2024-03-16T09:21:40.587196Z",
+      "name": "vault",
+      "pull_count": 556169788,
+      "rank": 39
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-11-28T17:48:35.479142Z",
+      "name": "adminer",
+      "pull_count": 413894181,
+      "rank": 40
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-04T05:15:47.18254Z",
+      "name": "eclipse-temurin",
+      "pull_count": 404316526,
+      "rank": 41
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-05T02:46:40.588112Z",
+      "name": "ghost",
+      "pull_count": 383861902,
+      "rank": 42
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-02T07:51:29.836374Z",
+      "name": "kong",
+      "pull_count": 365850684,
+      "rank": 43
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-01T19:59:36.16744Z",
+      "name": "zookeeper",
+      "pull_count": 362902373,
+      "rank": 44
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-05T00:58:58.814041Z",
+      "name": "solr",
+      "pull_count": 359630135,
+      "rank": 45
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-02T22:44:31.610589Z",
+      "name": "neo4j",
+      "pull_count": 335755970,
+      "rank": 46
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-04T22:23:42.48729Z",
+      "name": "gradle",
+      "pull_count": 311692362,
+      "rank": 47
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-02T08:40:44.629374Z",
+      "name": "cassandra",
+      "pull_count": 279200734,
+      "rank": 48
+    },
+    {
+      "deprecated": true,
+      "last_updated": "2024-11-21T01:29:49.929897Z",
+      "name": "mongo-express",
+      "pull_count": 278989892,
+      "rank": 49
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-11-16T22:57:42.946204Z",
+      "name": "nats",
+      "pull_count": 271370042,
+      "rank": 50
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-05T00:23:09.650338Z",
+      "name": "buildpack-deps",
+      "pull_count": 266682750,
+      "rank": 51
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-11-27T03:13:41.194Z",
+      "name": "composer",
+      "pull_count": 260033645,
+      "rank": 52
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-05T00:47:13.637553Z",
+      "name": "perl",
+      "pull_count": 257048805,
+      "rank": 53
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-02T22:11:06.340658Z",
+      "name": "percona",
+      "pull_count": 243674392,
+      "rank": 54
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-02T22:11:32.096465Z",
+      "name": "kibana",
+      "pull_count": 225508469,
+      "rank": 55
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-05T01:04:07.495048Z",
+      "name": "drupal",
+      "pull_count": 212357671,
+      "rank": 56
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-11-24T09:33:28.814733Z",
+      "name": "couchdb",
+      "pull_count": 210040014,
+      "rank": 57
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-02T20:53:26.567483Z",
+      "name": "logstash",
+      "pull_count": 203065703,
+      "rank": 58
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-05T01:45:39.327396Z",
+      "name": "rust",
+      "pull_count": 190663520,
+      "rank": 59
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-04T05:56:32.940119Z",
+      "name": "amazoncorretto",
+      "pull_count": 165884849,
+      "rank": 60
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-11-26T02:38:30.024437Z",
+      "name": "chronograf",
+      "pull_count": 158331642,
+      "rank": 61
+    },
+    {
+      "deprecated": true,
+      "last_updated": "2018-07-17T16:47:45.266614Z",
+      "name": "jenkins",
+      "pull_count": 149807717,
+      "rank": 62
+    },
+    {
+      "deprecated": true,
+      "last_updated": "2017-03-23T17:58:27.550146Z",
+      "name": "java",
+      "pull_count": 143243459,
+      "rank": 63
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-11-30T05:12:01.107762Z",
+      "name": "matomo",
+      "pull_count": 141502857,
+      "rank": 64
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-11-02T21:05:53.937484Z",
+      "name": "fedora",
+      "pull_count": 141244253,
+      "rank": 65
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-11-10T01:49:13.994474Z",
+      "name": "teamspeak",
+      "pull_count": 138170935,
+      "rank": 66
+    },
+    {
+      "deprecated": true,
+      "last_updated": "2019-10-19T09:22:56.635131Z",
+      "name": "sentry",
+      "pull_count": 124942025,
+      "rank": 67
+    },
+    {
+      "deprecated": true,
+      "last_updated": "2024-06-12T19:29:11.456403Z",
+      "name": "nats-streaming",
+      "pull_count": 107707534,
+      "rank": 68
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-11-29T10:40:58.58445Z",
+      "name": "phpmyadmin",
+      "pull_count": 103121830,
+      "rank": 69
+    },
+    {
+      "deprecated": true,
+      "last_updated": "2021-10-06T18:00:36.296631Z",
+      "name": "adoptopenjdk",
+      "pull_count": 102848665,
+      "rank": 70
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-02T09:02:40.453941Z",
+      "name": "flink",
+      "pull_count": 98518854,
+      "rank": 71
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-02T07:34:40.319057Z",
+      "name": "couchbase",
+      "pull_count": 91105709,
+      "rank": 72
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-04T09:46:31.538932Z",
+      "name": "joomla",
+      "pull_count": 89210037,
+      "rank": 73
+    },
+    {
+      "deprecated": true,
+      "last_updated": "2020-09-16T20:31:01.272132Z",
+      "name": "swarm",
+      "pull_count": 83382418,
+      "rank": 74
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-04T22:28:05.263256Z",
+      "name": "groovy",
+      "pull_count": 79513826,
+      "rank": 75
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-11-24T09:03:26.799392Z",
+      "name": "rethinkdb",
+      "pull_count": 77888095,
+      "rank": 76
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-05T00:42:57.596147Z",
+      "name": "rocket.chat",
+      "pull_count": 77406868,
+      "rank": 77
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-04T21:49:48.121245Z",
+      "name": "redmine",
+      "pull_count": 76197461,
+      "rank": 78
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-05T02:47:57.75016Z",
+      "name": "elixir",
+      "pull_count": 69682352,
+      "rank": 79
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-05T00:49:30.715552Z",
+      "name": "erlang",
+      "pull_count": 66420478,
+      "rank": 80
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-11-20T06:21:29.866402Z",
+      "name": "kapacitor",
+      "pull_count": 60906658,
+      "rank": 81
+    },
+    {
+      "deprecated": true,
+      "last_updated": "2018-12-31T20:49:57.8066Z",
+      "name": "owncloud",
+      "pull_count": 58574830,
+      "rank": 82
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-04T00:13:00.48071Z",
+      "name": "odoo",
+      "pull_count": 58488263,
+      "rank": 83
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-03T23:29:22.265597Z",
+      "name": "jruby",
+      "pull_count": 52185198,
+      "rank": 84
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-03T02:21:07.264807Z",
+      "name": "mediawiki",
+      "pull_count": 50613301,
+      "rank": 85
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-11-19T01:16:20.4035Z",
+      "name": "rockylinux",
+      "pull_count": 48015432,
+      "rank": 86
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-02T20:37:02.512177Z",
+      "name": "oraclelinux",
+      "pull_count": 47655486,
+      "rank": 87
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-04T07:17:37.788803Z",
+      "name": "jetty",
+      "pull_count": 47126978,
+      "rank": 88
+    },
+    {
+      "deprecated": true,
+      "last_updated": "2024-06-21T19:24:02.791615Z",
+      "name": "mono",
+      "pull_count": 44002312,
+      "rank": 89
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-02T11:42:14.306583Z",
+      "name": "clojure",
+      "pull_count": 42904216,
+      "rank": 90
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-11-23T20:13:26.231283Z",
+      "name": "arangodb",
+      "pull_count": 42636659,
+      "rank": 91
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-04T23:42:15.200573Z",
+      "name": "pypy",
+      "pull_count": 41951450,
+      "rank": 92
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-04T06:50:16.969623Z",
+      "name": "swift",
+      "pull_count": 40746072,
+      "rank": 93
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-11-30T21:48:27.240604Z",
+      "name": "archlinux",
+      "pull_count": 37800065,
+      "rank": 94
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-02T09:19:19.668424Z",
+      "name": "ros",
+      "pull_count": 36828337,
+      "rank": 95
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-04T02:08:16.15449Z",
+      "name": "xwiki",
+      "pull_count": 35338879,
+      "rank": 96
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-05T02:20:01.960571Z",
+      "name": "gcc",
+      "pull_count": 33773887,
+      "rank": 97
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-04T04:21:26.679102Z",
+      "name": "hylang",
+      "pull_count": 28903653,
+      "rank": 98
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-11-05T23:35:36.445801Z",
+      "name": "znc",
+      "pull_count": 28617114,
+      "rank": 99
+    },
+    {
+      "deprecated": false,
+      "last_updated": "2026-12-02T09:36:02.131056Z",
+      "name": "tomee",
+      "pull_count": 27404469,
+      "rank": 100
+    }
+  ]
+}

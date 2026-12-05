@@ -1,0 +1,328 @@
+{
+ "decision": {
+  "allow": false,
+  "deny": [
+   {
+    "msg": "no verified SBOM attestation",
+    "rule": "sbom"
+   }
+  ],
+  "warn": []
+ },
+ "evidence": {
+  "age_days": 14,
+  "digest": "sha256:2a39afb630b788091be55bc1e0e214d4d4bae0a71ec87eea833889b79e220df1",
+  "feeds": {
+   "epss_date": "",
+   "kev_catalog": "2026.12.04"
+  },
+  "pinned": "localhost:5000/corpus/temurin-no-sbom@sha256:2a39afb630b788091be55bc1e0e214d4d4bae0a71ec87eea833889b79e220df1",
+  "provenance": {
+   "builder_id": "https://github.com/itsashutoshpsingh/shipgate/.github/workflows/demo.yml@refs/heads/main",
+   "predicate_type": "https://slsa.dev/provenance/v1",
+   "source_repo": "https://github.com/itsashutoshpsingh/shipgate",
+   "verified": true
+  },
+  "ref": "localhost:5000/corpus/temurin-no-sbom:1",
+  "sbom": {
+   "components": 0,
+   "format": "",
+   "verified": false
+  },
+  "signature": {
+   "error": "",
+   "verified": true
+  },
+  "vulns": {
+   "error": "",
+   "findings": [
+    {
+     "epss": null,
+     "fixed": "3.5.9-r2",
+     "id": "CVE-2026-107493",
+     "kev": false,
+     "path": "localhost:5000/corpus/temurin-no-sbom@sha256:2a39afb630b788091be55bc1e0e214d4d4bae0a71ec87eea833889b79e220df1 (alpine 3.24.4)",
+     "pkg": "libcrypto3",
+     "severity": "LOW",
+     "version": "3.5.9-r1"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r2",
+     "id": "CVE-2026-107493",
+     "kev": false,
+     "path": "localhost:5000/corpus/temurin-no-sbom@sha256:2a39afb630b788091be55bc1e0e214d4d4bae0a71ec87eea833889b79e220df1 (alpine 3.24.4)",
+     "pkg": "libssl3",
+     "severity": "LOW",
+     "version": "3.5.9-r1"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r2",
+     "id": "CVE-2026-107493",
+     "kev": false,
+     "path": "localhost:5000/corpus/temurin-no-sbom@sha256:2a39afb630b788091be55bc1e0e214d4d4bae0a71ec87eea833889b79e220df1 (alpine 3.24.4)",
+     "pkg": "openssl",
+     "severity": "LOW",
+     "version": "3.5.9-r1"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-107494",
+     "kev": false,
+     "path": "localhost:5000/corpus/temurin-no-sbom@sha256:2a39afb630b788091be55bc1e0e214d4d4bae0a71ec87eea833889b79e220df1 (alpine 3.24.4)",
+     "pkg": "libcrypto3",
+     "severity": "HIGH",
+     "version": "3.5.9-r1"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-107494",
+     "kev": false,
+     "path": "localhost:5000/corpus/temurin-no-sbom@sha256:2a39afb630b788091be55bc1e0e214d4d4bae0a71ec87eea833889b79e220df1 (alpine 3.24.4)",
+     "pkg": "libssl3",
+     "severity": "HIGH",
+     "version": "3.5.9-r1"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-107494",
+     "kev": false,
+     "path": "localhost:5000/corpus/temurin-no-sbom@sha256:2a39afb630b788091be55bc1e0e214d4d4bae0a71ec87eea833889b79e220df1 (alpine 3.24.4)",
+     "pkg": "openssl",
+     "severity": "HIGH",
+     "version": "3.5.9-r1"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-120666",
+     "kev": false,
+     "path": "localhost:5000/corpus/temurin-no-sbom@sha256:2a39afb630b788091be55bc1e0e214d4d4bae0a71ec87eea833889b79e220df1 (alpine 3.24.4)",
+     "pkg": "libcrypto3",
+     "severity": "LOW",
+     "version": "3.5.9-r1"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-120666",
+     "kev": false,
+     "path": "localhost:5000/corpus/temurin-no-sbom@sha256:2a39afb630b788091be55bc1e0e214d4d4bae0a71ec87eea833889b79e220df1 (alpine 3.24.4)",
+     "pkg": "libssl3",
+     "severity": "LOW",
+     "version": "3.5.9-r1"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-120666",
+     "kev": false,
+     "path": "localhost:5000/corpus/temurin-no-sbom@sha256:2a39afb630b788091be55bc1e0e214d4d4bae0a71ec87eea833889b79e220df1 (alpine 3.24.4)",
+     "pkg": "openssl",
+     "severity": "LOW",
+     "version": "3.5.9-r1"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-121482",
+     "kev": false,
+     "path": "localhost:5000/corpus/temurin-no-sbom@sha256:2a39afb630b788091be55bc1e0e214d4d4bae0a71ec87eea833889b79e220df1 (alpine 3.24.4)",
+     "pkg": "libcrypto3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r1"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-121482",
+     "kev": false,
+     "path": "localhost:5000/corpus/temurin-no-sbom@sha256:2a39afb630b788091be55bc1e0e214d4d4bae0a71ec87eea833889b79e220df1 (alpine 3.24.4)",
+     "pkg": "libssl3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r1"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-121482",
+     "kev": false,
+     "path": "localhost:5000/corpus/temurin-no-sbom@sha256:2a39afb630b788091be55bc1e0e214d4d4bae0a71ec87eea833889b79e220df1 (alpine 3.24.4)",
+     "pkg": "openssl",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r1"
+    },
+    {
+     "epss": null,
+     "fixed": "2.11.0-r0",
+     "id": "CVE-2026-124317",
+     "kev": false,
+     "path": "localhost:5000/corpus/temurin-no-sbom@sha256:2a39afb630b788091be55bc1e0e214d4d4bae0a71ec87eea833889b79e220df1 (alpine 3.24.4)",
+     "pkg": "libexpat",
+     "severity": "MEDIUM",
+     "version": "2.10.0-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r2",
+     "id": "CVE-2026-124709",
+     "kev": false,
+     "path": "localhost:5000/corpus/temurin-no-sbom@sha256:2a39afb630b788091be55bc1e0e214d4d4bae0a71ec87eea833889b79e220df1 (alpine 3.24.4)",
+     "pkg": "libcrypto3",
+     "severity": "HIGH",
+     "version": "3.5.9-r1"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r2",
+     "id": "CVE-2026-124709",
+     "kev": false,
+     "path": "localhost:5000/corpus/temurin-no-sbom@sha256:2a39afb630b788091be55bc1e0e214d4d4bae0a71ec87eea833889b79e220df1 (alpine 3.24.4)",
+     "pkg": "libssl3",
+     "severity": "HIGH",
+     "version": "3.5.9-r1"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r2",
+     "id": "CVE-2026-124709",
+     "kev": false,
+     "path": "localhost:5000/corpus/temurin-no-sbom@sha256:2a39afb630b788091be55bc1e0e214d4d4bae0a71ec87eea833889b79e220df1 (alpine 3.24.4)",
+     "pkg": "openssl",
+     "severity": "HIGH",
+     "version": "3.5.9-r1"
+    },
+    {
+     "epss": null,
+     "fixed": "2.11.0-r0",
+     "id": "CVE-2026-128241",
+     "kev": false,
+     "path": "localhost:5000/corpus/temurin-no-sbom@sha256:2a39afb630b788091be55bc1e0e214d4d4bae0a71ec87eea833889b79e220df1 (alpine 3.24.4)",
+     "pkg": "libexpat",
+     "severity": "MEDIUM",
+     "version": "2.10.0-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "2.11.0-r0",
+     "id": "CVE-2026-134703",
+     "kev": false,
+     "path": "localhost:5000/corpus/temurin-no-sbom@sha256:2a39afb630b788091be55bc1e0e214d4d4bae0a71ec87eea833889b79e220df1 (alpine 3.24.4)",
+     "pkg": "libexpat",
+     "severity": "MEDIUM",
+     "version": "2.10.0-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "1.37.0-r32",
+     "id": "CVE-2026-140044",
+     "kev": false,
+     "path": "localhost:5000/corpus/temurin-no-sbom@sha256:2a39afb630b788091be55bc1e0e214d4d4bae0a71ec87eea833889b79e220df1 (alpine 3.24.4)",
+     "pkg": "busybox",
+     "severity": "HIGH",
+     "version": "1.37.0-r31"
+    },
+    {
+     "epss": null,
+     "fixed": "1.37.0-r32",
+     "id": "CVE-2026-140044",
+     "kev": false,
+     "path": "localhost:5000/corpus/temurin-no-sbom@sha256:2a39afb630b788091be55bc1e0e214d4d4bae0a71ec87eea833889b79e220df1 (alpine 3.24.4)",
+     "pkg": "busybox-binsh",
+     "severity": "HIGH",
+     "version": "1.37.0-r31"
+    },
+    {
+     "epss": null,
+     "fixed": "1.37.0-r32",
+     "id": "CVE-2026-140044",
+     "kev": false,
+     "path": "localhost:5000/corpus/temurin-no-sbom@sha256:2a39afb630b788091be55bc1e0e214d4d4bae0a71ec87eea833889b79e220df1 (alpine 3.24.4)",
+     "pkg": "ssl_client",
+     "severity": "HIGH",
+     "version": "1.37.0-r31"
+    },
+    {
+     "epss": null,
+     "fixed": "1.4-r0",
+     "id": "CVE-2026-4738",
+     "kev": false,
+     "path": "localhost:5000/corpus/temurin-no-sbom@sha256:2a39afb630b788091be55bc1e0e214d4d4bae0a71ec87eea833889b79e220df1 (alpine 3.24.4)",
+     "pkg": "zlib",
+     "severity": "MEDIUM",
+     "version": "1.3.2-r1"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-84785",
+     "kev": false,
+     "path": "localhost:5000/corpus/temurin-no-sbom@sha256:2a39afb630b788091be55bc1e0e214d4d4bae0a71ec87eea833889b79e220df1 (alpine 3.24.4)",
+     "pkg": "libcrypto3",
+     "severity": "LOW",
+     "version": "3.5.9-r1"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-84785",
+     "kev": false,
+     "path": "localhost:5000/corpus/temurin-no-sbom@sha256:2a39afb630b788091be55bc1e0e214d4d4bae0a71ec87eea833889b79e220df1 (alpine 3.24.4)",
+     "pkg": "libssl3",
+     "severity": "LOW",
+     "version": "3.5.9-r1"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-84785",
+     "kev": false,
+     "path": "localhost:5000/corpus/temurin-no-sbom@sha256:2a39afb630b788091be55bc1e0e214d4d4bae0a71ec87eea833889b79e220df1 (alpine 3.24.4)",
+     "pkg": "openssl",
+     "severity": "LOW",
+     "version": "3.5.9-r1"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-84786",
+     "kev": false,
+     "path": "localhost:5000/corpus/temurin-no-sbom@sha256:2a39afb630b788091be55bc1e0e214d4d4bae0a71ec87eea833889b79e220df1 (alpine 3.24.4)",
+     "pkg": "libcrypto3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r1"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-84786",
+     "kev": false,
+     "path": "localhost:5000/corpus/temurin-no-sbom@sha256:2a39afb630b788091be55bc1e0e214d4d4bae0a71ec87eea833889b79e220df1 (alpine 3.24.4)",
+     "pkg": "libssl3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r1"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-84786",
+     "kev": false,
+     "path": "localhost:5000/corpus/temurin-no-sbom@sha256:2a39afb630b788091be55bc1e0e214d4d4bae0a71ec87eea833889b79e220df1 (alpine 3.24.4)",
+     "pkg": "openssl",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r1"
+    }
+   ],
+   "os": {
+    "eosl": false,
+    "family": "alpine",
+    "name": "3.24.4"
+   },
+   "scanned": true
+  }
+ }
+}

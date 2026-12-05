@@ -1,0 +1,47 @@
+{
+ "decision": {
+  "allow": false,
+  "deny": [
+   {
+    "msg": "base OS alpine 3.14.10 is past end of support and gets no security fixes",
+    "rule": "eosl"
+   }
+  ],
+  "warn": []
+ },
+ "evidence": {
+  "age_days": 1346,
+  "digest": "sha256:63f7c5c1ce6b71f62ef57d49fcc169d8eae9072cf555c8a9949b4519bb99b853",
+  "feeds": {
+   "epss_date": "",
+   "kev_catalog": "2026.12.04"
+  },
+  "pinned": "localhost:5000/corpus/base-alpine314@sha256:63f7c5c1ce6b71f62ef57d49fcc169d8eae9072cf555c8a9949b4519bb99b853",
+  "provenance": {
+   "builder_id": "https://github.com/itsashutoshpsingh/shipgate/.github/workflows/demo.yml@refs/heads/main",
+   "predicate_type": "https://slsa.dev/provenance/v1",
+   "source_repo": "https://github.com/itsashutoshpsingh/shipgate",
+   "verified": true
+  },
+  "ref": "localhost:5000/corpus/base-alpine314:1",
+  "sbom": {
+   "components": 92,
+   "format": "https://cyclonedx.org/bom",
+   "verified": true
+  },
+  "signature": {
+   "error": "",
+   "verified": true
+  },
+  "vulns": {
+   "error": "",
+   "findings": [],
+   "os": {
+    "eosl": true,
+    "family": "alpine",
+    "name": "3.14.10"
+   },
+   "scanned": true
+  }
+ }
+}

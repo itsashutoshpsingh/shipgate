@@ -1,0 +1,215 @@
+{
+  "bases": {
+    "alpine": {
+      "digest": "sha256:49340b346798875b5592e5d420241f2f9cfba5f47e62ebb1446a1b34734e898f",
+      "image": "alpine:3.22"
+    },
+    "alpine314": {
+      "digest": "sha256:0f2d5c38dd7a4f4f733e688e3a6733cb5ab1ac6e3cb4603a5dd564e5bfb80eed",
+      "image": "alpine:3.14"
+    },
+    "debian": {
+      "digest": "sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e",
+      "image": "debian:12-slim"
+    },
+    "debian10": {
+      "digest": "sha256:bb3dc79fddbca7e8903248ab916bb775c96ec61014b3d02b4f06043b604726dc",
+      "image": "debian:10-slim"
+    },
+    "debian121": {
+      "digest": "sha256:24c92a69df28b21676d721fe18c0bf64138bfc69b486746ad935b49cc31b0b91",
+      "image": "debian:12.1-slim"
+    },
+    "temurin": {
+      "digest": "sha256:5d7689f47d670aca766b9503a70bccc2d73b4eb9221ae8f714ae958313c4ce70",
+      "image": "eclipse-temurin:21-jre-alpine"
+    }
+  },
+  "built_at": "2026-12-05T03:05:28Z",
+  "cases": {
+    "alpine-commons-text-1.9": {
+      "gate_ref": "localhost:5000/corpus/alpine-commons-text-1.9:1",
+      "pushed": "localhost:5000/corpus/alpine-commons-text-1.9@sha256:1a45311c8c7e6240161de38479ac95ec7ff43a2b95a61edb6eebda5657d14729"
+    },
+    "alpine-forged-provenance": {
+      "gate_ref": "localhost:5000/corpus/alpine-forged-provenance:1",
+      "pushed": "localhost:5000/corpus/alpine-forged-provenance@sha256:de6a3ca56bf246f773161241ca41a91e91cbc068191bdda31802192acd65f949"
+    },
+    "alpine-good": {
+      "gate_ref": "localhost:5000/corpus/alpine-good:1",
+      "pushed": "localhost:5000/corpus/alpine-good@sha256:6d90cb44279f9961466aa8cc109c3868e3f6e5f36d2041a56f453efda8c2aedf"
+    },
+    "alpine-h2-1.4.199": {
+      "gate_ref": "localhost:5000/corpus/alpine-h2-1.4.199:1",
+      "pushed": "localhost:5000/corpus/alpine-h2-1.4.199@sha256:97ef907c5bcb714bb6239416c5a73453f4e561b0e7cc979469e44c5b4ced64cd"
+    },
+    "alpine-jackson-2.9.10.3": {
+      "gate_ref": "localhost:5000/corpus/alpine-jackson-2.9.10.3:1",
+      "pushed": "localhost:5000/corpus/alpine-jackson-2.9.10.3@sha256:623d21821fe90e3eb6f343b102b03378851269e9cd2e73af647752d1ce5743c3"
+    },
+    "alpine-log4j-2.14.1": {
+      "gate_ref": "localhost:5000/corpus/alpine-log4j-2.14.1:1",
+      "pushed": "localhost:5000/corpus/alpine-log4j-2.14.1@sha256:e03d4654814053a0269e7bdfd8a12541e2bff76be355c046b536e83a14f42f43"
+    },
+    "alpine-log4j-2.25.2": {
+      "gate_ref": "localhost:5000/corpus/alpine-log4j-2.25.2:1",
+      "pushed": "localhost:5000/corpus/alpine-log4j-2.25.2@sha256:f0b3501842f3a734acd473f8843a5a5e8fb6566f9d6ff3fc93fe56cb80ec86fc"
+    },
+    "alpine-no-provenance": {
+      "gate_ref": "localhost:5000/corpus/alpine-no-provenance:1",
+      "pushed": "localhost:5000/corpus/alpine-no-provenance@sha256:655a9576248557237d1951bce96b068bad8b315a59013c176361acd4529e0bee"
+    },
+    "alpine-no-sbom": {
+      "gate_ref": "localhost:5000/corpus/alpine-no-sbom:1",
+      "pushed": "localhost:5000/corpus/alpine-no-sbom@sha256:7f018894fc2a36056f93b1ebc49ce6118cae6a26985c48bb52ee9c529b031344"
+    },
+    "alpine-pyyaml-5.3": {
+      "gate_ref": "localhost:5000/corpus/alpine-pyyaml-5.3:1",
+      "pushed": "localhost:5000/corpus/alpine-pyyaml-5.3@sha256:17a1c607ced4c3c395fec647ff61f3309cc2c228938f3b8827e46ca3b1c63c0c"
+    },
+    "alpine-spring-beans-5.3.17": {
+      "gate_ref": "localhost:5000/corpus/alpine-spring-beans-5.3.17:1",
+      "pushed": "localhost:5000/corpus/alpine-spring-beans-5.3.17@sha256:cec55d7b71b3eb07ec4e7ba271bb0f77a12a5ea355818adf90413c4672addcd7"
+    },
+    "alpine-struts2-2.5.10": {
+      "gate_ref": "localhost:5000/corpus/alpine-struts2-2.5.10:1",
+      "pushed": "localhost:5000/corpus/alpine-struts2-2.5.10@sha256:21bd58fc675f69c05d2c9e366576c10e2b39d762b7cd2e1149625675bd953fda"
+    },
+    "alpine-tampered-tag": {
+      "gate_ref": "localhost:5000/corpus/alpine-tampered-tag:1",
+      "pushed": "localhost:5000/corpus/alpine-tampered-tag@sha256:b06d43c0478bb6cf7b4038bf1adb219696be04d9a27751196a380fccfe220f4c",
+      "signed_original": "localhost:5000/corpus/alpine-tampered-tag@sha256:4b3e17ec9bae7317b6b33ec9a39915092b6b1eb047d3d9409ddfa88fac59a1bf"
+    },
+    "alpine-tomcat-9.0.30": {
+      "gate_ref": "localhost:5000/corpus/alpine-tomcat-9.0.30:1",
+      "pushed": "localhost:5000/corpus/alpine-tomcat-9.0.30@sha256:c47349cdb706af21c835ad2c32e87e38dd42791f3a5cbda954b23ceabe35622e"
+    },
+    "alpine-unsigned": {
+      "gate_ref": "localhost:5000/corpus/alpine-unsigned:1",
+      "pushed": "localhost:5000/corpus/alpine-unsigned@sha256:e680701f27e8d9ce6f914c9a48ab207299d3494d61fa021b2fce84812a12de51"
+    },
+    "alpine-wrong-builder": {
+      "gate_ref": "localhost:5000/corpus/alpine-wrong-builder:1",
+      "pushed": "localhost:5000/corpus/alpine-wrong-builder@sha256:1c5dae74549e778600437641162c21cbea86bed7aca743ab1e45a0325be1a7f1"
+    },
+    "alpine-wrong-signer": {
+      "gate_ref": "localhost:5000/corpus/alpine-wrong-signer:1",
+      "pushed": "localhost:5000/corpus/alpine-wrong-signer@sha256:1259a04acaec4815e6cdf74374c0574533ac61344d30b4cb0530a187b2b09da4"
+    },
+    "base-alpine314": {
+      "gate_ref": "localhost:5000/corpus/base-alpine314:1",
+      "pushed": "localhost:5000/corpus/base-alpine314@sha256:63f7c5c1ce6b71f62ef57d49fcc169d8eae9072cf555c8a9949b4519bb99b853"
+    },
+    "base-debian10": {
+      "gate_ref": "localhost:5000/corpus/base-debian10:1",
+      "pushed": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04"
+    },
+    "base-debian121": {
+      "gate_ref": "localhost:5000/corpus/base-debian121:1",
+      "pushed": "localhost:5000/corpus/base-debian121@sha256:92ccc12614b550d425f94eae310a5516f6f95c8d1e51a8fff2a7454e08d39320"
+    },
+    "debian-commons-text-1.9": {
+      "gate_ref": "localhost:5000/corpus/debian-commons-text-1.9:1",
+      "pushed": "localhost:5000/corpus/debian-commons-text-1.9@sha256:2f14c6957db5821534b900cb711b92de6a43659bce79f0b70f00c245d1d0e908"
+    },
+    "debian-forged-provenance": {
+      "gate_ref": "localhost:5000/corpus/debian-forged-provenance:1",
+      "pushed": "localhost:5000/corpus/debian-forged-provenance@sha256:46325cf04121b4ab6f1d9d13e8463972b33910fff736cff6e5a8c03f783f1c0b"
+    },
+    "debian-good": {
+      "gate_ref": "localhost:5000/corpus/debian-good:1",
+      "pushed": "localhost:5000/corpus/debian-good@sha256:cf60df21c56c2feaffc812a6f51bda9594fc7ed19c7273597e0b7524b6ca338e"
+    },
+    "debian-h2-1.4.199": {
+      "gate_ref": "localhost:5000/corpus/debian-h2-1.4.199:1",
+      "pushed": "localhost:5000/corpus/debian-h2-1.4.199@sha256:ef3c9e392186ecedb6f8c13b40b528b0c386b203eeb148220c995ec96475bff1"
+    },
+    "debian-jackson-2.9.10.3": {
+      "gate_ref": "localhost:5000/corpus/debian-jackson-2.9.10.3:1",
+      "pushed": "localhost:5000/corpus/debian-jackson-2.9.10.3@sha256:acf1e81fec1ec58056548bdf876709af433cb9be2c9f22d50798450f6227a753"
+    },
+    "debian-log4j-2.14.1": {
+      "gate_ref": "localhost:5000/corpus/debian-log4j-2.14.1:1",
+      "pushed": "localhost:5000/corpus/debian-log4j-2.14.1@sha256:0341ad28c91af5ff06633ba7d17cba6a77244b8508f6a012345c36d5dfef5393"
+    },
+    "debian-log4j-2.25.2": {
+      "gate_ref": "localhost:5000/corpus/debian-log4j-2.25.2:1",
+      "pushed": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294"
+    },
+    "debian-no-provenance": {
+      "gate_ref": "localhost:5000/corpus/debian-no-provenance:1",
+      "pushed": "localhost:5000/corpus/debian-no-provenance@sha256:124a4c0595c5c0ad544f3de2987bbb78e143acafd2c08bd1546737609354f4b7"
+    },
+    "debian-no-sbom": {
+      "gate_ref": "localhost:5000/corpus/debian-no-sbom:1",
+      "pushed": "localhost:5000/corpus/debian-no-sbom@sha256:aefc48b8e192e12143d53819e05929dd6a743176f28d0b75da9fc22c4c057f38"
+    },
+    "debian-pyyaml-5.3": {
+      "gate_ref": "localhost:5000/corpus/debian-pyyaml-5.3:1",
+      "pushed": "localhost:5000/corpus/debian-pyyaml-5.3@sha256:36dff2d42c019c6c7bee94302b2de6a75df8e13c25cc527f3278fb440971fa99"
+    },
+    "debian-spring-beans-5.3.17": {
+      "gate_ref": "localhost:5000/corpus/debian-spring-beans-5.3.17:1",
+      "pushed": "localhost:5000/corpus/debian-spring-beans-5.3.17@sha256:b2cc2757440b716bc7a8f6dae561512d2f33a31d872e7a1c605592636cd0b770"
+    },
+    "debian-struts2-2.5.10": {
+      "gate_ref": "localhost:5000/corpus/debian-struts2-2.5.10:1",
+      "pushed": "localhost:5000/corpus/debian-struts2-2.5.10@sha256:1b080a8abf98ac60be0bd63ef87cd598b18601596b321d378ba6ecd4ad764fa9"
+    },
+    "debian-tampered-tag": {
+      "gate_ref": "localhost:5000/corpus/debian-tampered-tag:1",
+      "pushed": "localhost:5000/corpus/debian-tampered-tag@sha256:720481a45f756df708a44952c469cbabc1e44bed37885b648a2af864be107358",
+      "signed_original": "localhost:5000/corpus/debian-tampered-tag@sha256:1c4bdac3254f035e5416195ab550b97067f27db61ad5bfeb28bc64258baf3631"
+    },
+    "debian-tomcat-9.0.30": {
+      "gate_ref": "localhost:5000/corpus/debian-tomcat-9.0.30:1",
+      "pushed": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b"
+    },
+    "debian-unsigned": {
+      "gate_ref": "localhost:5000/corpus/debian-unsigned:1",
+      "pushed": "localhost:5000/corpus/debian-unsigned@sha256:d87d2a5ba100817063403c7d8a57435375425d9b4f818d29e2d75b000d6fd770"
+    },
+    "debian-wrong-builder": {
+      "gate_ref": "localhost:5000/corpus/debian-wrong-builder:1",
+      "pushed": "localhost:5000/corpus/debian-wrong-builder@sha256:102d28da0112ba974614be9f77447c7b58182c0ef129e11aa1906aa04e21f337"
+    },
+    "debian-wrong-signer": {
+      "gate_ref": "localhost:5000/corpus/debian-wrong-signer:1",
+      "pushed": "localhost:5000/corpus/debian-wrong-signer@sha256:9ad1a98de063c8ba4281ff4b2e2f010fe1b1a68a9c8523f069e20115059093af"
+    },
+    "temurin-forged-provenance": {
+      "gate_ref": "localhost:5000/corpus/temurin-forged-provenance:1",
+      "pushed": "localhost:5000/corpus/temurin-forged-provenance@sha256:b07264bf3c29b57439587610c9a6ce1b722519dec5a4783a4cfb4c81cd42193d"
+    },
+    "temurin-good": {
+      "gate_ref": "localhost:5000/corpus/temurin-good:1",
+      "pushed": "localhost:5000/corpus/temurin-good@sha256:432d162a0f8d7c796ae9a0c1edb56357c399df4f80212fc8e38cfc220d12226b"
+    },
+    "temurin-no-provenance": {
+      "gate_ref": "localhost:5000/corpus/temurin-no-provenance:1",
+      "pushed": "localhost:5000/corpus/temurin-no-provenance@sha256:e70cfb0e200cf261c2347cd9435f77e1baabf59098b23712ae5adebbd69aae02"
+    },
+    "temurin-no-sbom": {
+      "gate_ref": "localhost:5000/corpus/temurin-no-sbom:1",
+      "pushed": "localhost:5000/corpus/temurin-no-sbom@sha256:2a39afb630b788091be55bc1e0e214d4d4bae0a71ec87eea833889b79e220df1"
+    },
+    "temurin-tampered-tag": {
+      "gate_ref": "localhost:5000/corpus/temurin-tampered-tag:1",
+      "pushed": "localhost:5000/corpus/temurin-tampered-tag@sha256:903a3e1c8a1ebfa6a7b13ef1af000fd66b78fb5374db807ceced00582a2fcde8",
+      "signed_original": "localhost:5000/corpus/temurin-tampered-tag@sha256:3108dacd8e51f8c959370927138cb278296b45c2778b7f8fc77bc348d10a3f55"
+    },
+    "temurin-unsigned": {
+      "gate_ref": "localhost:5000/corpus/temurin-unsigned:1",
+      "pushed": "localhost:5000/corpus/temurin-unsigned@sha256:1ea67d1818996c3873d948fef7ed7e3e4bf9023b68dec02d41faa02823b5c8f1"
+    },
+    "temurin-wrong-builder": {
+      "gate_ref": "localhost:5000/corpus/temurin-wrong-builder:1",
+      "pushed": "localhost:5000/corpus/temurin-wrong-builder@sha256:fdb4756b49564827deaf03f5d7ca1d11b8e33c16734aac651e18237e91c40930"
+    },
+    "temurin-wrong-signer": {
+      "gate_ref": "localhost:5000/corpus/temurin-wrong-signer:1",
+      "pushed": "localhost:5000/corpus/temurin-wrong-signer@sha256:ca186aa90b02cf7b5fe82fab13490857818d32db12d248b96a40ee479b6ae543"
+    }
+  },
+  "registry": "localhost:5000"
+}

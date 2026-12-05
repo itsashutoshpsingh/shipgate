@@ -1,0 +1,26 @@
+{
+  "kev": {
+    "catalogVersion": "2026.12.04",
+    "count": 1814,
+    "dateReleased": "2026-12-04T18:49:17.5459Z"
+  },
+  "tools": {
+    "cosign": "v2.6.6",
+    "crane": "v0.22.1",
+    "opa": "Version: 1.23.0",
+    "syft": "[not provided]",
+    "trivy": "Version: 0.77.0"
+  },
+  "trivy_db": {
+    "DownloadedAt": "2026-12-05T03:03:26.900133371Z",
+    "NextUpdate": "2026-12-06T01:01:14.891224929Z",
+    "UpdatedAt": "2026-12-05T01:01:14.891225219Z",
+    "Version": 2
+  },
+  "trivy_java_db": {
+    "DownloadedAt": "2026-12-05T03:03:42.247986837Z",
+    "NextUpdate": "2026-12-08T00:59:54.688807544Z",
+    "UpdatedAt": "2026-12-05T00:59:54.688808025Z",
+    "Version": 1
+  }
+}

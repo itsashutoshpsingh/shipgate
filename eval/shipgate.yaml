@@ -1,0 +1,20 @@
+# Gate settings for the local known-answer lab: key-based signing, plain-HTTP registry, no transparency log.
+# The GitHub Actions demo uses keyless Sigstore signing instead (see .github/workflows/demo.yml).
+signature:
+  key: work/keys/trusted.pub
+  tlog: false
+provenance:
+  required: true
+  builders: ["https://github.com/itsashutoshpsingh/shipgate/.github/workflows/demo.yml@refs/heads/main"]
+sbom:
+  required: true
+vulnerabilities:
+  deny_kev: true
+  warn_severity: [CRITICAL]
+base:
+  deny_eosl: true
+  warn_age_days: 0
+feeds:
+  kev: feeds/kev.json
+registry:
+  insecure: true

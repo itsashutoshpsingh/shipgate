@@ -1,0 +1,348 @@
+{
+ "decision": {
+  "allow": false,
+  "deny": [
+   {
+    "msg": "CVE-2022-22965 in org.springframework:spring-beans 5.3.17 is on the CISA Known Exploited Vulnerabilities list (fixed in 5.2.20.RELEASE, 5.3.18)",
+    "rule": "kev"
+   }
+  ],
+  "warn": []
+ },
+ "evidence": {
+  "age_days": 0,
+  "digest": "sha256:cec55d7b71b3eb07ec4e7ba271bb0f77a12a5ea355818adf90413c4672addcd7",
+  "feeds": {
+   "epss_date": "",
+   "kev_catalog": "2026.12.04"
+  },
+  "pinned": "localhost:5000/corpus/alpine-spring-beans-5.3.17@sha256:cec55d7b71b3eb07ec4e7ba271bb0f77a12a5ea355818adf90413c4672addcd7",
+  "provenance": {
+   "builder_id": "https://github.com/itsashutoshpsingh/shipgate/.github/workflows/demo.yml@refs/heads/main",
+   "predicate_type": "https://slsa.dev/provenance/v1",
+   "source_repo": "https://github.com/itsashutoshpsingh/shipgate",
+   "verified": true
+  },
+  "ref": "localhost:5000/corpus/alpine-spring-beans-5.3.17:1",
+  "sbom": {
+   "components": 100,
+   "format": "https://cyclonedx.org/bom",
+   "verified": true
+  },
+  "signature": {
+   "error": "",
+   "verified": true
+  },
+  "vulns": {
+   "error": "",
+   "findings": [
+    {
+     "epss": null,
+     "fixed": "5.2.20.RELEASE, 5.3.18",
+     "id": "CVE-2022-22965",
+     "kev": true,
+     "path": "app/lib/spring-beans-5.3.17.jar",
+     "pkg": "org.springframework:spring-beans",
+     "severity": "CRITICAL",
+     "version": "5.3.17"
+    },
+    {
+     "epss": null,
+     "fixed": "5.2.22.RELEASE, 5.3.20",
+     "id": "CVE-2022-22970",
+     "kev": false,
+     "path": "app/lib/spring-beans-5.3.17.jar",
+     "pkg": "org.springframework:spring-beans",
+     "severity": "HIGH",
+     "version": "5.3.17"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r2",
+     "id": "CVE-2026-107493",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-spring-beans-5.3.17@sha256:cec55d7b71b3eb07ec4e7ba271bb0f77a12a5ea355818adf90413c4672addcd7 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r2",
+     "id": "CVE-2026-107493",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-spring-beans-5.3.17@sha256:cec55d7b71b3eb07ec4e7ba271bb0f77a12a5ea355818adf90413c4672addcd7 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-107494",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-spring-beans-5.3.17@sha256:cec55d7b71b3eb07ec4e7ba271bb0f77a12a5ea355818adf90413c4672addcd7 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "HIGH",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-107494",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-spring-beans-5.3.17@sha256:cec55d7b71b3eb07ec4e7ba271bb0f77a12a5ea355818adf90413c4672addcd7 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "HIGH",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-107496",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-spring-beans-5.3.17@sha256:cec55d7b71b3eb07ec4e7ba271bb0f77a12a5ea355818adf90413c4672addcd7 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-107496",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-spring-beans-5.3.17@sha256:cec55d7b71b3eb07ec4e7ba271bb0f77a12a5ea355818adf90413c4672addcd7 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-120666",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-spring-beans-5.3.17@sha256:cec55d7b71b3eb07ec4e7ba271bb0f77a12a5ea355818adf90413c4672addcd7 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-120666",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-spring-beans-5.3.17@sha256:cec55d7b71b3eb07ec4e7ba271bb0f77a12a5ea355818adf90413c4672addcd7 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-121482",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-spring-beans-5.3.17@sha256:cec55d7b71b3eb07ec4e7ba271bb0f77a12a5ea355818adf90413c4672addcd7 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-121482",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-spring-beans-5.3.17@sha256:cec55d7b71b3eb07ec4e7ba271bb0f77a12a5ea355818adf90413c4672addcd7 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r2",
+     "id": "CVE-2026-124709",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-spring-beans-5.3.17@sha256:cec55d7b71b3eb07ec4e7ba271bb0f77a12a5ea355818adf90413c4672addcd7 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "HIGH",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r2",
+     "id": "CVE-2026-124709",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-spring-beans-5.3.17@sha256:cec55d7b71b3eb07ec4e7ba271bb0f77a12a5ea355818adf90413c4672addcd7 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "HIGH",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "1.37.0-r21",
+     "id": "CVE-2026-140044",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-spring-beans-5.3.17@sha256:cec55d7b71b3eb07ec4e7ba271bb0f77a12a5ea355818adf90413c4672addcd7 (alpine 3.22.8)",
+     "pkg": "busybox",
+     "severity": "HIGH",
+     "version": "1.37.0-r20"
+    },
+    {
+     "epss": null,
+     "fixed": "1.37.0-r21",
+     "id": "CVE-2026-140044",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-spring-beans-5.3.17@sha256:cec55d7b71b3eb07ec4e7ba271bb0f77a12a5ea355818adf90413c4672addcd7 (alpine 3.22.8)",
+     "pkg": "busybox-binsh",
+     "severity": "HIGH",
+     "version": "1.37.0-r20"
+    },
+    {
+     "epss": null,
+     "fixed": "1.37.0-r21",
+     "id": "CVE-2026-140044",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-spring-beans-5.3.17@sha256:cec55d7b71b3eb07ec4e7ba271bb0f77a12a5ea355818adf90413c4672addcd7 (alpine 3.22.8)",
+     "pkg": "ssl_client",
+     "severity": "HIGH",
+     "version": "1.37.0-r20"
+    },
+    {
+     "epss": null,
+     "fixed": "1.4-r0",
+     "id": "CVE-2026-4738",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-spring-beans-5.3.17@sha256:cec55d7b71b3eb07ec4e7ba271bb0f77a12a5ea355818adf90413c4672addcd7 (alpine 3.22.8)",
+     "pkg": "zlib",
+     "severity": "MEDIUM",
+     "version": "1.3.2-r1"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-84785",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-spring-beans-5.3.17@sha256:cec55d7b71b3eb07ec4e7ba271bb0f77a12a5ea355818adf90413c4672addcd7 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-84785",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-spring-beans-5.3.17@sha256:cec55d7b71b3eb07ec4e7ba271bb0f77a12a5ea355818adf90413c4672addcd7 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-84786",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-spring-beans-5.3.17@sha256:cec55d7b71b3eb07ec4e7ba271bb0f77a12a5ea355818adf90413c4672addcd7 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-84786",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-spring-beans-5.3.17@sha256:cec55d7b71b3eb07ec4e7ba271bb0f77a12a5ea355818adf90413c4672addcd7 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-88822",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-spring-beans-5.3.17@sha256:cec55d7b71b3eb07ec4e7ba271bb0f77a12a5ea355818adf90413c4672addcd7 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-88822",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-spring-beans-5.3.17@sha256:cec55d7b71b3eb07ec4e7ba271bb0f77a12a5ea355818adf90413c4672addcd7 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-88823",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-spring-beans-5.3.17@sha256:cec55d7b71b3eb07ec4e7ba271bb0f77a12a5ea355818adf90413c4672addcd7 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-88823",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-spring-beans-5.3.17@sha256:cec55d7b71b3eb07ec4e7ba271bb0f77a12a5ea355818adf90413c4672addcd7 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-95691",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-spring-beans-5.3.17@sha256:cec55d7b71b3eb07ec4e7ba271bb0f77a12a5ea355818adf90413c4672addcd7 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-95691",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-spring-beans-5.3.17@sha256:cec55d7b71b3eb07ec4e7ba271bb0f77a12a5ea355818adf90413c4672addcd7 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-95692",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-spring-beans-5.3.17@sha256:cec55d7b71b3eb07ec4e7ba271bb0f77a12a5ea355818adf90413c4672addcd7 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-95692",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-spring-beans-5.3.17@sha256:cec55d7b71b3eb07ec4e7ba271bb0f77a12a5ea355818adf90413c4672addcd7 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    }
+   ],
+   "os": {
+    "eosl": false,
+    "family": "alpine",
+    "name": "3.22.8"
+   },
+   "scanned": true
+  }
+ }
+}

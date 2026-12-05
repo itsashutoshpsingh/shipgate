@@ -1,0 +1,727 @@
+{
+ "decision": {
+  "allow": false,
+  "deny": [
+   {
+    "msg": "base OS debian 10.13 is past end of support and gets no security fixes",
+    "rule": "eosl"
+   }
+  ],
+  "warn": [
+   {
+    "msg": "CRITICAL CVE-2019-8457 in libdb5.3 5.3.28+dfsg1-0.5 (not known exploited)",
+    "rule": "severity"
+   },
+   {
+    "msg": "CRITICAL CVE-2023-45853 in zlib1g 1:1.2.11.dfsg-1+deb10u2 (not known exploited)",
+    "rule": "severity"
+   }
+  ]
+ },
+ "evidence": {
+  "age_days": 905,
+  "digest": "sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04",
+  "feeds": {
+   "epss_date": "",
+   "kev_catalog": "2026.12.04"
+  },
+  "pinned": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04",
+  "provenance": {
+   "builder_id": "https://github.com/itsashutoshpsingh/shipgate/.github/workflows/demo.yml@refs/heads/main",
+   "predicate_type": "https://slsa.dev/provenance/v1",
+   "source_repo": "https://github.com/itsashutoshpsingh/shipgate",
+   "verified": true
+  },
+  "ref": "localhost:5000/corpus/base-debian10:1",
+  "sbom": {
+   "components": 3419,
+   "format": "https://cyclonedx.org/bom",
+   "verified": true
+  },
+  "signature": {
+   "error": "",
+   "verified": true
+  },
+  "vulns": {
+   "error": "",
+   "findings": [
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2016-2781",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "coreutils",
+     "severity": "LOW",
+     "version": "8.30-3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2018-12886",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "gcc-8-base",
+     "severity": "HIGH",
+     "version": "8.3.0-6"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2018-12886",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libgcc1",
+     "severity": "HIGH",
+     "version": "1:8.3.0-6"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2018-12886",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libstdc++6",
+     "severity": "HIGH",
+     "version": "8.3.0-6"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2018-7169",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "login",
+     "severity": "LOW",
+     "version": "1:4.5-1.1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2018-7169",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "passwd",
+     "severity": "LOW",
+     "version": "1:4.5-1.1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-12290",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libidn2-0",
+     "severity": "HIGH",
+     "version": "2.0.5-1+deb10u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-13627",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libgcrypt20",
+     "severity": "MEDIUM",
+     "version": "1.8.4-5+deb10u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-14855",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "gpgv",
+     "severity": "LOW",
+     "version": "2.2.12-1+deb10u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-15847",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "gcc-8-base",
+     "severity": "HIGH",
+     "version": "8.3.0-6"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-15847",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libgcc1",
+     "severity": "HIGH",
+     "version": "1:8.3.0-6"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-15847",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libstdc++6",
+     "severity": "HIGH",
+     "version": "8.3.0-6"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-17543",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "liblz4-1",
+     "severity": "LOW",
+     "version": "1.8.3-1+deb10u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-3843",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libsystemd0",
+     "severity": "HIGH",
+     "version": "241-7~deb10u10"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-3843",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libudev1",
+     "severity": "HIGH",
+     "version": "241-7~deb10u10"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-3844",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libsystemd0",
+     "severity": "HIGH",
+     "version": "241-7~deb10u10"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-3844",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libudev1",
+     "severity": "HIGH",
+     "version": "241-7~deb10u10"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-8457",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libdb5.3",
+     "severity": "CRITICAL",
+     "version": "5.3.28+dfsg1-0.5"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2020-14155",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libpcre3",
+     "severity": "MEDIUM",
+     "version": "2:8.39-12"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2020-16156",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "perl-base",
+     "severity": "HIGH",
+     "version": "5.28.1-6+deb10u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2020-1751",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libc-bin",
+     "severity": "HIGH",
+     "version": "2.28-10+deb10u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2020-1751",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libc6",
+     "severity": "HIGH",
+     "version": "2.28-10+deb10u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2021-33560",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libgcrypt20",
+     "severity": "HIGH",
+     "version": "1.8.4-5+deb10u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2021-36084",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libsepol1",
+     "severity": "LOW",
+     "version": "2.8-1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2021-36085",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libsepol1",
+     "severity": "LOW",
+     "version": "2.8-1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2021-36086",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libsepol1",
+     "severity": "LOW",
+     "version": "2.8-1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2021-36087",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libsepol1",
+     "severity": "LOW",
+     "version": "2.8-1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2021-3997",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libsystemd0",
+     "severity": "MEDIUM",
+     "version": "241-7~deb10u10"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2021-3997",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libudev1",
+     "severity": "MEDIUM",
+     "version": "241-7~deb10u10"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2022-1304",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "e2fsprogs",
+     "severity": "HIGH",
+     "version": "1.44.5-1+deb10u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2022-1304",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libcom-err2",
+     "severity": "HIGH",
+     "version": "1.44.5-1+deb10u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2022-1304",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libext2fs2",
+     "severity": "HIGH",
+     "version": "1.44.5-1+deb10u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2022-1304",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libss2",
+     "severity": "HIGH",
+     "version": "1.44.5-1+deb10u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2022-4415",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libsystemd0",
+     "severity": "MEDIUM",
+     "version": "241-7~deb10u10"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2022-4415",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libudev1",
+     "severity": "MEDIUM",
+     "version": "241-7~deb10u10"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-29383",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "login",
+     "severity": "LOW",
+     "version": "1:4.5-1.1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-29383",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "passwd",
+     "severity": "LOW",
+     "version": "1:4.5-1.1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-31484",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "perl-base",
+     "severity": "HIGH",
+     "version": "5.28.1-6+deb10u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-45853",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "zlib1g",
+     "severity": "CRITICAL",
+     "version": "1:1.2.11.dfsg-1+deb10u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-4641",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "login",
+     "severity": "MEDIUM",
+     "version": "1:4.5-1.1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-4641",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "passwd",
+     "severity": "MEDIUM",
+     "version": "1:4.5-1.1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-4806",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.28-10+deb10u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-4806",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.28-10+deb10u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-4813",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.28-10+deb10u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-4813",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.28-10+deb10u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-50387",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libsystemd0",
+     "severity": "HIGH",
+     "version": "241-7~deb10u10"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-50387",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libudev1",
+     "severity": "HIGH",
+     "version": "241-7~deb10u10"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-50495",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libncursesw6",
+     "severity": "MEDIUM",
+     "version": "6.1+20181013-2+deb10u5"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-50495",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libtinfo6",
+     "severity": "MEDIUM",
+     "version": "6.1+20181013-2+deb10u5"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-50495",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "ncurses-base",
+     "severity": "MEDIUM",
+     "version": "6.1+20181013-2+deb10u5"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-50495",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "ncurses-bin",
+     "severity": "MEDIUM",
+     "version": "6.1+20181013-2+deb10u5"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-50868",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libsystemd0",
+     "severity": "HIGH",
+     "version": "241-7~deb10u10"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-50868",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libudev1",
+     "severity": "HIGH",
+     "version": "241-7~deb10u10"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-7008",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libsystemd0",
+     "severity": "MEDIUM",
+     "version": "241-7~deb10u10"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-7008",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libudev1",
+     "severity": "MEDIUM",
+     "version": "241-7~deb10u10"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2024-22365",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libpam-modules",
+     "severity": "MEDIUM",
+     "version": "1.3.1-5"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2024-22365",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libpam-modules-bin",
+     "severity": "MEDIUM",
+     "version": "1.3.1-5"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2024-22365",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libpam-runtime",
+     "severity": "MEDIUM",
+     "version": "1.3.1-5"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2024-22365",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libpam0g",
+     "severity": "MEDIUM",
+     "version": "1.3.1-5"
+    },
+    {
+     "epss": null,
+     "fixed": "2.28-10+deb10u4",
+     "id": "CVE-2024-33599",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libc-bin",
+     "severity": "HIGH",
+     "version": "2.28-10+deb10u3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.28-10+deb10u4",
+     "id": "CVE-2024-33599",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libc6",
+     "severity": "HIGH",
+     "version": "2.28-10+deb10u3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.28-10+deb10u4",
+     "id": "CVE-2024-33600",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.28-10+deb10u3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.28-10+deb10u4",
+     "id": "CVE-2024-33600",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.28-10+deb10u3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.28-10+deb10u4",
+     "id": "CVE-2024-33601",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libc-bin",
+     "severity": "LOW",
+     "version": "2.28-10+deb10u3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.28-10+deb10u4",
+     "id": "CVE-2024-33601",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libc6",
+     "severity": "LOW",
+     "version": "2.28-10+deb10u3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.28-10+deb10u4",
+     "id": "CVE-2024-33602",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libc-bin",
+     "severity": "LOW",
+     "version": "2.28-10+deb10u3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.28-10+deb10u4",
+     "id": "CVE-2024-33602",
+     "kev": false,
+     "path": "localhost:5000/corpus/base-debian10@sha256:cb57f49df2b2a17787be9ab9b5424cc71e4a978cc69bbaab47f629698f525b04 (debian 10.13)",
+     "pkg": "libc6",
+     "severity": "LOW",
+     "version": "2.28-10+deb10u3"
+    }
+   ],
+   "os": {
+    "eosl": true,
+    "family": "debian",
+    "name": "10.13"
+   },
+   "scanned": true
+  }
+ }
+}

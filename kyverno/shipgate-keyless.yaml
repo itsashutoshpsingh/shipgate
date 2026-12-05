@@ -1,0 +1,69 @@
+# shipgate admission policy, keyless variant: signatures and attestations must come from the
+# GitHub Actions workflow named below, through Sigstore (Fulcio certificate + Rekor entry).
+# Replace __REGISTRY__ (e.g. ghcr.io/acme/app), __IDENTITY__ (https://github.com/<owner>/<repo>/.github/workflows/<file>@refs/heads/main)
+# and __BUILDER__ (the builder id written into the provenance; the demo uses the same workflow identity).
+# A pod is admitted only if every image from the gated registry, pinned by digest:
+#   1. is signed by the release key,
+#   2. has a SLSA provenance attestation from an allowed builder,
+#   3. has a non-empty CycloneDX SBOM attestation,
+#   4. has a shipgate verdict attestation that says allow, made in the last 7 days.
+# The CI gate does the scanning; admission re-checks the signed evidence, so a tag moved
+# after the gate ran, or an image that never went through the gate, cannot be deployed.
+apiVersion: kyverno.io/v1
+kind: ClusterPolicy
+metadata:
+  name: shipgate
+  annotations:
+    policies.kyverno.io/title: shipgate release gate
+    policies.kyverno.io/category: Software Supply Chain Security
+spec:
+  webhookTimeoutSeconds: 30
+  background: false
+  rules:
+    - name: release-gate
+      match:
+        any:
+          - resources:
+              kinds: [Pod]
+      verifyImages:
+        - imageReferences: ["__REGISTRY__/*"]
+          failureAction: Enforce
+          mutateDigest: true
+          verifyDigest: true
+          required: true
+          attestors:
+            - entries:
+                - keyless:
+                    subject: "__IDENTITY__"
+                    issuer: https://token.actions.githubusercontent.com
+                    rekor: {url: https://rekor.sigstore.dev}
+          attestations:
+            - type: https://slsa.dev/provenance/v1
+              attestors: &key
+                - entries:
+                    - keyless:
+                        subject: "__IDENTITY__"
+                        issuer: https://token.actions.githubusercontent.com
+                        rekor: {url: https://rekor.sigstore.dev}
+              conditions:
+                - all:
+                    - key: "{{ runDetails.builder.id }}"
+                      operator: AnyIn
+                      value: ["__BUILDER__"]
+            - type: https://cyclonedx.org/bom
+              attestors: *key
+              conditions:
+                - all:
+                    - key: "{{ length(components || `[]`) }}"
+                      operator: GreaterThan
+                      value: 0
+            - type: https://github.com/itsashutoshpsingh/shipgate/verdict/v1
+              attestors: *key
+              conditions:
+                - all:
+                    - key: "{{ allow }}"
+                      operator: Equals
+                      value: true
+                    - key: "{{ time_since('', checkedAt, '') }}"
+                      operator: DurationLessThan
+                      value: 168h

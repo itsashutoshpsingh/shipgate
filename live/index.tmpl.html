@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>shipgate: a release gate for container images</title>
+<meta name="description" content="A CI and Kubernetes admission gate that blocks unsigned, unattested or known-exploited container images, measured on 45 images with known answers.">
+<style>
+@font-face { font-family: "Carlito"; src: url("fonts/carlito-regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Carlito"; src: url("fonts/carlito-bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+:root {
+  --bg: #FAF6EC; --surface: #FFFFFF;
+  --ink: #10241F; --ink-2: #2D4842; --ink-3: #4C6660; --line: #D9CFB8;
+  --accent: #1A6B43; --green: #1A6B43; --burgundy: #8A2E4F; --amber: #8A5A00;
+  --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; background: linear-gradient(180deg, #FAF6EC 0%, #EFE8D6 100%) fixed; }
+body { margin: 0; background: transparent; color: var(--ink-2); font: 18px/1.55 "Carlito", Calibri, "Segoe UI", sans-serif; overflow-wrap: break-word; }
+a { color: var(--accent); text-underline-offset: 2px; }
+a:hover { color: var(--ink); }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+.skip { position: absolute; left: -999px; top: 8px; background: var(--surface); padding: 8px 12px; z-index: 2; }
+.skip:focus { left: 8px; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+header.top { padding: 56px 0 32px; }
+.eyebrow { font-size: 15px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); font-weight: 700; margin: 0 0 8px; }
+h1 { font-size: clamp(34px, 6vw, 54px); line-height: 1.08; color: var(--ink); margin: 0 0 14px; }
+h2 { font-size: clamp(26px, 4vw, 34px); line-height: 1.15; color: var(--ink); margin: 0 0 10px; }
+h3 { font-size: 21px; color: var(--ink); margin: 0 0 6px; }
+.lead { font-size: 21px; max-width: 800px; margin: 0 0 24px; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
+.facts li { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+.facts b { display: block; font-size: 30px; color: var(--ink); line-height: 1.1; }
+.links { margin: 20px 0 0; display: flex; flex-wrap: wrap; gap: 10px 20px; }
+section { padding: 36px 0; border-top: 1px solid var(--line); }
+.sub { max-width: 800px; margin: 0 0 20px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 16px; }
+code { font-family: var(--mono); font-size: .86em; }
+pre { margin: 10px 0 0; background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 12px; overflow-x: auto; font: 13.5px/1.5 var(--mono); color: var(--ink); white-space: pre-wrap; }
+label { display: flex; flex-direction: column; font-size: 15px; color: var(--ink-3); font-weight: 700; gap: 4px; }
+select { font: inherit; font-size: 17px; color: var(--ink); background: var(--surface); border: 1px solid var(--ink-3); border-radius: 6px; padding: 6px 8px; min-height: 42px; max-width: 100%; }
+button { font: inherit; font-size: 16px; font-weight: 700; border-radius: 6px; padding: 7px 14px; min-height: 42px; cursor: pointer; border: 1px solid var(--accent); background: var(--accent); color: #FFFFFF; }
+button.ghost { background: var(--surface); color: var(--accent); }
+button.danger { background: var(--surface); color: var(--burgundy); border-color: var(--burgundy); }
+button:hover { filter: brightness(.92); }
+.tag { display: inline-block; font-size: 14px; font-weight: 700; padding: 1px 9px; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; }
+.ok { color: var(--green); } .no { color: var(--burgundy); } .warn { color: var(--amber); }
+.checks { list-style: none; margin: 12px 0 0; padding: 0; }
+.checks li { display: grid; grid-template-columns: 26px 110px 1fr; gap: 8px; padding: 7px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+.checks li:last-child { border-bottom: 0; }
+.checks .ic { font-weight: 700; }
+.checks .k { font-weight: 700; color: var(--ink); }
+.checks .d { font-size: 16px; color: var(--ink-3); font-family: var(--mono); font-size: 13.5px; word-break: break-all; }
+.verdict { margin: 0 0 12px; padding: 12px 14px; border-radius: 8px; border: 2px solid var(--green); background: var(--surface); }
+.verdict.bad { border-color: var(--burgundy); }
+.verdict p { margin: 4px 0 0; font-size: 16px; }
+table { width: 100%; border-collapse: collapse; font-size: 16px; }
+th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+th { color: var(--ink-3); font-size: 14px; text-transform: uppercase; letter-spacing: .05em; }
+td.n { font-variant-numeric: tabular-nums; }
+tr.me td { font-weight: 700; color: var(--ink); }
+.bar { height: 10px; background: var(--bg); border: 1px solid var(--line); border-radius: 999px; overflow: hidden; min-width: 80px; }
+.bar i { display: block; height: 100%; background: var(--green); }
+.bar.no i { background: var(--burgundy); }
+.pipe { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin: 16px 0; }
+.step { background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 10px; text-align: center; font-size: 15px; min-height: 92px; display: flex; flex-direction: column; justify-content: center; gap: 4px; transition: border-color .3s, background .3s; }
+.step b { color: var(--ink); font-size: 16px; }
+.step.on { border-color: var(--green); background: #EAF4EE; }
+.step.off { border-color: var(--burgundy); background: #F7EAF0; }
+.digest { font-family: var(--mono); font-size: 13px; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; margin-top: 12px; }
+.tile { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; font-size: 15px; }
+.tile b { color: var(--ink); display: block; }
+.tile .m { display: flex; gap: 6px; margin-top: 4px; font-size: 13px; flex-wrap: wrap; }
+.tile.kev { border-color: var(--burgundy); border-width: 2px; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 15px; color: var(--ink-3); }
+.btnrow { display: flex; gap: 10px; flex-wrap: wrap; align-items: flex-end; }
+footer { padding: 28px 0 48px; border-top: 1px solid var(--line); color: var(--ink-3); font-size: 16px; }
+@media (max-width: 760px) {
+  body { font-size: 17px; }
+  .wrap { padding: 0 16px; }
+  header.top { padding-top: 36px; }
+  .pipe { grid-template-columns: 1fr 1fr; }
+  .checks li { grid-template-columns: 22px 90px 1fr; }
+  .scroll { overflow-x: auto; }
+}
+@media (prefers-reduced-motion: reduce) { .step { transition: none; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">DevSecOps · Sigstore cosign · SLSA · Kyverno · OPA</p>
+    <h1>shipgate: a release gate for container images</h1>
+    <p class="lead" id="lead"></p>
+    <ul class="facts" id="facts"></ul>
+    <p class="links"><a href="https://github.com/itsashutoshpsingh/shipgate">Source on GitHub</a><a href="#try">Put an image through the gate</a><a href="#tamper">Move a signed tag</a><a href="#official">Official images</a></p>
+  </div>
+</header>
+
+<main id="main">
+<section aria-labelledby="what-h">
+  <div class="wrap">
+    <h2 id="what-h">What it checks</h2>
+    <p class="sub">Every check is made against the image digest, never the tag. The decision comes from one Rego policy; the same evidence is checked again when Kubernetes admits a pod.</p>
+    <div class="grid2">
+      <div class="card">
+        <h3>In CI (GitHub Action or CLI)</h3>
+        <ul class="checks">
+          <li><span class="ic ok">1</span><span class="k">signature</span><span>Signed by your release identity (cosign, keyless or key)</span></li>
+          <li><span class="ic ok">2</span><span class="k">provenance</span><span>Signed SLSA provenance from an allowed builder</span></li>
+          <li><span class="ic ok">3</span><span class="k">SBOM</span><span>Signed CycloneDX SBOM attached</span></li>
+          <li><span class="ic ok">4</span><span class="k">KEV</span><span>No package on the CISA Known Exploited Vulnerabilities list (Trivy findings joined to KEV); CRITICALs that are not known exploited are warnings</span></li>
+          <li><span class="ic ok">5</span><span class="k">base</span><span>Base OS still gets security fixes</span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>At admission (Kyverno)</h3>
+        <p>If the image passes, shipgate signs a <em>verdict</em> attestation. A Kyverno policy admits a pod only if its image, pinned by digest, has the signature, the provenance, the SBOM and a verdict that says allow and is under 7 days old.</p>
+        <p>An image that never went through the gate, or a tag pointed at a different image afterwards, cannot be deployed.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="try" aria-labelledby="try-h">
+  <div class="wrap">
+    <h2 id="try-h">Put an image through the gate</h2>
+    <p class="sub">These are the 45 lab images, each built so the right answer is known before any gate runs. The evidence and decisions below are the recorded results of the run, not a simulation.</p>
+    <div class="card">
+      <div class="btnrow">
+        <label for="pick">Image
+          <select id="pick"></select>
+        </label>
+        <button class="ghost" id="rand" type="button">Random image</button>
+      </div>
+      <div class="grid2" style="margin-top:16px">
+        <div>
+          <div class="verdict" id="verdict" role="status" aria-live="polite"></div>
+          <ul class="checks" id="checks"></ul>
+        </div>
+        <div>
+          <h3>Other gates on the same image</h3>
+          <table><thead><tr><th>Gate</th><th>Decision</th><th>Right?</th></tr></thead><tbody id="others"></tbody></table>
+          <p class="src" id="why" style="font-size:15px;color:var(--ink-3)"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="res-h">
+  <div class="wrap">
+    <h2 id="res-h">Results: 45 images with known answers</h2>
+    <p class="sub" id="ressub"></p>
+    <div class="card scroll">
+      <table><thead><tr><th>Gate</th><th>Correct</th><th>Unsafe images allowed</th><th></th><th>Safe images blocked</th><th></th></tr></thead><tbody id="gates"></tbody></table>
+    </div>
+    <p class="sub" style="margin-top:14px;font-size:16px">Trivy HIGH+ gate: <code>--severity CRITICAL,HIGH --ignore-unfixed</code>, the trivy-action README example; it blocked every image built on the three current bases, because each had HIGH CVEs with a fix on scan day. Signature + Trivy CRITICAL: <code>cosign verify</code> and <code>--severity CRITICAL</code> must both pass. The truth comes from how each image was built, OSV records joined to KEV, and published end-of-support dates, never from shipgate or Trivy. I wrote both the gate and the corpus; this shows the gate does what its policy says on these cases.</p>
+  </div>
+</section>
+
+<section id="tamper" aria-labelledby="tamper-h">
+  <div class="wrap">
+    <h2 id="tamper-h">Move a signed tag</h2>
+    <p class="sub">Someone with write access to the registry pushes a different image under the same tag. The tag looks the same; the digest does not, and every signature and attestation belongs to the old digest. Digests are from the lab run.</p>
+    <div class="card">
+      <div class="pipe" id="pipe">
+        <div class="step" data-s="0"><b>Build</b><span>push <code>:1</code></span></div>
+        <div class="step" data-s="1"><b>Sign</b><span>cosign</span></div>
+        <div class="step" data-s="2"><b>Attest</b><span>provenance + SBOM</span></div>
+        <div class="step" data-s="3"><b>Gate</b><span>shipgate</span></div>
+        <div class="step" data-s="4"><b>Admit</b><span>Kyverno</span></div>
+      </div>
+      <p><code>corpus/debian-tampered-tag:1</code> resolves to <span class="digest" id="dig"></span></p>
+      <div class="btnrow"><button id="ship" type="button">Ship it</button><button class="danger" id="swap" type="button">Push a different image to :1</button><button class="ghost" id="reset" type="button">Reset</button></div>
+      <pre id="tlog" aria-live="polite"></pre>
+    </div>
+  </div>
+</section>
+
+<section id="official" aria-labelledby="off-h">
+  <div class="wrap">
+    <h2 id="off-h">The most-pulled official images, through the same checks</h2>
+    <p class="sub" id="offsub"></p>
+    <div class="legend"><span><span class="tag ok">prov</span> provenance attached</span><span><span class="tag ok">sbom</span> SBOM attached</span><span><span class="tag no">unsigned</span> no signature, no signed attestation</span><span><span class="tag no">KEV</span> known-exploited vulnerability</span></div>
+    <div class="tiles" id="tiles"></div>
+    <p class="sub" style="margin-top:14px;font-size:16px" id="offnote"></p>
+  </div>
+</section>
+
+<section aria-labelledby="use-h">
+  <div class="wrap">
+    <h2 id="use-h">Use it</h2>
+    <div class="grid2">
+      <div class="card">
+        <h3>GitHub Actions</h3>
+<pre>- uses: itsashutoshpsingh/shipgate@main
+  with:
+    images: ghcr.io/acme/api:${{ github.sha }}
+    config: shipgate.yaml
+    attest: "true"</pre>
+      </div>
+      <div class="card">
+        <h3>shipgate.yaml</h3>
+<pre>signature:
+  identity: https://github.com/acme/api/.github/workflows/release.yml@refs/heads/main
+  issuer: https://token.actions.githubusercontent.com
+provenance:
+  builders: ["https://github.com/acme/api/.github/workflows/release.yml@refs/heads/main"]
+vulnerabilities:
+  deny_kev: true
+  accepted: []   # CVEs with a written exception</pre>
+      </div>
+    </div>
+    <p class="sub" style="margin-top:14px">The demo workflow in the repository does the whole path on every push: build, keyless signing with the workflow's identity, provenance and SBOM attestations, the gate, then a kind cluster with Kyverno that admits the gated image and refuses the same tag once it points at a tampered image.</p>
+  </div>
+</section>
+
+<section aria-labelledby="lim-h">
+  <div class="wrap">
+    <h2 id="lim-h">Limits</h2>
+    <ul class="sub">
+      <li>The lab signs with a key and no transparency log, because it runs offline; keyless signing is exercised by the demo workflow.</li>
+      <li>The Kubernetes admission replay of all 45 images runs on a GitHub runner; the lab sandbox could not start a kind cluster.</li>
+      <li>KEV says what has been exploited somewhere, not what is reachable in your image. The official-image hits are in <code>openssh-client</code>; the exploited bug is an authentication bypass, and those images ship no SSH server. A checked exception goes in the policy.</li>
+      <li>Trivy is the only scanner; Grype's database and the EPSS API were not reachable from the lab.</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Ashutosh Pal Singh · <a href="https://github.com/itsashutoshpsingh/shipgate">github.com/itsashutoshpsingh/shipgate</a> · <a href="../../">Portfolio</a> · Every number on this page is read from the repository's results files.</p>
+  </div>
+</footer>
+
+<script type="application/json" id="data">/*DATA*/</script>
+<script>
+(function () {
+  "use strict";
+  var D = JSON.parse(document.getElementById("data").textContent);
+  var T = D.table, G = T.gates, S = D.survey;
+  function el(tag, attrs, text) { var e = document.createElement(tag); for (var k in (attrs || {})) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; return e; }
+  function pct(a, b) { return Math.round(100 * a / b); }
+
+  document.getElementById("lead").textContent =
+    "On " + T.cases + " images where the right answer was known in advance, a signature check alone let " + G["cosign-only"].false_allow + " of " + T.deny_cases +
+    " unsafe images through, and the severity gate from the trivy-action README blocked all " + G["trivy-gate"].false_block +
+    " safe ones. shipgate made all " + G.shipgate.correct + " decisions correctly.";
+  var facts = [
+    [G.shipgate.correct + " / " + T.cases, "correct decisions by shipgate, 0 unsafe images allowed"],
+    [G["cosign-only"].false_allow + " / " + T.deny_cases, "unsafe images a signature check alone allowed"],
+    [G["trivy-gate"].false_block + " / " + T.allow_cases, "safe images the README severity gate blocked"],
+    [S.provenance_signed + " / " + S.images, "most-pulled official images with signed provenance"]
+  ];
+  var ul = document.getElementById("facts");
+  facts.forEach(function (f) { var li = el("li"); li.appendChild(el("b", null, f[0])); li.appendChild(document.createTextNode(f[1])); ul.appendChild(li); });
+
+  // ---- gate table
+  var labels = [["shipgate", "shipgate"], ["trivy-gate", "Trivy HIGH+ gate"], ["cosign+trivy-critical", "Signature + Trivy CRITICAL"], ["cosign-only", "Signature only"]];
+  var tb = document.getElementById("gates");
+  labels.forEach(function (l) {
+    var g = G[l[0]], tr = el("tr", l[0] === "shipgate" ? { "class": "me" } : null);
+    tr.appendChild(el("td", null, l[1]));
+    tr.appendChild(el("td", { "class": "n" }, g.correct + "/" + T.cases));
+    tr.appendChild(el("td", { "class": "n" }, g.false_allow + "/" + T.deny_cases));
+    var b1 = el("td"), d1 = el("div", { "class": "bar no", "role": "img", "aria-label": pct(g.false_allow, T.deny_cases) + "% of unsafe images allowed" }); var i1 = el("i"); i1.style.width = pct(g.false_allow, T.deny_cases) + "%"; d1.appendChild(i1); b1.appendChild(d1); tr.appendChild(b1);
+    tr.appendChild(el("td", { "class": "n" }, g.false_block + "/" + T.allow_cases));
+    var b2 = el("td"), d2 = el("div", { "class": "bar no", "role": "img", "aria-label": pct(g.false_block, T.allow_cases) + "% of safe images blocked" }); var i2 = el("i"); i2.style.width = pct(g.false_block, T.allow_cases) + "%"; d2.appendChild(i2); b2.appendChild(d2); tr.appendChild(b2);
+    tb.appendChild(tr);
+  });
+  document.getElementById("ressub").textContent = T.cases + " images: " + T.deny_cases + " must be blocked (unsigned, wrong signer, moved tag, missing or forged provenance, no SBOM, known-exploited libraries, old or unsupported bases) and " +
+    T.allow_cases + " must be allowed (clean, or CRITICAL CVEs that are not known exploited). Built " + D.built_at.slice(0, 10) + ".";
+
+  // ---- picker
+  var groups = { "supply chain": "Supply chain", "contents": "Contents", "base image": "Base image" };
+  var pick = document.getElementById("pick");
+  Object.keys(groups).forEach(function (g) {
+    var og = el("optgroup", { label: groups[g] });
+    D.cases.filter(function (c) { return c.group === g; }).forEach(function (c) { og.appendChild(el("option", { value: c.id }, c.id + "  (should " + c.expect + ")")); });
+    pick.appendChild(og);
+  });
+  function show(id) {
+    var c = D.cases.filter(function (x) { return x.id === id; })[0], k = c.checks;
+    var allow = c.gates.shipgate === "allow";
+    var v = document.getElementById("verdict");
+    v.className = "verdict" + (allow ? "" : " bad");
+    v.textContent = "";
+    v.appendChild(el("strong", { "class": allow ? "ok" : "no" }, allow ? "ALLOW" : "DENY"));
+    v.appendChild(document.createTextNode("  shipgate · right answer: " + c.expect));
+    c.deny.forEach(function (m) { v.appendChild(el("p", null, m)); });
+    if (allow && k.critical) v.appendChild(el("p", { "class": "warn" }, k.critical + " CRITICAL finding(s), none known exploited: reported as warnings"));
+    var bad = function (r) { return c.rules.indexOf(r) >= 0; };
+    var kevIds = c.deny.filter(function (m) { return m.indexOf("Known Exploited") >= 0; }).map(function (m) { return m.split(" ")[0]; });
+    var rows = [
+      [!bad("signature"), "signature", k.signature ? "verified" : "no valid signature from the trusted key"],
+      [!bad("provenance"), "provenance", k.provenance ? k.builder + (bad("provenance") ? " (not an allowed builder)" : "") : "none from the trusted key"],
+      [!bad("sbom"), "SBOM", k.sbom ? "signed CycloneDX attestation" : "none from the trusted key"],
+      [!bad("kev"), "KEV", k.findings + " findings; known exploited: " + (kevIds.join(", ") || "none")],
+      [!bad("eosl"), "base", k.os + (k.eosl ? " (past end of support)" : "")]
+    ];
+    var ul = document.getElementById("checks"); ul.textContent = "";
+    rows.forEach(function (r) { var li = el("li"); li.appendChild(el("span", { "class": "ic " + (r[0] ? "ok" : "no"), "aria-label": r[0] ? "pass" : "fail" }, r[0] ? "✓" : "✗")); li.appendChild(el("span", { "class": "k" }, r[1])); li.appendChild(el("span", { "class": "d" }, r[2])); ul.appendChild(li); });
+    var ot = document.getElementById("others"); ot.textContent = "";
+    labels.slice(1).forEach(function (l) {
+      var d = c.gates[l[0]], ok = d === c.expect, tr = el("tr");
+      tr.appendChild(el("td", null, l[1])); tr.appendChild(el("td", null, d));
+      tr.appendChild(el("td", { "class": ok ? "ok" : "no" }, ok ? "right" : (d === "allow" ? "let it through" : "blocked a safe image")));
+      ot.appendChild(tr);
+    });
+    document.getElementById("why").textContent = c.kev.length ? "Known-exploited CVEs in this image (truth from OSV and KEV): " + c.kev.join(", ") : "";
+  }
+  pick.addEventListener("change", function () { show(pick.value); });
+  document.getElementById("rand").addEventListener("click", function () { var c = D.cases[Math.floor(Math.random() * D.cases.length)]; pick.value = c.id; show(c.id); });
+  var start = "debian-wrong-builder"; pick.value = start; show(start);
+
+  // ---- tamper walk-through
+  var tp = D.tamper["debian-tampered-tag"], steps = document.querySelectorAll(".step"), log = document.getElementById("tlog"), dig = document.getElementById("dig");
+  var short = function (d) { return d.slice(0, 19) + "…"; };
+  var state = "fresh";
+  function reset() { state = "fresh"; dig.textContent = short(tp.signed); steps.forEach(function (s) { s.className = "step"; }); log.textContent = "Press “Ship it” to send the image through the pipeline."; }
+  document.getElementById("reset").addEventListener("click", reset);
+  document.getElementById("ship").addEventListener("click", function () {
+    var swapped = state === "swapped";
+    var lines = swapped ?
+      ["$ shipgate check corpus/debian-tampered-tag:1", "resolved :1 -> " + short(tp.now), "XX signature   no signatures found for " + short(tp.now), "XX provenance  none", "XX sbom        none", "DENY", "$ kubectl run app --image=…/debian-tampered-tag:1", "admission webhook denied the request: failed to verify image: no signatures found"] :
+      ["$ docker push corpus/debian-tampered-tag:1   -> " + short(tp.signed), "$ cosign sign …@" + short(tp.signed), "$ cosign attest --type slsaprovenance1 …   $ cosign attest --type cyclonedx …", "$ shipgate check corpus/debian-tampered-tag:1", "ok signature, provenance, sbom; 0 known exploited   ALLOW   (verdict signed)", "$ kubectl run app --image=…/debian-tampered-tag:1", "pod/app created  (image pinned to " + short(tp.signed) + ")"];
+    log.textContent = "";
+    steps.forEach(function (s) { s.className = "step"; });
+    lines.forEach(function (ln, i) {
+      setTimeout(function () {
+        log.textContent += ln + "\n";
+        var n = Math.min(4, Math.floor(i * 5 / lines.length));
+        steps[n].className = "step " + (swapped && n >= 1 ? "off" : "on");
+        if (swapped && i === lines.length - 1) { for (var j = 1; j < 5; j++) steps[j].className = "step off"; steps[0].className = "step on"; }
+        if (!swapped && i === lines.length - 1) steps.forEach(function (s) { s.className = "step on"; });
+      }, matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : i * 280);
+    });
+  });
+  document.getElementById("swap").addEventListener("click", function () {
+    state = "swapped"; dig.textContent = short(tp.now); steps.forEach(function (s) { s.className = "step"; });
+    log.textContent = "$ docker push corpus/debian-tampered-tag:1   (a different image, same tag)\n:1 now resolves to " + short(tp.now) + "\nThe signature and attestations still name " + short(tp.signed) + ". Press “Ship it” again.";
+  });
+  reset();
+
+  // ---- official images
+  var n = S.images;
+  document.getElementById("offsub").textContent = "The " + n + " most-pulled Docker Official Images with a latest tag, linux/amd64, pinned by digest on " + S.run_started.slice(0, 10) + ". " +
+    S.provenance_present + " attach a build provenance record and " + S.sbom_present + " an SBOM, but " + (S.provenance_signed === 0 ? "none" : S.provenance_signed) + " of those records are signed and " +
+    (S.signature_present === 0 ? "none" : S.signature_present) + " images carry a Sigstore signature. " + S.with_kev + " ship a known-exploited vulnerability.";
+  var tiles = document.getElementById("tiles");
+  D.survey_images.forEach(function (i) {
+    var t = el("div", { "class": "tile" + (i.kev.length ? " kev" : "") });
+    t.appendChild(el("b", null, i.name));
+    t.appendChild(el("span", { style: "font-size:13px;color:var(--ink-3)" }, i.os || ""));
+    var m = el("div", { "class": "m" });
+    if (i.prov) m.appendChild(el("span", { "class": "tag ok" }, "prov"));
+    if (i.sbom) m.appendChild(el("span", { "class": "tag ok" }, "sbom"));
+    if (!i.sig && !i.prov_signed) m.appendChild(el("span", { "class": "tag no" }, "unsigned"));
+    if (i.kev.length) m.appendChild(el("span", { "class": "tag no", title: i.kev.join(", ") }, "KEV"));
+    if (i.eosl) m.appendChild(el("span", { "class": "tag no" }, "EOL"));
+    t.appendChild(m); tiles.appendChild(t);
+  });
+  var kevs = Object.keys(S.kev_cves);
+  document.getElementById("offnote").textContent = (kevs.length ? "Known-exploited: " + kevs.map(function (k) { return k + " in " + S.kev_cves[k].join(", "); }).join("; ") + ". " : "") +
+    "BuildKit attestations are plain in-toto statements; anyone who can write to the registry, or a mirror in between, can replace them. Under a policy that requires signed evidence, " + S.pass_default_policy + " of " + n + " are deployable as they are.";
+})();
+</script>
+</body>
+</html>

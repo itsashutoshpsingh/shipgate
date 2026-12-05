@@ -1,0 +1,412 @@
+{
+ "decision": {
+  "allow": false,
+  "deny": [
+   {
+    "msg": "CVE-2021-44228 in org.apache.logging.log4j:log4j-core 2.14.1 is on the CISA Known Exploited Vulnerabilities list (fixed in 2.15.0, 2.3.1, 2.12.2)",
+    "rule": "kev"
+   },
+   {
+    "msg": "CVE-2021-45046 in org.apache.logging.log4j:log4j-core 2.14.1 is on the CISA Known Exploited Vulnerabilities list (fixed in 2.16.0, 2.12.2, 2.3.1)",
+    "rule": "kev"
+   }
+  ],
+  "warn": []
+ },
+ "evidence": {
+  "age_days": 0,
+  "digest": "sha256:e03d4654814053a0269e7bdfd8a12541e2bff76be355c046b536e83a14f42f43",
+  "feeds": {
+   "epss_date": "",
+   "kev_catalog": "2026.12.04"
+  },
+  "pinned": "localhost:5000/corpus/alpine-log4j-2.14.1@sha256:e03d4654814053a0269e7bdfd8a12541e2bff76be355c046b536e83a14f42f43",
+  "provenance": {
+   "builder_id": "https://github.com/itsashutoshpsingh/shipgate/.github/workflows/demo.yml@refs/heads/main",
+   "predicate_type": "https://slsa.dev/provenance/v1",
+   "source_repo": "https://github.com/itsashutoshpsingh/shipgate",
+   "verified": true
+  },
+  "ref": "localhost:5000/corpus/alpine-log4j-2.14.1:1",
+  "sbom": {
+   "components": 100,
+   "format": "https://cyclonedx.org/bom",
+   "verified": true
+  },
+  "signature": {
+   "error": "",
+   "verified": true
+  },
+  "vulns": {
+   "error": "",
+   "findings": [
+    {
+     "epss": null,
+     "fixed": "2.15.0, 2.3.1, 2.12.2",
+     "id": "CVE-2021-44228",
+     "kev": true,
+     "path": "app/lib/log4j-core-2.14.1.jar",
+     "pkg": "org.apache.logging.log4j:log4j-core",
+     "severity": "CRITICAL",
+     "version": "2.14.1"
+    },
+    {
+     "epss": null,
+     "fixed": "2.16.0, 2.12.2, 2.3.1",
+     "id": "CVE-2021-45046",
+     "kev": true,
+     "path": "app/lib/log4j-core-2.14.1.jar",
+     "pkg": "org.apache.logging.log4j:log4j-core",
+     "severity": "CRITICAL",
+     "version": "2.14.1"
+    },
+    {
+     "epss": null,
+     "fixed": "2.3.2, 2.12.4, 2.17.1",
+     "id": "CVE-2021-44832",
+     "kev": false,
+     "path": "app/lib/log4j-core-2.14.1.jar",
+     "pkg": "org.apache.logging.log4j:log4j-core",
+     "severity": "MEDIUM",
+     "version": "2.14.1"
+    },
+    {
+     "epss": null,
+     "fixed": "2.12.3, 2.17.0, 2.3.1",
+     "id": "CVE-2021-45105",
+     "kev": false,
+     "path": "app/lib/log4j-core-2.14.1.jar",
+     "pkg": "org.apache.logging.log4j:log4j-core",
+     "severity": "HIGH",
+     "version": "2.14.1"
+    },
+    {
+     "epss": null,
+     "fixed": "2.25.3",
+     "id": "CVE-2025-68161",
+     "kev": false,
+     "path": "app/lib/log4j-core-2.14.1.jar",
+     "pkg": "org.apache.logging.log4j:log4j-core",
+     "severity": "MEDIUM",
+     "version": "2.14.1"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r2",
+     "id": "CVE-2026-107493",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-log4j-2.14.1@sha256:e03d4654814053a0269e7bdfd8a12541e2bff76be355c046b536e83a14f42f43 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r2",
+     "id": "CVE-2026-107493",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-log4j-2.14.1@sha256:e03d4654814053a0269e7bdfd8a12541e2bff76be355c046b536e83a14f42f43 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-107494",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-log4j-2.14.1@sha256:e03d4654814053a0269e7bdfd8a12541e2bff76be355c046b536e83a14f42f43 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "HIGH",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-107494",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-log4j-2.14.1@sha256:e03d4654814053a0269e7bdfd8a12541e2bff76be355c046b536e83a14f42f43 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "HIGH",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-107496",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-log4j-2.14.1@sha256:e03d4654814053a0269e7bdfd8a12541e2bff76be355c046b536e83a14f42f43 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-107496",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-log4j-2.14.1@sha256:e03d4654814053a0269e7bdfd8a12541e2bff76be355c046b536e83a14f42f43 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-120666",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-log4j-2.14.1@sha256:e03d4654814053a0269e7bdfd8a12541e2bff76be355c046b536e83a14f42f43 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-120666",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-log4j-2.14.1@sha256:e03d4654814053a0269e7bdfd8a12541e2bff76be355c046b536e83a14f42f43 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-121482",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-log4j-2.14.1@sha256:e03d4654814053a0269e7bdfd8a12541e2bff76be355c046b536e83a14f42f43 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-121482",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-log4j-2.14.1@sha256:e03d4654814053a0269e7bdfd8a12541e2bff76be355c046b536e83a14f42f43 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r2",
+     "id": "CVE-2026-124709",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-log4j-2.14.1@sha256:e03d4654814053a0269e7bdfd8a12541e2bff76be355c046b536e83a14f42f43 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "HIGH",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r2",
+     "id": "CVE-2026-124709",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-log4j-2.14.1@sha256:e03d4654814053a0269e7bdfd8a12541e2bff76be355c046b536e83a14f42f43 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "HIGH",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "1.37.0-r21",
+     "id": "CVE-2026-140044",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-log4j-2.14.1@sha256:e03d4654814053a0269e7bdfd8a12541e2bff76be355c046b536e83a14f42f43 (alpine 3.22.8)",
+     "pkg": "busybox",
+     "severity": "HIGH",
+     "version": "1.37.0-r20"
+    },
+    {
+     "epss": null,
+     "fixed": "1.37.0-r21",
+     "id": "CVE-2026-140044",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-log4j-2.14.1@sha256:e03d4654814053a0269e7bdfd8a12541e2bff76be355c046b536e83a14f42f43 (alpine 3.22.8)",
+     "pkg": "busybox-binsh",
+     "severity": "HIGH",
+     "version": "1.37.0-r20"
+    },
+    {
+     "epss": null,
+     "fixed": "1.37.0-r21",
+     "id": "CVE-2026-140044",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-log4j-2.14.1@sha256:e03d4654814053a0269e7bdfd8a12541e2bff76be355c046b536e83a14f42f43 (alpine 3.22.8)",
+     "pkg": "ssl_client",
+     "severity": "HIGH",
+     "version": "1.37.0-r20"
+    },
+    {
+     "epss": null,
+     "fixed": "2.25.4",
+     "id": "CVE-2026-34477",
+     "kev": false,
+     "path": "app/lib/log4j-core-2.14.1.jar",
+     "pkg": "org.apache.logging.log4j:log4j-core",
+     "severity": "MEDIUM",
+     "version": "2.14.1"
+    },
+    {
+     "epss": null,
+     "fixed": "2.25.4",
+     "id": "CVE-2026-34479",
+     "kev": false,
+     "path": "app/lib/log4j-core-2.14.1.jar",
+     "pkg": "org.apache.logging.log4j:log4j-core",
+     "severity": "MEDIUM",
+     "version": "2.14.1"
+    },
+    {
+     "epss": null,
+     "fixed": "2.25.4",
+     "id": "CVE-2026-34480",
+     "kev": false,
+     "path": "app/lib/log4j-core-2.14.1.jar",
+     "pkg": "org.apache.logging.log4j:log4j-core",
+     "severity": "MEDIUM",
+     "version": "2.14.1"
+    },
+    {
+     "epss": null,
+     "fixed": "1.4-r0",
+     "id": "CVE-2026-4738",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-log4j-2.14.1@sha256:e03d4654814053a0269e7bdfd8a12541e2bff76be355c046b536e83a14f42f43 (alpine 3.22.8)",
+     "pkg": "zlib",
+     "severity": "MEDIUM",
+     "version": "1.3.2-r1"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-84785",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-log4j-2.14.1@sha256:e03d4654814053a0269e7bdfd8a12541e2bff76be355c046b536e83a14f42f43 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-84785",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-log4j-2.14.1@sha256:e03d4654814053a0269e7bdfd8a12541e2bff76be355c046b536e83a14f42f43 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-84786",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-log4j-2.14.1@sha256:e03d4654814053a0269e7bdfd8a12541e2bff76be355c046b536e83a14f42f43 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.10-r0",
+     "id": "CVE-2026-84786",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-log4j-2.14.1@sha256:e03d4654814053a0269e7bdfd8a12541e2bff76be355c046b536e83a14f42f43 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-88822",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-log4j-2.14.1@sha256:e03d4654814053a0269e7bdfd8a12541e2bff76be355c046b536e83a14f42f43 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-88822",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-log4j-2.14.1@sha256:e03d4654814053a0269e7bdfd8a12541e2bff76be355c046b536e83a14f42f43 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-88823",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-log4j-2.14.1@sha256:e03d4654814053a0269e7bdfd8a12541e2bff76be355c046b536e83a14f42f43 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-88823",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-log4j-2.14.1@sha256:e03d4654814053a0269e7bdfd8a12541e2bff76be355c046b536e83a14f42f43 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "LOW",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-95691",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-log4j-2.14.1@sha256:e03d4654814053a0269e7bdfd8a12541e2bff76be355c046b536e83a14f42f43 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-95691",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-log4j-2.14.1@sha256:e03d4654814053a0269e7bdfd8a12541e2bff76be355c046b536e83a14f42f43 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-95692",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-log4j-2.14.1@sha256:e03d4654814053a0269e7bdfd8a12541e2bff76be355c046b536e83a14f42f43 (alpine 3.22.8)",
+     "pkg": "libcrypto3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    },
+    {
+     "epss": null,
+     "fixed": "3.5.9-r1",
+     "id": "CVE-2026-95692",
+     "kev": false,
+     "path": "localhost:5000/corpus/alpine-log4j-2.14.1@sha256:e03d4654814053a0269e7bdfd8a12541e2bff76be355c046b536e83a14f42f43 (alpine 3.22.8)",
+     "pkg": "libssl3",
+     "severity": "MEDIUM",
+     "version": "3.5.9-r0"
+    }
+   ],
+   "os": {
+    "eosl": false,
+    "family": "alpine",
+    "name": "3.22.8"
+   },
+   "scanned": true
+  }
+ }
+}

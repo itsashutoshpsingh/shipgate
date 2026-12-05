@@ -1,0 +1,3069 @@
+{
+ "decision": {
+  "allow": false,
+  "deny": [
+   {
+    "msg": "CVE-2020-1938 in org.apache.tomcat.embed:tomcat-embed-core 9.0.30 is on the CISA Known Exploited Vulnerabilities list (fixed in 9.0.31, 8.5.51, 7.0.100)",
+    "rule": "kev"
+   },
+   {
+    "msg": "CVE-2023-44487 in org.apache.tomcat.embed:tomcat-embed-core 9.0.30 is on the CISA Known Exploited Vulnerabilities list (fixed in 11.0.0-M12, 10.1.14, 9.0.81, 8.5.94)",
+    "rule": "kev"
+   },
+   {
+    "msg": "CVE-2025-24813 in org.apache.tomcat.embed:tomcat-embed-core 9.0.30 is on the CISA Known Exploited Vulnerabilities list (fixed in 11.0.3, 10.1.35, 9.0.99)",
+    "rule": "kev"
+   }
+  ],
+  "warn": [
+   {
+    "msg": "CRITICAL CVE-2023-45853 in zlib1g 1:1.2.13.dfsg-1 (not known exploited)",
+    "rule": "severity"
+   },
+   {
+    "msg": "CRITICAL CVE-2026-41293 in org.apache.tomcat.embed:tomcat-embed-core 9.0.30 (not known exploited)",
+    "rule": "severity"
+   },
+   {
+    "msg": "CRITICAL CVE-2026-43512 in org.apache.tomcat.embed:tomcat-embed-core 9.0.30 (not known exploited)",
+    "rule": "severity"
+   },
+   {
+    "msg": "CRITICAL CVE-2026-43515 in org.apache.tomcat.embed:tomcat-embed-core 9.0.30 (not known exploited)",
+    "rule": "severity"
+   },
+   {
+    "msg": "CRITICAL CVE-2026-55276 in org.apache.tomcat.embed:tomcat-embed-core 9.0.30 (not known exploited)",
+    "rule": "severity"
+   },
+   {
+    "msg": "CRITICAL CVE-2026-65182 in org.apache.tomcat.embed:tomcat-embed-core 9.0.30 (not known exploited)",
+    "rule": "severity"
+   },
+   {
+    "msg": "CRITICAL CVE-2026-65905 in org.apache.tomcat.embed:tomcat-embed-core 9.0.30 (not known exploited)",
+    "rule": "severity"
+   },
+   {
+    "msg": "CRITICAL CVE-2026-68525 in org.apache.tomcat.embed:tomcat-embed-core 9.0.30 (not known exploited)",
+    "rule": "severity"
+   }
+  ]
+ },
+ "evidence": {
+  "age_days": 0,
+  "digest": "sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b",
+  "feeds": {
+   "epss_date": "",
+   "kev_catalog": "2026.12.04"
+  },
+  "pinned": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b",
+  "provenance": {
+   "builder_id": "https://github.com/itsashutoshpsingh/shipgate/.github/workflows/demo.yml@refs/heads/main",
+   "predicate_type": "https://slsa.dev/provenance/v1",
+   "source_repo": "https://github.com/itsashutoshpsingh/shipgate",
+   "verified": true
+  },
+  "ref": "localhost:5000/corpus/debian-tomcat-9.0.30:1",
+  "sbom": {
+   "components": 3079,
+   "format": "https://cyclonedx.org/bom",
+   "verified": true
+  },
+  "signature": {
+   "error": "",
+   "verified": true
+  },
+  "vulns": {
+   "error": "",
+   "findings": [
+    {
+     "epss": null,
+     "fixed": "9.0.31, 8.5.51, 7.0.100",
+     "id": "CVE-2020-1938",
+     "kev": true,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "CRITICAL",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "11.0.0-M12, 10.1.14, 9.0.81, 8.5.94",
+     "id": "CVE-2023-44487",
+     "kev": true,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "MEDIUM",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "11.0.3, 10.1.35, 9.0.99",
+     "id": "CVE-2025-24813",
+     "kev": true,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "CRITICAL",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2005-2541",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "tar",
+     "severity": "LOW",
+     "version": "1.34+dfsg-1.2+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2007-5686",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "login",
+     "severity": "LOW",
+     "version": "1:4.13+dfsg1-1+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2007-5686",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "passwd",
+     "severity": "LOW",
+     "version": "1:4.13+dfsg1-1+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2010-4756",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2010-4756",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2011-3374",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "apt",
+     "severity": "LOW",
+     "version": "2.6.2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2011-3374",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libapt-pkg6.0",
+     "severity": "LOW",
+     "version": "2.6.2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2011-3389",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libgnutls30",
+     "severity": "LOW",
+     "version": "3.7.9-2+deb12u7"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2011-4116",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "perl-base",
+     "severity": "LOW",
+     "version": "5.36.0-7+deb12u4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2013-4392",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libsystemd0",
+     "severity": "LOW",
+     "version": "252.39-1~deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2013-4392",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libudev1",
+     "severity": "LOW",
+     "version": "252.39-1~deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2016-2781",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "coreutils",
+     "severity": "LOW",
+     "version": "9.1-1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2017-18018",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "coreutils",
+     "severity": "LOW",
+     "version": "9.1-1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2018-20796",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2018-20796",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2018-6829",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libgcrypt20",
+     "severity": "LOW",
+     "version": "1.10.1-3+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-1010022",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-1010022",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-1010023",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-1010023",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-1010024",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-1010024",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-1010025",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-1010025",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "7.0.100, 8.5.51, 9.0.31",
+     "id": "CVE-2019-17569",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "MEDIUM",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-9192",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-9192",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "10.0.0-M5, 9.0.35, 8.5.55",
+     "id": "CVE-2020-11996",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "HIGH",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "7.0.100, 8.5.51, 9.0.31",
+     "id": "CVE-2020-1935",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "MEDIUM",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "10.0.0-M5, 9.0.35, 8.5.55, 7.0.104",
+     "id": "CVE-2020-9484",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "HIGH",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "10.0.0-M10, 9.0.40, 8.5.60, 7.0.107",
+     "id": "CVE-2021-24122",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "MEDIUM",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "10.0.2, 9.0.43, 8.5.63",
+     "id": "CVE-2021-25122",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "HIGH",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "10.0.2, 9.0.41, 8.5.61, 7.0.108",
+     "id": "CVE-2021-25329",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "HIGH",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2022-0563",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "bsdutils",
+     "severity": "LOW",
+     "version": "1:2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2022-0563",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libblkid1",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2022-0563",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libmount1",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2022-0563",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libsmartcols1",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2022-0563",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libuuid1",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2022-0563",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "mount",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2022-0563",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "util-linux",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2022-0563",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "util-linux-extra",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2022-27943",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "gcc-12-base",
+     "severity": "LOW",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2022-27943",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libgcc-s1",
+     "severity": "LOW",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2022-27943",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libstdc++6",
+     "severity": "LOW",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2022-3219",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "gpgv",
+     "severity": "LOW",
+     "version": "2.2.40-1.1+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "8.5.83, 9.0.68, 10.0.27, 10.1.1",
+     "id": "CVE-2022-42252",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "HIGH",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "10.1.5, 11.0.0-M5, 8.5.88, 9.0.71",
+     "id": "CVE-2023-24998",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "HIGH",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-31437",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libsystemd0",
+     "severity": "LOW",
+     "version": "252.39-1~deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-31437",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libudev1",
+     "severity": "LOW",
+     "version": "252.39-1~deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-31438",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libsystemd0",
+     "severity": "LOW",
+     "version": "252.39-1~deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-31438",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libudev1",
+     "severity": "LOW",
+     "version": "252.39-1~deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-31439",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libsystemd0",
+     "severity": "LOW",
+     "version": "252.39-1~deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-31439",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libudev1",
+     "severity": "LOW",
+     "version": "252.39-1~deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-31486",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "perl-base",
+     "severity": "LOW",
+     "version": "5.36.0-7+deb12u4"
+    },
+    {
+     "epss": null,
+     "fixed": "8.5.93, 9.0.80, 10.1.13, 11.0.0-M11",
+     "id": "CVE-2023-41080",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "MEDIUM",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "10.1.14, 9.0.81, 8.5.94, 11.0.0-M12",
+     "id": "CVE-2023-42795",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "MEDIUM",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "11.0.0-M12, 10.1.14, 9.0.81, 8.5.94",
+     "id": "CVE-2023-45648",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "MEDIUM",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-45853",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "zlib1g",
+     "severity": "CRITICAL",
+     "version": "1:1.2.13.dfsg-1"
+    },
+    {
+     "epss": null,
+     "fixed": "11.0.0-M11, 10.1.16, 9.0.83, 8.5.96",
+     "id": "CVE-2023-46589",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "HIGH",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-50495",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libtinfo6",
+     "severity": "MEDIUM",
+     "version": "6.4-4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-50495",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "ncurses-base",
+     "severity": "MEDIUM",
+     "version": "6.4-4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-50495",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "ncurses-bin",
+     "severity": "MEDIUM",
+     "version": "6.4-4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2024-10041",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libpam-modules",
+     "severity": "MEDIUM",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2024-10041",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libpam-modules-bin",
+     "severity": "MEDIUM",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2024-10041",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libpam-runtime",
+     "severity": "MEDIUM",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2024-10041",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libpam0g",
+     "severity": "MEDIUM",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "8.5.64, 9.0.44",
+     "id": "CVE-2024-21733",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "MEDIUM",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2024-2236",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libgcrypt20",
+     "severity": "LOW",
+     "version": "1.10.1-3+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "1.5.2-6+deb12u3",
+     "id": "CVE-2024-22365",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libpam-modules",
+     "severity": "MEDIUM",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "1.5.2-6+deb12u3",
+     "id": "CVE-2024-22365",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libpam-modules-bin",
+     "severity": "MEDIUM",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "1.5.2-6+deb12u3",
+     "id": "CVE-2024-22365",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libpam-runtime",
+     "severity": "MEDIUM",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "1.5.2-6+deb12u3",
+     "id": "CVE-2024-22365",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libpam0g",
+     "severity": "MEDIUM",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "8.5.99, 9.0.86, 10.1.19, 11.0.0-M17",
+     "id": "CVE-2024-24549",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "MEDIUM",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "11.0.0-M21, 10.1.25, 9.0.90",
+     "id": "CVE-2024-34750",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "HIGH",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "11.0.0-M21, 10.1.25, 9.0.90",
+     "id": "CVE-2024-38286",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "HIGH",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "11.0.2, 10.1.34, 9.0.98",
+     "id": "CVE-2024-50379",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "HIGH",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "11.0.2, 10.1.34, 9.0.98",
+     "id": "CVE-2024-56337",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "HIGH",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2024-56433",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "login",
+     "severity": "LOW",
+     "version": "1:4.13+dfsg1-1+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2024-56433",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "passwd",
+     "severity": "LOW",
+     "version": "1:4.13+dfsg1-1+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-13151",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libtasn1-6",
+     "severity": "LOW",
+     "version": "4.19.0-2+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-14104",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "bsdutils",
+     "severity": "LOW",
+     "version": "1:2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-14104",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libblkid1",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-14104",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libmount1",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-14104",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libsmartcols1",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-14104",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libuuid1",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-14104",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "mount",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-14104",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "util-linux",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-14104",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "util-linux-extra",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-30258",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "gpgv",
+     "severity": "MEDIUM",
+     "version": "2.2.40-1.1+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "9.0.105, 10.1.41, 11.0.7",
+     "id": "CVE-2025-46701",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "LOW",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "11.0.8, 10.1.42, 9.0.106",
+     "id": "CVE-2025-48988",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "HIGH",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "11.0.10, 10.1.44, 9.0.108",
+     "id": "CVE-2025-48989",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "HIGH",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "11.0.8, 10.1.42, 9.0.106",
+     "id": "CVE-2025-49124",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "MEDIUM",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "11.0.8, 10.1.42, 9.0.106",
+     "id": "CVE-2025-49125",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "MEDIUM",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "9.0.107",
+     "id": "CVE-2025-52434",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "MEDIUM",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "11.0.9, 10.1.43, 9.0.107",
+     "id": "CVE-2025-52520",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "HIGH",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-5278",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "coreutils",
+     "severity": "LOW",
+     "version": "9.1-1"
+    },
+    {
+     "epss": null,
+     "fixed": "9.0.107, 10.1.43, 11.0.9",
+     "id": "CVE-2025-53506",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "HIGH",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "11.0.8, 10.1.42, 9.0.106",
+     "id": "CVE-2025-55668",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "MEDIUM",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "11.0.11, 10.1.45, 9.0.109",
+     "id": "CVE-2025-55752",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "HIGH",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "1.5.2-6+deb12u3",
+     "id": "CVE-2025-6020",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libpam-modules",
+     "severity": "HIGH",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "1.5.2-6+deb12u3",
+     "id": "CVE-2025-6020",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libpam-modules-bin",
+     "severity": "HIGH",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "1.5.2-6+deb12u3",
+     "id": "CVE-2025-6020",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libpam-runtime",
+     "severity": "HIGH",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "1.5.2-6+deb12u3",
+     "id": "CVE-2025-6020",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libpam0g",
+     "severity": "HIGH",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-6141",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libtinfo6",
+     "severity": "LOW",
+     "version": "6.4-4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-6141",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "ncurses-base",
+     "severity": "LOW",
+     "version": "6.4-4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-6141",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "ncurses-bin",
+     "severity": "LOW",
+     "version": "6.4-4"
+    },
+    {
+     "epss": null,
+     "fixed": "11.0.12, 10.1.47, 9.0.110",
+     "id": "CVE-2025-61795",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "LOW",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "11.0.15, 10.1.50, 9.0.113",
+     "id": "CVE-2025-66614",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "MEDIUM",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-68972",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "gpgv",
+     "severity": "MEDIUM",
+     "version": "2.2.40-1.1+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-69720",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libtinfo6",
+     "severity": "HIGH",
+     "version": "6.4-4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-69720",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "ncurses-base",
+     "severity": "HIGH",
+     "version": "6.4-4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-69720",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "ncurses-bin",
+     "severity": "HIGH",
+     "version": "6.4-4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-100290",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-100290",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-102010",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "gcc-12-base",
+     "severity": "MEDIUM",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-102010",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libgcc-s1",
+     "severity": "MEDIUM",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-102010",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libstdc++6",
+     "severity": "MEDIUM",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-102473",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "dash",
+     "severity": "LOW",
+     "version": "0.5.12-2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-102474",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "dash",
+     "severity": "LOW",
+     "version": "0.5.12-2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-105712",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "gpgv",
+     "severity": "LOW",
+     "version": "2.2.40-1.1+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-114690",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "gcc-12-base",
+     "severity": "MEDIUM",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-114690",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libgcc-s1",
+     "severity": "MEDIUM",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-114690",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libstdc++6",
+     "severity": "MEDIUM",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-114691",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "gcc-12-base",
+     "severity": "MEDIUM",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-114691",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libgcc-s1",
+     "severity": "MEDIUM",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-114691",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libstdc++6",
+     "severity": "MEDIUM",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-115456",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "gcc-12-base",
+     "severity": "LOW",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-115456",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libgcc-s1",
+     "severity": "LOW",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-115456",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libstdc++6",
+     "severity": "LOW",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-115819",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-115819",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-121757",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-121757",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-121758",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-121758",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-124024",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-124024",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "1.5.4+dfsg2-5+deb12u1",
+     "id": "CVE-2026-124851",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libzstd1",
+     "severity": "HIGH",
+     "version": "1.5.4+dfsg2-5"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-125709",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "gcc-12-base",
+     "severity": "MEDIUM",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-125709",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libgcc-s1",
+     "severity": "MEDIUM",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-125709",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libstdc++6",
+     "severity": "MEDIUM",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-126765",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-126765",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-127039",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libgnutls30",
+     "severity": "MEDIUM",
+     "version": "3.7.9-2+deb12u7"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-127040",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libgnutls30",
+     "severity": "MEDIUM",
+     "version": "3.7.9-2+deb12u7"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-127231",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libgnutls30",
+     "severity": "MEDIUM",
+     "version": "3.7.9-2+deb12u7"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-13595",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "bsdutils",
+     "severity": "MEDIUM",
+     "version": "1:2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-13595",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libblkid1",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-13595",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libmount1",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-13595",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libsmartcols1",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-13595",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libuuid1",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-13595",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "mount",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-13595",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "util-linux",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-13595",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "util-linux-extra",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-13757",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libp11-kit0",
+     "severity": "MEDIUM",
+     "version": "0.24.1-2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-137898",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libpam-modules",
+     "severity": "LOW",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-137898",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libpam-modules-bin",
+     "severity": "LOW",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-137898",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libpam-runtime",
+     "severity": "LOW",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-137898",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libpam0g",
+     "severity": "LOW",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-15059",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libsystemd0",
+     "severity": "MEDIUM",
+     "version": "252.39-1~deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-15059",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libudev1",
+     "severity": "MEDIUM",
+     "version": "252.39-1~deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-15534",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "perl-base",
+     "severity": "MEDIUM",
+     "version": "5.36.0-7+deb12u4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-16742",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libsystemd0",
+     "severity": "HIGH",
+     "version": "252.39-1~deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-16742",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libudev1",
+     "severity": "HIGH",
+     "version": "252.39-1~deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-18374",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-18374",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-18477",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "tar",
+     "severity": "MEDIUM",
+     "version": "1.34+dfsg-1.2+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-18508",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "tar",
+     "severity": "MEDIUM",
+     "version": "1.34+dfsg-1.2+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-18938",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libp11-kit0",
+     "severity": "MEDIUM",
+     "version": "0.24.1-2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-19499",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-19499",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-19542",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-19542",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "9.0.116, 10.1.52, 11.0.20",
+     "id": "CVE-2026-24880",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "HIGH",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "9.0.116, 10.1.53, 11.0.20",
+     "id": "CVE-2026-25854",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "MEDIUM",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "1:1.2.13.dfsg-1+deb12u1",
+     "id": "CVE-2026-27171",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "zlib1g",
+     "severity": "MEDIUM",
+     "version": "1:1.2.13.dfsg-1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-27456",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "bsdutils",
+     "severity": "MEDIUM",
+     "version": "1:2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-27456",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libblkid1",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-27456",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libmount1",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-27456",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libsmartcols1",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-27456",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libuuid1",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-27456",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "mount",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-27456",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "util-linux",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-27456",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "util-linux-extra",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-3184",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "bsdutils",
+     "severity": "MEDIUM",
+     "version": "1:2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-3184",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libblkid1",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-3184",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libmount1",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-3184",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libsmartcols1",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-3184",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libuuid1",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-3184",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "mount",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-3184",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "util-linux",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-3184",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "util-linux-extra",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "9.0.117, 10.1.54, 11.0.21",
+     "id": "CVE-2026-34487",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "HIGH",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-40558",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "perl-base",
+     "severity": "UNKNOWN",
+     "version": "5.36.0-7+deb12u4"
+    },
+    {
+     "epss": null,
+     "fixed": "9.0.118, 10.1.55, 11.0.22",
+     "id": "CVE-2026-41284",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "HIGH",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "9.0.118, 10.1.55, 11.0.22",
+     "id": "CVE-2026-41293",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "CRITICAL",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-41991",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "gzip",
+     "severity": "MEDIUM",
+     "version": "1.12-1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-41992",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "gzip",
+     "severity": "HIGH",
+     "version": "1.12-1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-42250",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libbz2-1.0",
+     "severity": "MEDIUM",
+     "version": "1.0.8-5+b1"
+    },
+    {
+     "epss": null,
+     "fixed": "9.0.118, 10.1.55, 11.0.22",
+     "id": "CVE-2026-42498",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "HIGH",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "9.0.118, 10.1.55, 11.0.22",
+     "id": "CVE-2026-43512",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "CRITICAL",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "9.0.118, 10.1.55, 11.0.22",
+     "id": "CVE-2026-43513",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "HIGH",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "9.0.118, 10.1.55, 11.0.22",
+     "id": "CVE-2026-43514",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "LOW",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "9.0.118, 10.1.55, 11.0.22",
+     "id": "CVE-2026-43515",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "CRITICAL",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "11.0.23, 10.1.56, 9.0.119",
+     "id": "CVE-2026-53404",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "HIGH",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53613",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "bsdutils",
+     "severity": "HIGH",
+     "version": "1:2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53613",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libblkid1",
+     "severity": "HIGH",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53613",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libmount1",
+     "severity": "HIGH",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53613",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libsmartcols1",
+     "severity": "HIGH",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53613",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libuuid1",
+     "severity": "HIGH",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53613",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "mount",
+     "severity": "HIGH",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53613",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "util-linux",
+     "severity": "HIGH",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53613",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "util-linux-extra",
+     "severity": "HIGH",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53615",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "bsdutils",
+     "severity": "LOW",
+     "version": "1:2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53615",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libblkid1",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53615",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libmount1",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53615",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libsmartcols1",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53615",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libuuid1",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53615",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "mount",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53615",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "util-linux",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53615",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "util-linux-extra",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53910",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "diffutils",
+     "severity": "LOW",
+     "version": "1:3.8-4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-5435",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-5435",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-54369",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libacl1",
+     "severity": "HIGH",
+     "version": "2.3.1-3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-54370",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libacl1",
+     "severity": "MEDIUM",
+     "version": "2.3.1-3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-54371",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libattr1",
+     "severity": "MEDIUM",
+     "version": "1:2.5.1-4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-54411",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libpam-modules",
+     "severity": "MEDIUM",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-54411",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libpam-modules-bin",
+     "severity": "MEDIUM",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-54411",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libpam-runtime",
+     "severity": "MEDIUM",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-54411",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libpam0g",
+     "severity": "MEDIUM",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-5450",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-5450",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "11.0.23, 10.1.56, 9.0.119",
+     "id": "CVE-2026-55276",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "CRITICAL",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "11.0.23, 10.1.56, 9.0.119",
+     "id": "CVE-2026-55956",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "MEDIUM",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "11.0.5, 10.1.37, 9.0.101",
+     "id": "CVE-2026-55957",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "HIGH",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-56391",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "coreutils",
+     "severity": "LOW",
+     "version": "9.1-1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-56392",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "coreutils",
+     "severity": "LOW",
+     "version": "9.1-1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-5704",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "tar",
+     "severity": "MEDIUM",
+     "version": "1.34+dfsg-1.2+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-57062",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "gpgv",
+     "severity": "LOW",
+     "version": "2.2.40-1.1+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-5928",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-5928",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-6238",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-6238",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-6368",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-6368",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "11.0.25, 10.1.58, 9.0.121",
+     "id": "CVE-2026-65182",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "CRITICAL",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "11.0.25, 10.1.58, 9.0.121",
+     "id": "CVE-2026-65905",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "CRITICAL",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-67693",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libgnutls30",
+     "severity": "LOW",
+     "version": "3.7.9-2+deb12u7"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-6791",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-6791",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "11.0.25, 10.1.58, 9.0.121",
+     "id": "CVE-2026-68525",
+     "kev": false,
+     "path": "app/lib/tomcat-embed-core-9.0.30.jar",
+     "pkg": "org.apache.tomcat.embed:tomcat-embed-core",
+     "severity": "CRITICAL",
+     "version": "9.0.30"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-77117",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-77117",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-80489",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-80489",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-82560",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "perl-base",
+     "severity": "MEDIUM",
+     "version": "5.36.0-7+deb12u4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-84243",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-84243",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "1:1.2.13.dfsg-1+deb12u1",
+     "id": "CVE-2026-85091",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "zlib1g",
+     "severity": "HIGH",
+     "version": "1:1.2.13.dfsg-1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-8674",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-8674",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-86805",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-86805",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-88647",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libgnutls30",
+     "severity": "LOW",
+     "version": "3.7.9-2+deb12u7"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-88648",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libgnutls30",
+     "severity": "LOW",
+     "version": "3.7.9-2+deb12u7"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-89092",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-89092",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-91094",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "dpkg",
+     "severity": "UNKNOWN",
+     "version": "1.21.23"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-95184",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libgnutls30",
+     "severity": "LOW",
+     "version": "3.7.9-2+deb12u7"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-95210",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libgnutls30",
+     "severity": "LOW",
+     "version": "3.7.9-2+deb12u7"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-9538",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "perl-base",
+     "severity": "HIGH",
+     "version": "5.36.0-7+deb12u4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-95619",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "gcc-12-base",
+     "severity": "MEDIUM",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-95619",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libgcc-s1",
+     "severity": "MEDIUM",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-95619",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libstdc++6",
+     "severity": "MEDIUM",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-95818",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-95818",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-97399",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-97399",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "TEMP-0000000-071C74",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "liblzma5",
+     "severity": "UNKNOWN",
+     "version": "5.4.1-1+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "TEMP-0000000-402D17",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libseccomp2",
+     "severity": "UNKNOWN",
+     "version": "2.5.4-1+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "TEMP-0000000-414660",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libseccomp2",
+     "severity": "UNKNOWN",
+     "version": "2.5.4-1+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "TEMP-0000000-43231F",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libseccomp2",
+     "severity": "UNKNOWN",
+     "version": "2.5.4-1+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "TEMP-0000000-6EAC3E",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "liblzma5",
+     "severity": "UNKNOWN",
+     "version": "5.4.1-1+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "TEMP-0000000-AE2C66",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libseccomp2",
+     "severity": "UNKNOWN",
+     "version": "2.5.4-1+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "TEMP-0000000-BA0480",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "liblzma5",
+     "severity": "UNKNOWN",
+     "version": "5.4.1-1+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "TEMP-0000000-ED49F3",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libseccomp2",
+     "severity": "UNKNOWN",
+     "version": "2.5.4-1+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "TEMP-0000000-F88C7E",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libseccomp2",
+     "severity": "UNKNOWN",
+     "version": "2.5.4-1+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "TEMP-0000000-FCA4C0",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "libseccomp2",
+     "severity": "UNKNOWN",
+     "version": "2.5.4-1+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "TEMP-0290435-0B57B5",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "tar",
+     "severity": "LOW",
+     "version": "1.34+dfsg-1.2+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "TEMP-0517018-A83CE6",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "sysvinit-utils",
+     "severity": "LOW",
+     "version": "3.06-4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "TEMP-0628843-DBAD28",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "login",
+     "severity": "LOW",
+     "version": "1:4.13+dfsg1-1+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "TEMP-0628843-DBAD28",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "passwd",
+     "severity": "LOW",
+     "version": "1:4.13+dfsg1-1+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "TEMP-0841856-B18BAF",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-tomcat-9.0.30@sha256:1bea989d81e8669607ee70931e55b01f7c474390a8f9fc74ae49c29b5ab9127b (debian 12.15)",
+     "pkg": "bash",
+     "severity": "LOW",
+     "version": "5.2.15-2+b13"
+    }
+   ],
+   "os": {
+    "eosl": false,
+    "family": "debian",
+    "name": "12.15"
+   },
+   "scanned": true
+  }
+ }
+}

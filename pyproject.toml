@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shipgate"
+version = "0.1.0"
+description = "A release gate for container images: signature, provenance, SBOM and known-exploited vulnerabilities, checked in CI and again at Kubernetes admission."
+readme = "README.md"
+license = "MIT"
+authors = [{name = "Ashutosh Pal Singh"}]
+requires-python = ">=3.11"
+dependencies = [
+  "pyyaml==6.0.3",
+]
+
+[dependency-groups]
+dev = ["pytest==8.4.2", "ruff==0.14.4"]
+
+[project.scripts]
+shipgate = "shipgate.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+shipgate = ["policy/*.rego"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 150
+src = ["src", "tests", "eval"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]

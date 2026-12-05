@@ -1,0 +1,21 @@
+name: tests
+on: [push, pull_request]
+permissions: {contents: read}
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.11.32"
+      - uses: open-policy-agent/setup-opa@v2
+        with:
+          version: 1.23.0
+      - run: uv sync --locked
+      - run: uv run ruff check src tests eval scripts demo
+      - run: opa fmt --list --fail src/shipgate/policy tests/policy
+      - run: opa test src/shipgate/policy tests/policy -v
+      - run: uv run pytest -q
+      # The published tables must follow from the committed per-image results.
+      - run: make rescore UV=uv && git diff --exit-code results/table.md results/table.json results/cases.csv results/survey/table.md results/survey/summary.json

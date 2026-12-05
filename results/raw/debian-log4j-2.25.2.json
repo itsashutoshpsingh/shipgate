@@ -1,0 +1,2568 @@
+{
+ "decision": {
+  "allow": true,
+  "deny": [],
+  "warn": [
+   {
+    "msg": "CRITICAL CVE-2023-45853 in zlib1g 1:1.2.13.dfsg-1 (not known exploited)",
+    "rule": "severity"
+   }
+  ]
+ },
+ "evidence": {
+  "age_days": 0,
+  "digest": "sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294",
+  "feeds": {
+   "epss_date": "",
+   "kev_catalog": "2026.12.04"
+  },
+  "pinned": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294",
+  "provenance": {
+   "builder_id": "https://github.com/itsashutoshpsingh/shipgate/.github/workflows/demo.yml@refs/heads/main",
+   "predicate_type": "https://slsa.dev/provenance/v1",
+   "source_repo": "https://github.com/itsashutoshpsingh/shipgate",
+   "verified": true
+  },
+  "ref": "localhost:5000/corpus/debian-log4j-2.25.2:1",
+  "sbom": {
+   "components": 3079,
+   "format": "https://cyclonedx.org/bom",
+   "verified": true
+  },
+  "signature": {
+   "error": "",
+   "verified": true
+  },
+  "vulns": {
+   "error": "",
+   "findings": [
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2005-2541",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "tar",
+     "severity": "LOW",
+     "version": "1.34+dfsg-1.2+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2007-5686",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "login",
+     "severity": "LOW",
+     "version": "1:4.13+dfsg1-1+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2007-5686",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "passwd",
+     "severity": "LOW",
+     "version": "1:4.13+dfsg1-1+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2010-4756",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2010-4756",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2011-3374",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "apt",
+     "severity": "LOW",
+     "version": "2.6.2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2011-3374",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libapt-pkg6.0",
+     "severity": "LOW",
+     "version": "2.6.2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2011-3389",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libgnutls30",
+     "severity": "LOW",
+     "version": "3.7.9-2+deb12u7"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2011-4116",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "perl-base",
+     "severity": "LOW",
+     "version": "5.36.0-7+deb12u4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2013-4392",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libsystemd0",
+     "severity": "LOW",
+     "version": "252.39-1~deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2013-4392",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libudev1",
+     "severity": "LOW",
+     "version": "252.39-1~deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2016-2781",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "coreutils",
+     "severity": "LOW",
+     "version": "9.1-1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2017-18018",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "coreutils",
+     "severity": "LOW",
+     "version": "9.1-1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2018-20796",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2018-20796",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2018-6829",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libgcrypt20",
+     "severity": "LOW",
+     "version": "1.10.1-3+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-1010022",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-1010022",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-1010023",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-1010023",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-1010024",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-1010024",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-1010025",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-1010025",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-9192",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2019-9192",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2022-0563",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "bsdutils",
+     "severity": "LOW",
+     "version": "1:2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2022-0563",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libblkid1",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2022-0563",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libmount1",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2022-0563",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libsmartcols1",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2022-0563",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libuuid1",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2022-0563",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "mount",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2022-0563",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "util-linux",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2022-0563",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "util-linux-extra",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2022-27943",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "gcc-12-base",
+     "severity": "LOW",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2022-27943",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libgcc-s1",
+     "severity": "LOW",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2022-27943",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libstdc++6",
+     "severity": "LOW",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2022-3219",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "gpgv",
+     "severity": "LOW",
+     "version": "2.2.40-1.1+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-31437",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libsystemd0",
+     "severity": "LOW",
+     "version": "252.39-1~deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-31437",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libudev1",
+     "severity": "LOW",
+     "version": "252.39-1~deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-31438",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libsystemd0",
+     "severity": "LOW",
+     "version": "252.39-1~deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-31438",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libudev1",
+     "severity": "LOW",
+     "version": "252.39-1~deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-31439",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libsystemd0",
+     "severity": "LOW",
+     "version": "252.39-1~deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-31439",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libudev1",
+     "severity": "LOW",
+     "version": "252.39-1~deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-31486",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "perl-base",
+     "severity": "LOW",
+     "version": "5.36.0-7+deb12u4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-45853",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "zlib1g",
+     "severity": "CRITICAL",
+     "version": "1:1.2.13.dfsg-1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-50495",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libtinfo6",
+     "severity": "MEDIUM",
+     "version": "6.4-4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-50495",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "ncurses-base",
+     "severity": "MEDIUM",
+     "version": "6.4-4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2023-50495",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "ncurses-bin",
+     "severity": "MEDIUM",
+     "version": "6.4-4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2024-10041",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libpam-modules",
+     "severity": "MEDIUM",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2024-10041",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libpam-modules-bin",
+     "severity": "MEDIUM",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2024-10041",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libpam-runtime",
+     "severity": "MEDIUM",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2024-10041",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libpam0g",
+     "severity": "MEDIUM",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2024-2236",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libgcrypt20",
+     "severity": "LOW",
+     "version": "1.10.1-3+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "1.5.2-6+deb12u3",
+     "id": "CVE-2024-22365",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libpam-modules",
+     "severity": "MEDIUM",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "1.5.2-6+deb12u3",
+     "id": "CVE-2024-22365",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libpam-modules-bin",
+     "severity": "MEDIUM",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "1.5.2-6+deb12u3",
+     "id": "CVE-2024-22365",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libpam-runtime",
+     "severity": "MEDIUM",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "1.5.2-6+deb12u3",
+     "id": "CVE-2024-22365",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libpam0g",
+     "severity": "MEDIUM",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2024-56433",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "login",
+     "severity": "LOW",
+     "version": "1:4.13+dfsg1-1+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2024-56433",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "passwd",
+     "severity": "LOW",
+     "version": "1:4.13+dfsg1-1+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-13151",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libtasn1-6",
+     "severity": "LOW",
+     "version": "4.19.0-2+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-14104",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "bsdutils",
+     "severity": "LOW",
+     "version": "1:2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-14104",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libblkid1",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-14104",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libmount1",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-14104",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libsmartcols1",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-14104",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libuuid1",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-14104",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "mount",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-14104",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "util-linux",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-14104",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "util-linux-extra",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-30258",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "gpgv",
+     "severity": "MEDIUM",
+     "version": "2.2.40-1.1+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-5278",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "coreutils",
+     "severity": "LOW",
+     "version": "9.1-1"
+    },
+    {
+     "epss": null,
+     "fixed": "1.5.2-6+deb12u3",
+     "id": "CVE-2025-6020",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libpam-modules",
+     "severity": "HIGH",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "1.5.2-6+deb12u3",
+     "id": "CVE-2025-6020",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libpam-modules-bin",
+     "severity": "HIGH",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "1.5.2-6+deb12u3",
+     "id": "CVE-2025-6020",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libpam-runtime",
+     "severity": "HIGH",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "1.5.2-6+deb12u3",
+     "id": "CVE-2025-6020",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libpam0g",
+     "severity": "HIGH",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-6141",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libtinfo6",
+     "severity": "LOW",
+     "version": "6.4-4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-6141",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "ncurses-base",
+     "severity": "LOW",
+     "version": "6.4-4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-6141",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "ncurses-bin",
+     "severity": "LOW",
+     "version": "6.4-4"
+    },
+    {
+     "epss": null,
+     "fixed": "2.25.3",
+     "id": "CVE-2025-68161",
+     "kev": false,
+     "path": "app/lib/log4j-core-2.25.2.jar",
+     "pkg": "org.apache.logging.log4j:log4j-core",
+     "severity": "MEDIUM",
+     "version": "2.25.2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-68972",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "gpgv",
+     "severity": "MEDIUM",
+     "version": "2.2.40-1.1+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-69720",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libtinfo6",
+     "severity": "HIGH",
+     "version": "6.4-4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-69720",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "ncurses-base",
+     "severity": "HIGH",
+     "version": "6.4-4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2025-69720",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "ncurses-bin",
+     "severity": "HIGH",
+     "version": "6.4-4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-100290",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-100290",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-102010",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "gcc-12-base",
+     "severity": "MEDIUM",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-102010",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libgcc-s1",
+     "severity": "MEDIUM",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-102010",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libstdc++6",
+     "severity": "MEDIUM",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-102473",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "dash",
+     "severity": "LOW",
+     "version": "0.5.12-2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-102474",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "dash",
+     "severity": "LOW",
+     "version": "0.5.12-2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-105712",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "gpgv",
+     "severity": "LOW",
+     "version": "2.2.40-1.1+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-114690",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "gcc-12-base",
+     "severity": "MEDIUM",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-114690",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libgcc-s1",
+     "severity": "MEDIUM",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-114690",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libstdc++6",
+     "severity": "MEDIUM",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-114691",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "gcc-12-base",
+     "severity": "MEDIUM",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-114691",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libgcc-s1",
+     "severity": "MEDIUM",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-114691",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libstdc++6",
+     "severity": "MEDIUM",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-115456",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "gcc-12-base",
+     "severity": "LOW",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-115456",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libgcc-s1",
+     "severity": "LOW",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-115456",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libstdc++6",
+     "severity": "LOW",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-115819",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-115819",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-121757",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-121757",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-121758",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-121758",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-124024",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-124024",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "1.5.4+dfsg2-5+deb12u1",
+     "id": "CVE-2026-124851",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libzstd1",
+     "severity": "HIGH",
+     "version": "1.5.4+dfsg2-5"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-125709",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "gcc-12-base",
+     "severity": "MEDIUM",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-125709",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libgcc-s1",
+     "severity": "MEDIUM",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-125709",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libstdc++6",
+     "severity": "MEDIUM",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-126765",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-126765",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-127039",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libgnutls30",
+     "severity": "MEDIUM",
+     "version": "3.7.9-2+deb12u7"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-127040",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libgnutls30",
+     "severity": "MEDIUM",
+     "version": "3.7.9-2+deb12u7"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-127231",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libgnutls30",
+     "severity": "MEDIUM",
+     "version": "3.7.9-2+deb12u7"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-13595",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "bsdutils",
+     "severity": "MEDIUM",
+     "version": "1:2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-13595",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libblkid1",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-13595",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libmount1",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-13595",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libsmartcols1",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-13595",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libuuid1",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-13595",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "mount",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-13595",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "util-linux",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-13595",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "util-linux-extra",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-13757",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libp11-kit0",
+     "severity": "MEDIUM",
+     "version": "0.24.1-2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-137898",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libpam-modules",
+     "severity": "LOW",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-137898",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libpam-modules-bin",
+     "severity": "LOW",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-137898",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libpam-runtime",
+     "severity": "LOW",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-137898",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libpam0g",
+     "severity": "LOW",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-15059",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libsystemd0",
+     "severity": "MEDIUM",
+     "version": "252.39-1~deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-15059",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libudev1",
+     "severity": "MEDIUM",
+     "version": "252.39-1~deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-15534",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "perl-base",
+     "severity": "MEDIUM",
+     "version": "5.36.0-7+deb12u4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-16742",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libsystemd0",
+     "severity": "HIGH",
+     "version": "252.39-1~deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-16742",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libudev1",
+     "severity": "HIGH",
+     "version": "252.39-1~deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-18374",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-18374",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-18477",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "tar",
+     "severity": "MEDIUM",
+     "version": "1.34+dfsg-1.2+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-18508",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "tar",
+     "severity": "MEDIUM",
+     "version": "1.34+dfsg-1.2+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-18938",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libp11-kit0",
+     "severity": "MEDIUM",
+     "version": "0.24.1-2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-19499",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-19499",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-19542",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-19542",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "1:1.2.13.dfsg-1+deb12u1",
+     "id": "CVE-2026-27171",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "zlib1g",
+     "severity": "MEDIUM",
+     "version": "1:1.2.13.dfsg-1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-27456",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "bsdutils",
+     "severity": "MEDIUM",
+     "version": "1:2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-27456",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libblkid1",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-27456",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libmount1",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-27456",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libsmartcols1",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-27456",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libuuid1",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-27456",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "mount",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-27456",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "util-linux",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-27456",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "util-linux-extra",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-3184",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "bsdutils",
+     "severity": "MEDIUM",
+     "version": "1:2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-3184",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libblkid1",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-3184",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libmount1",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-3184",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libsmartcols1",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-3184",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libuuid1",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-3184",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "mount",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-3184",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "util-linux",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-3184",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "util-linux-extra",
+     "severity": "MEDIUM",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "2.25.4",
+     "id": "CVE-2026-34477",
+     "kev": false,
+     "path": "app/lib/log4j-core-2.25.2.jar",
+     "pkg": "org.apache.logging.log4j:log4j-core",
+     "severity": "MEDIUM",
+     "version": "2.25.2"
+    },
+    {
+     "epss": null,
+     "fixed": "2.25.4",
+     "id": "CVE-2026-34478",
+     "kev": false,
+     "path": "app/lib/log4j-core-2.25.2.jar",
+     "pkg": "org.apache.logging.log4j:log4j-core",
+     "severity": "MEDIUM",
+     "version": "2.25.2"
+    },
+    {
+     "epss": null,
+     "fixed": "2.25.4",
+     "id": "CVE-2026-34479",
+     "kev": false,
+     "path": "app/lib/log4j-core-2.25.2.jar",
+     "pkg": "org.apache.logging.log4j:log4j-core",
+     "severity": "MEDIUM",
+     "version": "2.25.2"
+    },
+    {
+     "epss": null,
+     "fixed": "2.25.4",
+     "id": "CVE-2026-34480",
+     "kev": false,
+     "path": "app/lib/log4j-core-2.25.2.jar",
+     "pkg": "org.apache.logging.log4j:log4j-core",
+     "severity": "MEDIUM",
+     "version": "2.25.2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-40558",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "perl-base",
+     "severity": "UNKNOWN",
+     "version": "5.36.0-7+deb12u4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-41991",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "gzip",
+     "severity": "MEDIUM",
+     "version": "1.12-1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-41992",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "gzip",
+     "severity": "HIGH",
+     "version": "1.12-1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-42250",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libbz2-1.0",
+     "severity": "MEDIUM",
+     "version": "1.0.8-5+b1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53613",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "bsdutils",
+     "severity": "HIGH",
+     "version": "1:2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53613",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libblkid1",
+     "severity": "HIGH",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53613",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libmount1",
+     "severity": "HIGH",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53613",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libsmartcols1",
+     "severity": "HIGH",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53613",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libuuid1",
+     "severity": "HIGH",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53613",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "mount",
+     "severity": "HIGH",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53613",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "util-linux",
+     "severity": "HIGH",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53613",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "util-linux-extra",
+     "severity": "HIGH",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53615",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "bsdutils",
+     "severity": "LOW",
+     "version": "1:2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53615",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libblkid1",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53615",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libmount1",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53615",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libsmartcols1",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53615",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libuuid1",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53615",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "mount",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53615",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "util-linux",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53615",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "util-linux-extra",
+     "severity": "LOW",
+     "version": "2.38.1-5+deb12u3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-53910",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "diffutils",
+     "severity": "LOW",
+     "version": "1:3.8-4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-5435",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-5435",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-54369",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libacl1",
+     "severity": "HIGH",
+     "version": "2.3.1-3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-54370",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libacl1",
+     "severity": "MEDIUM",
+     "version": "2.3.1-3"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-54371",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libattr1",
+     "severity": "MEDIUM",
+     "version": "1:2.5.1-4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-54411",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libpam-modules",
+     "severity": "MEDIUM",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-54411",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libpam-modules-bin",
+     "severity": "MEDIUM",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-54411",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libpam-runtime",
+     "severity": "MEDIUM",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-54411",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libpam0g",
+     "severity": "MEDIUM",
+     "version": "1.5.2-6+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-5450",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-5450",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-56391",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "coreutils",
+     "severity": "LOW",
+     "version": "9.1-1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-56392",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "coreutils",
+     "severity": "LOW",
+     "version": "9.1-1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-5704",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "tar",
+     "severity": "MEDIUM",
+     "version": "1.34+dfsg-1.2+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-57062",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "gpgv",
+     "severity": "LOW",
+     "version": "2.2.40-1.1+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-5928",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-5928",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-6238",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-6238",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-6368",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-6368",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-67693",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libgnutls30",
+     "severity": "LOW",
+     "version": "3.7.9-2+deb12u7"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-6791",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-6791",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-77117",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-77117",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-80489",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-80489",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-82560",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "perl-base",
+     "severity": "MEDIUM",
+     "version": "5.36.0-7+deb12u4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-84243",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-84243",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "1:1.2.13.dfsg-1+deb12u1",
+     "id": "CVE-2026-85091",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "zlib1g",
+     "severity": "HIGH",
+     "version": "1:1.2.13.dfsg-1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-8674",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-8674",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-86805",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-86805",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-88647",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libgnutls30",
+     "severity": "LOW",
+     "version": "3.7.9-2+deb12u7"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-88648",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libgnutls30",
+     "severity": "LOW",
+     "version": "3.7.9-2+deb12u7"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-89092",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-89092",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-91094",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "dpkg",
+     "severity": "UNKNOWN",
+     "version": "1.21.23"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-95184",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libgnutls30",
+     "severity": "LOW",
+     "version": "3.7.9-2+deb12u7"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-95210",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libgnutls30",
+     "severity": "LOW",
+     "version": "3.7.9-2+deb12u7"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-9538",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "perl-base",
+     "severity": "HIGH",
+     "version": "5.36.0-7+deb12u4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-95619",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "gcc-12-base",
+     "severity": "MEDIUM",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-95619",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libgcc-s1",
+     "severity": "MEDIUM",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-95619",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libstdc++6",
+     "severity": "MEDIUM",
+     "version": "12.2.0-14+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-95818",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-95818",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "MEDIUM",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-97399",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc-bin",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "CVE-2026-97399",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libc6",
+     "severity": "LOW",
+     "version": "2.36-9+deb12u14"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "TEMP-0000000-071C74",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "liblzma5",
+     "severity": "UNKNOWN",
+     "version": "5.4.1-1+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "TEMP-0000000-402D17",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libseccomp2",
+     "severity": "UNKNOWN",
+     "version": "2.5.4-1+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "TEMP-0000000-414660",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libseccomp2",
+     "severity": "UNKNOWN",
+     "version": "2.5.4-1+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "TEMP-0000000-43231F",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libseccomp2",
+     "severity": "UNKNOWN",
+     "version": "2.5.4-1+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "TEMP-0000000-6EAC3E",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "liblzma5",
+     "severity": "UNKNOWN",
+     "version": "5.4.1-1+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "TEMP-0000000-AE2C66",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libseccomp2",
+     "severity": "UNKNOWN",
+     "version": "2.5.4-1+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "TEMP-0000000-BA0480",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "liblzma5",
+     "severity": "UNKNOWN",
+     "version": "5.4.1-1+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "TEMP-0000000-ED49F3",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libseccomp2",
+     "severity": "UNKNOWN",
+     "version": "2.5.4-1+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "TEMP-0000000-F88C7E",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libseccomp2",
+     "severity": "UNKNOWN",
+     "version": "2.5.4-1+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "TEMP-0000000-FCA4C0",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "libseccomp2",
+     "severity": "UNKNOWN",
+     "version": "2.5.4-1+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "TEMP-0290435-0B57B5",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "tar",
+     "severity": "LOW",
+     "version": "1.34+dfsg-1.2+deb12u1"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "TEMP-0517018-A83CE6",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "sysvinit-utils",
+     "severity": "LOW",
+     "version": "3.06-4"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "TEMP-0628843-DBAD28",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "login",
+     "severity": "LOW",
+     "version": "1:4.13+dfsg1-1+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "TEMP-0628843-DBAD28",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "passwd",
+     "severity": "LOW",
+     "version": "1:4.13+dfsg1-1+deb12u2"
+    },
+    {
+     "epss": null,
+     "fixed": "",
+     "id": "TEMP-0841856-B18BAF",
+     "kev": false,
+     "path": "localhost:5000/corpus/debian-log4j-2.25.2@sha256:210871768d527c0c9674ac29294587676b18c3ad424c5c69fbd7aa2973e2b294 (debian 12.15)",
+     "pkg": "bash",
+     "severity": "LOW",
+     "version": "5.2.15-2+b13"
+    }
+   ],
+   "os": {
+    "eosl": false,
+    "family": "debian",
+    "name": "12.15"
+   },
+   "scanned": true
+  }
+ }
+}

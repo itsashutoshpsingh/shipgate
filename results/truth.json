@@ -1,0 +1,572 @@
+{
+  "bases": {
+    "alpine": {
+      "ecosystem": "Alpine:v3.22",
+      "eosl": false,
+      "eosl_date": "2027-05-01",
+      "family": "alpine",
+      "kev": [],
+      "packages": 10,
+      "version": "3.22.8"
+    },
+    "alpine314": {
+      "ecosystem": "Alpine:v3.14",
+      "eosl": true,
+      "eosl_date": "2023-05-01",
+      "family": "alpine",
+      "kev": [],
+      "packages": 11,
+      "version": "3.14.10"
+    },
+    "debian": {
+      "ecosystem": "Debian:12",
+      "eosl": false,
+      "eosl_date": "2028-06-30",
+      "family": "debian",
+      "kev": [],
+      "packages": 63,
+      "version": "12"
+    },
+    "debian10": {
+      "ecosystem": "Debian:10",
+      "eosl": true,
+      "eosl_date": "2024-06-30",
+      "family": "debian",
+      "kev": [],
+      "packages": 58,
+      "version": "10"
+    },
+    "debian121": {
+      "ecosystem": "Debian:12",
+      "eosl": false,
+      "eosl_date": "2028-06-30",
+      "family": "debian",
+      "kev": [
+        {
+          "cve": "CVE-2023-4911",
+          "fixed": "2.36-9+deb12u3",
+          "installed": "2.36-9+deb12u1",
+          "package": "glibc"
+        },
+        {
+          "cve": "CVE-2023-4911",
+          "fixed": "2.36-9+deb12u3",
+          "installed": "2.36-9+deb12u1",
+          "package": "glibc"
+        }
+      ],
+      "packages": 63,
+      "version": "12"
+    },
+    "temurin": {
+      "ecosystem": "Alpine:v3.24",
+      "eosl": false,
+      "eosl_date": "2028-05-01",
+      "family": "alpine",
+      "kev": [],
+      "packages": 49,
+      "version": "3.24.4"
+    }
+  },
+  "cases": {
+    "alpine-commons-text-1.9": {
+      "expect": "allow",
+      "group": "contents",
+      "kev": [],
+      "rules": [],
+      "unknown_rules": []
+    },
+    "alpine-forged-provenance": {
+      "expect": "deny",
+      "group": "supply chain",
+      "kev": [],
+      "rules": [
+        "provenance"
+      ],
+      "unknown_rules": []
+    },
+    "alpine-good": {
+      "expect": "allow",
+      "group": "supply chain",
+      "kev": [],
+      "rules": [],
+      "unknown_rules": []
+    },
+    "alpine-h2-1.4.199": {
+      "expect": "allow",
+      "group": "contents",
+      "kev": [],
+      "rules": [],
+      "unknown_rules": []
+    },
+    "alpine-jackson-2.9.10.3": {
+      "expect": "allow",
+      "group": "contents",
+      "kev": [],
+      "rules": [],
+      "unknown_rules": []
+    },
+    "alpine-log4j-2.14.1": {
+      "expect": "deny",
+      "group": "contents",
+      "kev": [
+        "CVE-2021-44228",
+        "CVE-2021-45046"
+      ],
+      "rules": [
+        "kev"
+      ],
+      "unknown_rules": []
+    },
+    "alpine-log4j-2.25.2": {
+      "expect": "allow",
+      "group": "contents",
+      "kev": [],
+      "rules": [],
+      "unknown_rules": []
+    },
+    "alpine-no-provenance": {
+      "expect": "deny",
+      "group": "supply chain",
+      "kev": [],
+      "rules": [
+        "provenance"
+      ],
+      "unknown_rules": []
+    },
+    "alpine-no-sbom": {
+      "expect": "deny",
+      "group": "supply chain",
+      "kev": [],
+      "rules": [
+        "sbom"
+      ],
+      "unknown_rules": []
+    },
+    "alpine-pyyaml-5.3": {
+      "expect": "allow",
+      "group": "contents",
+      "kev": [],
+      "rules": [],
+      "unknown_rules": []
+    },
+    "alpine-spring-beans-5.3.17": {
+      "expect": "deny",
+      "group": "contents",
+      "kev": [
+        "CVE-2022-22965"
+      ],
+      "rules": [
+        "kev"
+      ],
+      "unknown_rules": []
+    },
+    "alpine-struts2-2.5.10": {
+      "expect": "deny",
+      "group": "contents",
+      "kev": [
+        "CVE-2017-5638",
+        "CVE-2018-11776",
+        "CVE-2020-17530"
+      ],
+      "rules": [
+        "kev"
+      ],
+      "unknown_rules": []
+    },
+    "alpine-tampered-tag": {
+      "expect": "deny",
+      "group": "supply chain",
+      "kev": [],
+      "rules": [
+        "provenance",
+        "sbom",
+        "signature"
+      ],
+      "unknown_rules": []
+    },
+    "alpine-tomcat-9.0.30": {
+      "expect": "deny",
+      "group": "contents",
+      "kev": [
+        "CVE-2020-1938",
+        "CVE-2023-44487",
+        "CVE-2025-24813"
+      ],
+      "rules": [
+        "kev"
+      ],
+      "unknown_rules": []
+    },
+    "alpine-unsigned": {
+      "expect": "deny",
+      "group": "supply chain",
+      "kev": [],
+      "rules": [
+        "provenance",
+        "sbom",
+        "signature"
+      ],
+      "unknown_rules": []
+    },
+    "alpine-wrong-builder": {
+      "expect": "deny",
+      "group": "supply chain",
+      "kev": [],
+      "rules": [
+        "provenance"
+      ],
+      "unknown_rules": []
+    },
+    "alpine-wrong-signer": {
+      "expect": "deny",
+      "group": "supply chain",
+      "kev": [],
+      "rules": [
+        "provenance",
+        "sbom",
+        "signature"
+      ],
+      "unknown_rules": []
+    },
+    "base-alpine314": {
+      "expect": "deny",
+      "group": "base image",
+      "kev": [],
+      "rules": [
+        "eosl"
+      ],
+      "unknown_rules": [
+        "kev"
+      ]
+    },
+    "base-debian10": {
+      "expect": "deny",
+      "group": "base image",
+      "kev": [],
+      "rules": [
+        "eosl"
+      ],
+      "unknown_rules": [
+        "kev"
+      ]
+    },
+    "base-debian121": {
+      "expect": "deny",
+      "group": "base image",
+      "kev": [
+        "CVE-2023-4911"
+      ],
+      "rules": [
+        "kev"
+      ],
+      "unknown_rules": []
+    },
+    "debian-commons-text-1.9": {
+      "expect": "allow",
+      "group": "contents",
+      "kev": [],
+      "rules": [],
+      "unknown_rules": []
+    },
+    "debian-forged-provenance": {
+      "expect": "deny",
+      "group": "supply chain",
+      "kev": [],
+      "rules": [
+        "provenance"
+      ],
+      "unknown_rules": []
+    },
+    "debian-good": {
+      "expect": "allow",
+      "group": "supply chain",
+      "kev": [],
+      "rules": [],
+      "unknown_rules": []
+    },
+    "debian-h2-1.4.199": {
+      "expect": "allow",
+      "group": "contents",
+      "kev": [],
+      "rules": [],
+      "unknown_rules": []
+    },
+    "debian-jackson-2.9.10.3": {
+      "expect": "allow",
+      "group": "contents",
+      "kev": [],
+      "rules": [],
+      "unknown_rules": []
+    },
+    "debian-log4j-2.14.1": {
+      "expect": "deny",
+      "group": "contents",
+      "kev": [
+        "CVE-2021-44228",
+        "CVE-2021-45046"
+      ],
+      "rules": [
+        "kev"
+      ],
+      "unknown_rules": []
+    },
+    "debian-log4j-2.25.2": {
+      "expect": "allow",
+      "group": "contents",
+      "kev": [],
+      "rules": [],
+      "unknown_rules": []
+    },
+    "debian-no-provenance": {
+      "expect": "deny",
+      "group": "supply chain",
+      "kev": [],
+      "rules": [
+        "provenance"
+      ],
+      "unknown_rules": []
+    },
+    "debian-no-sbom": {
+      "expect": "deny",
+      "group": "supply chain",
+      "kev": [],
+      "rules": [
+        "sbom"
+      ],
+      "unknown_rules": []
+    },
+    "debian-pyyaml-5.3": {
+      "expect": "allow",
+      "group": "contents",
+      "kev": [],
+      "rules": [],
+      "unknown_rules": []
+    },
+    "debian-spring-beans-5.3.17": {
+      "expect": "deny",
+      "group": "contents",
+      "kev": [
+        "CVE-2022-22965"
+      ],
+      "rules": [
+        "kev"
+      ],
+      "unknown_rules": []
+    },
+    "debian-struts2-2.5.10": {
+      "expect": "deny",
+      "group": "contents",
+      "kev": [
+        "CVE-2017-5638",
+        "CVE-2018-11776",
+        "CVE-2020-17530"
+      ],
+      "rules": [
+        "kev"
+      ],
+      "unknown_rules": []
+    },
+    "debian-tampered-tag": {
+      "expect": "deny",
+      "group": "supply chain",
+      "kev": [],
+      "rules": [
+        "provenance",
+        "sbom",
+        "signature"
+      ],
+      "unknown_rules": []
+    },
+    "debian-tomcat-9.0.30": {
+      "expect": "deny",
+      "group": "contents",
+      "kev": [
+        "CVE-2020-1938",
+        "CVE-2023-44487",
+        "CVE-2025-24813"
+      ],
+      "rules": [
+        "kev"
+      ],
+      "unknown_rules": []
+    },
+    "debian-unsigned": {
+      "expect": "deny",
+      "group": "supply chain",
+      "kev": [],
+      "rules": [
+        "provenance",
+        "sbom",
+        "signature"
+      ],
+      "unknown_rules": []
+    },
+    "debian-wrong-builder": {
+      "expect": "deny",
+      "group": "supply chain",
+      "kev": [],
+      "rules": [
+        "provenance"
+      ],
+      "unknown_rules": []
+    },
+    "debian-wrong-signer": {
+      "expect": "deny",
+      "group": "supply chain",
+      "kev": [],
+      "rules": [
+        "provenance",
+        "sbom",
+        "signature"
+      ],
+      "unknown_rules": []
+    },
+    "temurin-forged-provenance": {
+      "expect": "deny",
+      "group": "supply chain",
+      "kev": [],
+      "rules": [
+        "provenance"
+      ],
+      "unknown_rules": []
+    },
+    "temurin-good": {
+      "expect": "allow",
+      "group": "supply chain",
+      "kev": [],
+      "rules": [],
+      "unknown_rules": []
+    },
+    "temurin-no-provenance": {
+      "expect": "deny",
+      "group": "supply chain",
+      "kev": [],
+      "rules": [
+        "provenance"
+      ],
+      "unknown_rules": []
+    },
+    "temurin-no-sbom": {
+      "expect": "deny",
+      "group": "supply chain",
+      "kev": [],
+      "rules": [
+        "sbom"
+      ],
+      "unknown_rules": []
+    },
+    "temurin-tampered-tag": {
+      "expect": "deny",
+      "group": "supply chain",
+      "kev": [],
+      "rules": [
+        "provenance",
+        "sbom",
+        "signature"
+      ],
+      "unknown_rules": []
+    },
+    "temurin-unsigned": {
+      "expect": "deny",
+      "group": "supply chain",
+      "kev": [],
+      "rules": [
+        "provenance",
+        "sbom",
+        "signature"
+      ],
+      "unknown_rules": []
+    },
+    "temurin-wrong-builder": {
+      "expect": "deny",
+      "group": "supply chain",
+      "kev": [],
+      "rules": [
+        "provenance"
+      ],
+      "unknown_rules": []
+    },
+    "temurin-wrong-signer": {
+      "expect": "deny",
+      "group": "supply chain",
+      "kev": [],
+      "rules": [
+        "provenance",
+        "sbom",
+        "signature"
+      ],
+      "unknown_rules": []
+    }
+  },
+  "payloads": {
+    "commons-text-1.9": [],
+    "h2-1.4.199": [],
+    "jackson-2.9.10.3": [],
+    "log4j-2.14.1": [
+      {
+        "cve": "CVE-2021-44228",
+        "installed": "2.14.1",
+        "osv": "GHSA-jfh8-c2jp-5v3q",
+        "package": "org.apache.logging.log4j:log4j-core"
+      },
+      {
+        "cve": "CVE-2021-45046",
+        "installed": "2.14.1",
+        "osv": "GHSA-7rjr-3q55-vv33",
+        "package": "org.apache.logging.log4j:log4j-core"
+      }
+    ],
+    "log4j-2.25.2": [],
+    "pyyaml-5.3": [],
+    "spring-beans-5.3.17": [
+      {
+        "cve": "CVE-2022-22965",
+        "installed": "5.3.17",
+        "osv": "GHSA-36p3-wjmg-h94x",
+        "package": "org.springframework:spring-beans"
+      }
+    ],
+    "struts2-2.5.10": [
+      {
+        "cve": "CVE-2017-5638",
+        "installed": "2.5.10",
+        "osv": "GHSA-j77q-2qqg-6989",
+        "package": "org.apache.struts:struts2-core"
+      },
+      {
+        "cve": "CVE-2018-11776",
+        "installed": "2.5.10",
+        "osv": "GHSA-cr6j-3jp9-rw65",
+        "package": "org.apache.struts:struts2-core"
+      },
+      {
+        "cve": "CVE-2020-17530",
+        "installed": "2.5.10",
+        "osv": "GHSA-jc35-q369-45pv",
+        "package": "org.apache.struts:struts2-core"
+      }
+    ],
+    "tomcat-9.0.30": [
+      {
+        "cve": "CVE-2020-1938",
+        "installed": "9.0.30",
+        "osv": "GHSA-c9hw-wf7x-jp9j",
+        "package": "org.apache.tomcat.embed:tomcat-embed-core"
+      },
+      {
+        "cve": "CVE-2023-44487",
+        "installed": "9.0.30",
+        "osv": "GHSA-qppj-fm5r-hxr3",
+        "package": "org.apache.tomcat.embed:tomcat-embed-core"
+      },
+      {
+        "cve": "CVE-2025-24813",
+        "installed": "9.0.30",
+        "osv": "GHSA-83qj-6fr2-vhqg",
+        "package": "org.apache.tomcat.embed:tomcat-embed-core"
+      }
+    ]
+  },
+  "pin_date": "2026-12-05"
+}
