@@ -36,6 +36,7 @@ def cluster() -> None:
 
 def kyverno() -> None:
     path = WORK / f"kyverno-{KYVERNO}.yaml"
+    path.parent.mkdir(parents=True, exist_ok=True)
     if not path.exists():
         with urllib.request.urlopen(INSTALL_URL, timeout=120) as r:
             text = r.read().decode()
