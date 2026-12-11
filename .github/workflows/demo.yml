@@ -25,7 +25,8 @@ jobs:
       - uses: anchore/sbom-action/download-syft@v0
       - name: Tools for the cluster
         run: |
-          curl -fsSLo /usr/local/bin/kind https://kind.sigs.k8s.io/dl/v0.33.0/kind-linux-amd64 && chmod +x /usr/local/bin/kind
+          curl -fsSLo kind https://kind.sigs.k8s.io/dl/v0.33.0/kind-linux-amd64
+          sudo install -m 0755 kind /usr/local/bin/kind && kind version
           pip install --quiet pyyaml
       - name: Local registry
         run: docker run -d -p 5000:5000 --name sg-registry registry:2
