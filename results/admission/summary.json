@@ -1,0 +1,15 @@
+{
+  "cases": 45,
+  "correct": 45,
+  "date": "2026-12-11",
+  "kev_catalog": "2026.12.10",
+  "kind_node": "v1.37.0",
+  "kyverno": "v1.19.2",
+  "rebuilt_lab_shipgate_correct": 45,
+  "run": "https://github.com/itsashutoshpsingh/shipgate/actions/runs/48808983969",
+  "safe": 13,
+  "safe_refused": 0,
+  "source": "per-image lines 'CASE admission=allow|deny' printed by eval/admission.py in the run's job log; the run's artifact could not be downloaded from the sandbox",
+  "unsafe": 32,
+  "unsafe_admitted": 0
+}

@@ -23,6 +23,10 @@ jobs:
         env:
           MAVEN_MIRROR: https://repo1.maven.org/maven2
       - run: make admission
+      - name: Results in the job summary (readable without downloading the artifact)
+        if: always()
+        run: |
+          { cat results/table.md 2>/dev/null; echo; echo '```'; cat results/admission.jsonl 2>/dev/null; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         with:
           name: lab-results

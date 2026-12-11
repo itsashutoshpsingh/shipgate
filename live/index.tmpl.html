@@ -226,7 +226,7 @@ vulnerabilities:
     <h2 id="lim-h">Limits</h2>
     <ul class="sub">
       <li>The lab signs with a key and no transparency log, because it runs offline; keyless signing is exercised by the demo workflow.</li>
-      <li>The Kubernetes admission replay of all 45 images runs on a GitHub runner; the lab sandbox could not start a kind cluster.</li>
+      <li>The Kubernetes admission replay of all 45 images ran on a GitHub runner, on a fresh rebuild of the corpus, because the lab sandbox could not start a kind cluster. Its per-image results are in the repository's <code>results/admission/</code>.</li>
       <li>KEV says what has been exploited somewhere, not what is reachable in your image. Six of the official-image hits are in <code>openssh-client</code>, and those images ship no SSH server. The Drupal hit comes from a test fixture that claims an old Drupal version: a scanner false positive the gate inherits. Checked exceptions go in the policy.</li>
       <li>Trivy is the only scanner; Grype's database and the EPSS API were not reachable from the lab.</li>
     </ul>

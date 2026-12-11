@@ -49,6 +49,8 @@ Correct decisions per gate ([`results/table.md`](results/table.md), every image 
 
 The truth does not come from shipgate or Trivy. Supply-chain facts come from how each image was built; known-exploited vulnerabilities come from OSV records joined to the KEV catalogue and matched by [`eval/truth.py`](eval/truth.py), with distro versions compared by `dpkg` and `apk` inside each base image; end of support comes from the distributions' published dates. shipgate also named exactly the right rules on 45 of 45 images and the exact set of known-exploited CVEs on 45 of 45, including five KEV entries I had not planted on purpose (struts2-core 2.5.10 also carries CVE-2018-11776 and CVE-2020-17530; tomcat-embed-core 9.0.30 carries CVE-2023-44487 and CVE-2025-24813). I wrote both the gate and the corpus, so this shows the gate does what its policy says on these cases, not how it does on cases I did not think of.
 
+**At admission.** The same 45 images, rebuilt from scratch on a GitHub-hosted runner and gated there, were then submitted to Kubernetes as pods (Kyverno v1.19.2 in kind, server-side dry run). Kyverno admitted 13 of 13 safe images and refused 32 of 32 unsafe ones ([`results/admission/`](results/admission/), [run](https://github.com/itsashutoshpsingh/shipgate/actions/runs/48808983969)); the rebuilt lab reproduced the table above.
+
 ## Findings
 
 **1. A signature is not a release decision.** A valid signature on an image with no provenance, provenance from the wrong builder, provenance signed by someone else, no SBOM, or log4j 2.14.1 inside: `cosign verify` passed all 23 of these. Signing tells you who pushed the image, not how it was built or what is in it.
@@ -117,7 +119,7 @@ Feeds and tools for the committed results ([`results/feeds.json`](results/feeds.
 
 ## What went wrong
 
-- kind cannot start in the sandbox the lab ran in (cgroup v1, and runc may not set `oom_score_adj`), so the admission replay of all 45 images runs on a GitHub-hosted runner instead (`make admission`, [`lab.yml`](.github/workflows/lab.yml)); the lab table above is the CI gate only.
+- kind cannot start in the sandbox the lab ran in (cgroup v1, and runc may not set `oom_score_adj`), so the admission replay of all 45 images ran on a GitHub-hosted runner instead ([`lab.yml`](.github/workflows/lab.yml)). Getting the demo green took four fixes: a removed `setup-trivy` tag, a missing work directory, Kyverno's webhook refusing connections for a few seconds after rollout, and Kyverno's release manifest passing `--allowInsecureRegistry=false` after the flag I had added.
 - Grype's database and the FIRST EPSS API are blocked from the lab, so Trivy is the only scanner and the EPSS rule is tested but not measured.
 - repo1.maven.org and Docker Hub rate-limited the lab's shared address; jars come from Google's Maven Central mirror (SHA-1 checked against Central's `.sha1`), and survey manifests are read through mirror.gcr.io by digest.
 - My first survey run recorded every image as "no latest tag": the registry's headers came back in lower case and my lookup was case-sensitive. My first truth file listed the KEV hit in Debian 12.1 twice (two OSV ranges for one CVE).

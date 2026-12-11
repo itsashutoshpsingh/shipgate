@@ -12,6 +12,7 @@ def main() -> None:
     s = json.loads((R / "survey" / "summary.json").read_text())
     f = json.loads((R / "feeds.json").read_text())
     g = t["gates"]
+    a = json.loads((R / "admission" / "summary.json").read_text())
     labels = [("shipgate", "shipgate"), ("trivy-gate", "Trivy HIGH+ gate*"), ("cosign+trivy-critical", "Signature + Trivy CRITICAL**"),
               ("cosign-only", "Signature only")]
     gate_rows = "\n".join(f"| {lbl} | {g[k]['correct']}/{t['cases']} | {g[k]['false_allow']}/{t['deny_cases']} | "
@@ -36,6 +37,8 @@ def main() -> None:
         "s_kev_names": ", ".join(kev_names), "s_ssh_names": ", ".join(ssh), "s_pass": s["pass_default_policy"],
         "kev_version": f["kev"]["catalogVersion"], "trivy_version": f["tools"]["trivy"].replace("Version: ", ""),
         "trivy_db": f["trivy_db"]["UpdatedAt"][:19] + "Z", "cosign_version": f["tools"]["cosign"],
+        "adm_kyverno": a["kyverno"], "adm_run": a["run"], "adm_safe": a["safe"], "adm_unsafe": a["unsafe"],
+        "adm_safe_ok": a["safe"] - a["safe_refused"], "adm_unsafe_ok": a["unsafe"] - a["unsafe_admitted"],
         "opa_version": f["tools"]["opa"].replace("Version: ", ""),
     }
     text = (ROOT / "README.tmpl.md").read_text().format(**vals)
