@@ -44,7 +44,9 @@ def kyverno() -> None:
         # controller read signatures from the lab's plain-HTTP registry.
         for comp in ("kyverno", "kyvernopre", "background-controller", "cleanup-controller", "reports-controller"):
             text = text.replace(f'"reg.kyverno.io/kyverno/{comp}:latest"', f'"ghcr.io/kyverno/{comp}:{KYVERNO}"')
-        text = text.replace("- --dumpPayload=false", "- --dumpPayload=false\n            - --allowInsecureRegistry=true", 1)
+        if "- --allowInsecureRegistry=false" not in text:
+            raise SystemExit("Kyverno manifest no longer sets --allowInsecureRegistry; update the patch")
+        text = text.replace("- --allowInsecureRegistry=false", "- --allowInsecureRegistry=true")
         path.write_text(text)
     kubectl("apply", "--server-side", "-f", str(path))
     kubectl("-n", "kyverno", "rollout", "status", "deploy/kyverno-admission-controller", "--timeout=300s")
