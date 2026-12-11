@@ -72,7 +72,13 @@ jobs:
       - name: Admission policy
         run: |
           sed -e "s|__REGISTRY__|$IN_CLUSTER|" -e "s|__IDENTITY__|$IDENTITY|g" -e "s|__BUILDER__|$IDENTITY|g" \
-            kyverno/shipgate-keyless.yaml | kubectl --context kind-shipgate apply -f -
+            kyverno/shipgate-keyless.yaml > policy.yaml
+          # Kyverno's webhook can refuse connections for a few seconds after the rollout reports ready.
+          for i in $(seq 1 20); do
+            kubectl --context kind-shipgate apply -f policy.yaml && break
+            [ "$i" = 20 ] && exit 1
+            sleep 6
+          done
           kubectl --context kind-shipgate wait --for=condition=Ready clusterpolicy/shipgate --timeout=120s
       - name: The gated image is admitted
         run: |
